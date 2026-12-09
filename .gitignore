@@ -1,0 +1,30 @@
+# Hemmeligheder
+.env
+.env.*
+!.env.example
+
+# Node / Astro / Netlify
+node_modules/
+dist/
+.astro/
+.netlify/
+
+# Python
+.venv/
+__pycache__/
+
+# Store lokale filer: thumbnails fylder ca. 700 MB og hører ikke hjemme i git
+images/
+scrape.log
+
+# macOS
+.DS_Store
+
+# Indledende øvelser og scrapet datagrundlag (holdes lokalt indtil videre)
+analysis/
+data/
+scripts/
+supabase/
+importdata.md
+scrape.py
+.env.example
