@@ -1,10 +1,9 @@
 // Data til arkivet. Hentes fra Supabase, når sitet bygges.
 // Hver hent-funktion husker sit resultat, så data kun hentes én gang pr. build,
 // selvom mange sider beder om det.
-import { existsSync, readdirSync } from 'node:fs';
 import { hentAlle } from './supabase.js';
 
-let udgivere, serier, blade, lokaleBilleder;
+let udgivere, serier, blade;
 
 export function hentUdgivere() {
   udgivere ??= hentAlle('publishers', 'select=id,name,comic_count,series_count,year_first,year_last&order=name');
@@ -22,15 +21,6 @@ export function hentBlade() {
     'select=id,title,series_id,issue,year,year_is_floor,price_dkk,status,image_status,cover_thumb_url,cover_large_url&order=id'
   );
   return blade;
-}
-
-// Lille billede: brug den lokale fil i public/thumbs/, hvis den findes,
-// ellers Fantasks eget billede.
-export function thumbUrl(blad) {
-  lokaleBilleder ??= new Set(
-    existsSync('public/thumbs') ? readdirSync('public/thumbs').map((fil) => parseInt(fil, 10)) : []
-  );
-  return lokaleBilleder.has(blad.id) ? `/thumbs/${blad.id}.jpg` : blad.cover_thumb_url;
 }
 
 // Sorterer numre som tal, så "2" kommer før "10". Numre uden tal kommer sidst.

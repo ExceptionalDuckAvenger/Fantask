@@ -4,7 +4,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import Brodkrumme from '../../../components/Brodkrumme.astro';
 import BladModal from '../../../components/BladModal.astro';
-import { hentUdgivere, hentSerier, hentBlade, thumbUrl, sammenlignNumre, formatPris } from '../../../lib/arkiv.js';
+import { hentUdgivere, hentSerier, hentBlade, sammenlignNumre, formatPris } from '../../../lib/arkiv.js';
 
 export async function getStaticPaths() {
   const udgivere = await hentUdgivere();
@@ -70,9 +70,9 @@ const raekker = Object.entries(aargange)
               data-pris-tekst={formatPris(blad.price_dkk)}
               data-status={blad.status}
               data-billede={blad.cover_large_url ?? '/ingen-billede.svg'}
-              data-thumb={thumbUrl(blad) ?? '/ingen-billede.svg'}
+              data-thumb={blad.cover_thumb_url ?? '/ingen-billede.svg'}
             >
-              <img src={thumbUrl(blad) ?? '/ingen-billede.svg'} alt="" width="150" height="225" loading="lazy" />
+              <img src={blad.cover_thumb_url ?? '/ingen-billede.svg'} alt="" width="150" height="225" loading="lazy" />
               <span>Nr. {blad.issue || '–'}</span>
             </button>
           </li>

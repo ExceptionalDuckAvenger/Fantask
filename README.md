@@ -41,7 +41,7 @@ src/lib/supabase.js              hentData() og hentAlle() – fetch mod Supabase
 src/lib/arkiv.js                 henter udgivere, serier og blade + små hjælpefunktioner
 src/scripts/kurv.js              kurven (gemmes i localStorage)
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
-public/                          statiske filer; public/thumbs/ er lokale forsidebilleder
+public/                          statiske filer (favicon, pladsholderbillede)
 ```
 
 ## Principper
