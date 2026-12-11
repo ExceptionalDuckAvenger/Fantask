@@ -1,0 +1,20 @@
+---
+// Sidehoved med logo og navigation.
+// Nye sider tilføjes i listen herunder.
+const links = [
+  { href: '/', tekst: 'Forside' },
+];
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="/" class="logo">Fantask</a>
+    <nav aria-label="Hovedmenu">
+      <ul class="nav-list">
+        {links.map((link) => (
+          <li><a href={link.href}>{link.tekst}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>

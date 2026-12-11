@@ -1,0 +1,4 @@
+# Netlify: hvordan sitet bygges, og hvilken mappe der skal udgives
+[build]
+  command = "npm run build"
+  publish = "dist"

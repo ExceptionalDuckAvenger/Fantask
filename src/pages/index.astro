@@ -1,0 +1,29 @@
+---
+// Forsiden. Data hentes fra Supabase, når sitet bygges.
+import Layout from '../layouts/Layout.astro';
+import ComicCard from '../components/ComicCard.astro';
+import { hentData } from '../lib/supabase.js';
+
+let comics = [];
+let fejl = null;
+
+try {
+  comics = await hentData(
+    'comics',
+    'select=id,title,year,price_dkk,cover_thumb_url&status=eq.available&image_status=eq.ok&order=year.desc&limit=12'
+  );
+} catch (e) {
+  fejl = e.message;
+}
+---
+
+<Layout title="Fantask – Forside">
+  <h1>Fantask</h1>
+  <p>Nyheder fra butikken</p>
+
+  {fejl && <p class="fejl">{fejl}</p>}
+
+  <section class="grid">
+    {comics.map((comic) => <ComicCard comic={comic} />)}
+  </section>
+</Layout>
