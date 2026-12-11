@@ -14,17 +14,17 @@ dist/
 __pycache__/
 
 # Store lokale filer: thumbnails fylder ca. 700 MB og hører ikke hjemme i git
-images/
+/images/
 scrape.log
 
 # macOS
 .DS_Store
 
 # Indledende øvelser og scrapet datagrundlag (holdes lokalt indtil videre)
-analysis/
-data/
-scripts/
-supabase/
+/analysis/
+/data/
+/scripts/
+/supabase/
 importdata.md
 scrape.py
 
