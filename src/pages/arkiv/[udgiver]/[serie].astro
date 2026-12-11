@@ -1,0 +1,85 @@
+---
+// Én serie: bladene vises i rækker, én række pr. år, sorteret efter nummer.
+// getStaticPaths laver én side pr. serie, når sitet bygges, fx /arkiv/marvel/1265/
+import Layout from '../../../layouts/Layout.astro';
+import Brodkrumme from '../../../components/Brodkrumme.astro';
+import BladModal from '../../../components/BladModal.astro';
+import { hentUdgivere, hentSerier, hentBlade, thumbUrl, sammenlignNumre, formatPris } from '../../../lib/arkiv.js';
+
+export async function getStaticPaths() {
+  const udgivere = await hentUdgivere();
+  const serier = await hentSerier();
+  const blade = await hentBlade();
+
+  // Saml bladene pr. serie én gang, så vi ikke skal søge i 34.000 blade for hver side
+  const bladePrSerie = {};
+  for (const blad of blade) {
+    bladePrSerie[blad.series_id] ??= [];
+    bladePrSerie[blad.series_id].push(blad);
+  }
+
+  return serier.map((serie) => ({
+    params: { udgiver: serie.publisher_id, serie: String(serie.id) },
+    props: {
+      serie,
+      udgiver: udgivere.find((u) => u.id === serie.publisher_id),
+      blade: bladePrSerie[serie.id] ?? [],
+    },
+  }));
+}
+
+const { serie, udgiver, blade } = Astro.props;
+
+// Del bladene op i år. Blade med "1995 eller tidligere" får deres egen række.
+const aargange = {};
+for (const blad of blade) {
+  const noegle = blad.year_is_floor ? `${blad.year} eller tidligere` : String(blad.year);
+  aargange[noegle] ??= [];
+  aargange[noegle].push(blad);
+}
+
+const raekker = Object.entries(aargange)
+  .sort(([a], [b]) => parseInt(a) - parseInt(b)) // ældste år først
+  .map(([aar, bladeIAaret]) => ({ aar, blade: bladeIAaret.sort(sammenlignNumre) }));
+---
+
+<Layout title={`${serie.name} – ${udgiver.name} | Fantask`}>
+  <Brodkrumme
+    links={[
+      { tekst: 'Arkivet', href: '/arkiv/' },
+      { tekst: udgiver.name, href: `/arkiv/${udgiver.id}/` },
+      { tekst: serie.name },
+    ]}
+  />
+
+  <h1>{serie.name}</h1>
+  <p class="intro">{udgiver.name} · {blade.length} blade</p>
+
+  {raekker.map((raekke) => (
+    <section class="aargang">
+      <h2>{raekke.aar}</h2>
+      <ul class="blad-raekke">
+        {raekke.blade.map((blad) => (
+          <li>
+            <button
+              class="blad"
+              data-blad
+              data-id={blad.id}
+              data-titel={blad.title}
+              data-pris={blad.price_dkk}
+              data-pris-tekst={formatPris(blad.price_dkk)}
+              data-status={blad.status}
+              data-billede={blad.cover_large_url ?? '/ingen-billede.svg'}
+              data-thumb={thumbUrl(blad) ?? '/ingen-billede.svg'}
+            >
+              <img src={thumbUrl(blad) ?? '/ingen-billede.svg'} alt="" width="150" height="225" loading="lazy" />
+              <span>Nr. {blad.issue || '–'}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <BladModal serieId={serie.id} />
+</Layout>

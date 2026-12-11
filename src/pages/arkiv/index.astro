@@ -1,0 +1,29 @@
+---
+// Arkivets forside: oversigt over alle udgivere.
+import Layout from '../../layouts/Layout.astro';
+import Brodkrumme from '../../components/Brodkrumme.astro';
+import { hentUdgivere } from '../../lib/arkiv.js';
+
+const udgivere = (await hentUdgivere())
+  .filter((u) => u.series_count > 0)
+  .sort((a, b) => b.comic_count - a.comic_count); // de største udgivere først
+---
+
+<Layout title="Arkivet – amerikanske blade | Fantask">
+  <Brodkrumme links={[{ tekst: 'Arkivet' }]} />
+
+  <h1>Arkivet</h1>
+  <p class="intro">Udforsk Fantasks amerikanske blade. Vælg en udgiver for at se deres serier.</p>
+
+  <ul class="kort-grid">
+    {udgivere.map((udgiver) => (
+      <li>
+        <a href={`/arkiv/${udgiver.id}/`} class="kort">
+          <h2>{udgiver.name}</h2>
+          <p>{udgiver.series_count} serier · {udgiver.comic_count} blade</p>
+          <p class="kort-aar">{udgiver.year_first}–{udgiver.year_last}</p>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Layout>

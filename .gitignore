@@ -27,3 +27,6 @@ scripts/
 supabase/
 importdata.md
 scrape.py
+
+# Lokale forsidebilleder (30 MB) – ikke i git endnu
+public/thumbs/
