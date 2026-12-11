@@ -1,20 +1,56 @@
 ---
-// Sidehoved med logo og navigation.
-// Nye sider tilføjes i listen herunder.
-const links = [
-  { href: '/', tekst: 'Forside' },
+// Sidehoved med logo, kurv og hovedmenu.
+// Mobil: menuen skjules bag en burger-knap. Desktop: menuen vises som faneblade.
+// Kun "Arkivet" virker i denne prototype.
+import Kurv from './Kurv.astro';
+
+const menupunkter = [
+  { tekst: 'Tegneserier', href: '#' },
+  { tekst: 'Bøger', href: '#' },
+  { tekst: 'Arkivet', href: '/arkiv/' },
+  { tekst: 'Spil', href: '#' },
+  { tekst: 'Merchandise', href: '#' },
+  { tekst: 'Film', href: '#' },
+  { tekst: 'Gavekort', href: '#' },
 ];
+
+// Marker det aktive faneblad ud fra sidens URL
+const erIArkivet = Astro.url.pathname.startsWith('/arkiv');
 ---
 
 <header class="site-header">
-  <div class="container site-header__inner">
+  <div class="container header-top">
     <a href="/" class="logo">Fantask</a>
-    <nav aria-label="Hovedmenu">
-      <ul class="nav-list">
-        {links.map((link) => (
-          <li><a href={link.href}>{link.tekst}</a></li>
-        ))}
-      </ul>
-    </nav>
+
+    <div class="header-handlinger">
+      <Kurv />
+      <button class="burger" aria-expanded="false" aria-controls="hovedmenu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
+
+  <nav id="hovedmenu" class="hovedmenu" aria-label="Hovedmenu">
+    <ul class="container">
+      {menupunkter.map((punkt) => (
+        <li>
+          <a href={punkt.href} aria-current={punkt.href === '/arkiv/' && erIArkivet ? 'page' : undefined}>
+            {punkt.tekst}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
 </header>
+
+<script>
+  // Burger-menu: åbn/luk menuen på mobil
+  const burger = document.querySelector('.burger');
+  const menu = document.querySelector('#hovedmenu');
+
+  burger.addEventListener('click', () => {
+    const erAaben = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!erAaben));
+    menu.classList.toggle('er-aaben', !erAaben);
+  });
+</script>

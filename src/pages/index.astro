@@ -1,29 +1,24 @@
 ---
-// Forsiden. Data hentes fra Supabase, når sitet bygges.
+// Forside (dummy). Kun elementet om Arkivet linker videre.
 import Layout from '../layouts/Layout.astro';
-import ComicCard from '../components/ComicCard.astro';
-import { hentData } from '../lib/supabase.js';
-
-let comics = [];
-let fejl = null;
-
-try {
-  comics = await hentData(
-    'comics',
-    'select=id,title,year,price_dkk,cover_thumb_url&status=eq.available&image_status=eq.ok&order=year.desc&limit=12'
-  );
-} catch (e) {
-  fejl = e.message;
-}
 ---
 
-<Layout title="Fantask – Forside">
-  <h1>Fantask</h1>
-  <p>Nyheder fra butikken</p>
+<Layout title="Fantask – tegneserier, bøger og spil">
+  <section class="hero">
+    <h1>Velkommen til Fantask</h1>
+    <p>Danmarks ældste tegneseriebutik.</p>
+  </section>
 
-  {fejl && <p class="fejl">{fejl}</p>}
+  <a href="/arkiv/" class="arkiv-teaser">
+    <span class="arkiv-teaser-label">Nyt</span>
+    <h2>Arkivet</h2>
+    <p>Gå på opdagelse i over 34.000 amerikanske blade – sorteret efter udgiver, serie og år.</p>
+    <span class="knap">Gå til arkivet</span>
+  </a>
 
-  <section class="grid">
-    {comics.map((comic) => <ComicCard comic={comic} />)}
+  <section class="dummy-grid" aria-label="Pladsholdere">
+    <div class="dummy">Nyheder</div>
+    <div class="dummy">Tilbud</div>
+    <div class="dummy">Events</div>
   </section>
 </Layout>

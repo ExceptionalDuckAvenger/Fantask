@@ -1,7 +1,8 @@
 /* =========================================
    Global CSS – mobile first
    Standard-styles er til mobil.
-   Media queries længere nede tilføjer til større skærme.
+   Media queries nederst tilføjer layout til tablet (768px) og desktop (1024px).
+   Filen er delt op i sektioner, én pr. del af sitet.
    ========================================= */
 
 /* ---------- Variabler ---------- */
@@ -10,10 +11,12 @@
   --farve-baggrund: #fff;
   --farve-accent: #c8102e;
   --farve-graa: #f2f2f2;
+  --farve-kant: #ddd;
 
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --afstand: 1rem;
+  --radius: 6px;
   --max-bredde: 1200px;
 }
 
@@ -42,6 +45,28 @@ a {
   color: inherit;
 }
 
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: var(--afstand) 0 0.25rem;
+}
+
+.intro {
+  margin: 0 0 calc(var(--afstand) * 1.5);
+  color: #555;
+}
+
 /* ---------- Layout ---------- */
 .container {
   width: 100%;
@@ -50,17 +75,36 @@ a {
   padding: 0 var(--afstand);
 }
 
-/* ---------- Header (flex) ---------- */
+.knap {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--farve-accent);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.knap:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+/* ---------- Header ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   background: var(--farve-tekst);
   color: var(--farve-baggrund);
 }
 
-.site-header__inner {
+.header-top {
   display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding-block: var(--afstand);
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 0.75rem;
 }
 
 .logo {
@@ -69,13 +113,342 @@ a {
   text-decoration: none;
 }
 
-.nav-list {
+.header-handlinger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Burger-knap (tre streger) */
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.6rem;
+  background: none;
+  border: 0;
+}
+
+.burger span {
+  width: 24px;
+  height: 2px;
+  background: var(--farve-baggrund);
+}
+
+/* Menu: skjult på mobil, indtil burgeren åbner den */
+.hovedmenu {
+  display: none;
+  border-top: 1px solid #333;
+}
+
+.hovedmenu.er-aaben {
+  display: block;
+}
+
+.hovedmenu ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.hovedmenu a {
+  display: block;
+  padding: 0.75rem 0;
+  text-decoration: none;
+}
+
+.hovedmenu a[aria-current='page'] {
+  color: var(--farve-accent);
+  font-weight: 700;
+}
+
+/* ---------- Kurv ---------- */
+.kurv {
+  position: relative;
+}
+
+.kurv-knap {
+  position: relative;
+  padding: 0.5rem;
+  background: none;
+  border: 0;
+  color: inherit;
+}
+
+.kurv-taeller {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 1.25rem;
+  padding: 0 0.25rem;
+  border-radius: 999px;
+  background: var(--farve-accent);
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  text-align: center;
+}
+
+.kurv-panel {
+  position: fixed;
+  top: 60px;
+  left: var(--afstand);
+  right: var(--afstand);
+  padding: var(--afstand);
+  border-radius: var(--radius);
+  background: var(--farve-baggrund);
+  color: var(--farve-tekst);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.25);
+}
+
+.kurv-panel h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.kurv-liste {
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.kurv-vare {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--farve-kant);
+  font-size: 0.875rem;
+}
+
+.kurv-vare span {
+  flex: 1;
+}
+
+.fjern {
+  background: none;
+  border: 0;
+}
+
+.kurv-total {
+  font-weight: 700;
+}
+
+/* ---------- Brødkrumme ---------- */
+.brodkrumme ol {
   display: flex;
   flex-wrap: wrap;
+  gap: 0.25rem;
+  padding-top: var(--afstand);
+  font-size: 0.875rem;
+}
+
+.brodkrumme li + li::before {
+  content: '›';
+  margin-right: 0.25rem;
+}
+
+/* ---------- Forside (dummy) ---------- */
+.hero {
+  padding-block: calc(var(--afstand) * 2);
+}
+
+.arkiv-teaser {
+  display: block;
+  padding: calc(var(--afstand) * 1.5);
+  border-radius: var(--radius);
+  background: var(--farve-tekst);
+  color: var(--farve-baggrund);
+  text-decoration: none;
+}
+
+.arkiv-teaser h2 {
+  margin: 0.25rem 0;
+  font-size: 2rem;
+}
+
+.arkiv-teaser-label {
+  color: var(--farve-accent);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dummy-grid {
+  display: grid;
   gap: var(--afstand);
-  list-style: none;
+  margin-top: calc(var(--afstand) * 2);
+}
+
+.dummy {
+  display: grid;
+  place-items: center;
+  height: 150px;
+  border-radius: var(--radius);
+  background: var(--farve-graa);
+  color: #777;
+}
+
+/* ---------- Arkiv: udgivere (grid af kort) ---------- */
+.kort-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--afstand);
+}
+
+.kort {
+  display: block;
+  height: 100%;
+  padding: var(--afstand);
+  border: 1px solid var(--farve-kant);
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+.kort:hover {
+  border-color: var(--farve-tekst);
+}
+
+.kort h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.kort p {
   margin: 0;
+  font-size: 0.875rem;
+}
+
+.kort-aar {
+  color: #777;
+}
+
+/* ---------- Arkiv: serier hos en udgiver ---------- */
+.serie-liste a {
+  display: flex;
+  flex-direction: column;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--farve-kant);
+  text-decoration: none;
+}
+
+.serie-liste a:hover .serie-navn {
+  text-decoration: underline;
+}
+
+.serie-navn {
+  font-weight: 600;
+}
+
+.serie-info {
+  font-size: 0.875rem;
+  color: #777;
+}
+
+/* ---------- Arkiv: en serie, én række pr. år ---------- */
+.aargang h2 {
+  margin: var(--afstand) 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+/* Rækken kan scrolles sidelæns */
+.blad-raekke {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.75rem;
+}
+
+.blad-raekke li {
+  flex: 0 0 120px;
+  scroll-snap-align: start;
+}
+
+.blad {
+  width: 100%;
   padding: 0;
+  background: none;
+  border: 0;
+  text-align: left;
+}
+
+.blad img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--farve-graa);
+}
+
+.blad span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.blad:hover img {
+  outline: 2px solid var(--farve-accent);
+}
+
+/* ---------- Modal ---------- */
+.blad-modal {
+  width: calc(100% - 2rem);
+  max-width: 800px;
+  max-height: 90vh;
+  padding: var(--afstand);
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.blad-modal::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.modal-luk {
+  float: right;
+  background: none;
+  border: 0;
+  font-size: 1.25rem;
+}
+
+.modal-indhold {
+  display: flex;
+  flex-direction: column;
+  gap: var(--afstand);
+}
+
+.modal-billede {
+  width: 60%;
+  margin: 0 auto;
+}
+
+.modal-titel {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.modal-pris {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.modal-status {
+  color: var(--farve-accent);
+}
+
+.modal-kreatorer {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.modal-relationer h3 {
+  margin: var(--afstand) 0 0.25rem;
+  font-size: 1rem;
+}
+
+.modal-relationer li {
+  font-size: 0.875rem;
+  padding-block: 0.15rem;
 }
 
 /* ---------- Footer ---------- */
@@ -85,38 +458,53 @@ a {
   background: var(--farve-graa);
 }
 
-/* ---------- Grid til kort ---------- */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr); /* mobil: 2 kolonner */
-  gap: var(--afstand);
-}
-
-.card h3 {
-  font-size: 1rem;
-  margin: 0.5rem 0 0;
-}
-
-.card p {
-  margin: 0;
-}
-
-.fejl {
-  color: var(--farve-accent);
-}
-
 /* =========================================
    Tablet (min. 768px)
    ========================================= */
 @media (min-width: 768px) {
-  .site-header__inner {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+  h1 {
+    font-size: 2.25rem;
   }
 
-  .grid {
+  .kort-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .serie-liste {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: calc(var(--afstand) * 2);
+  }
+
+  .blad-raekke li {
+    flex-basis: 150px;
+  }
+
+  .dummy-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Modal: billede til venstre, tekst til højre */
+  .modal-indhold {
+    flex-direction: row;
+  }
+
+  .modal-billede {
+    width: 40%;
+    margin: 0;
+  }
+
+  .modal-tekst {
+    flex: 1;
+  }
+
+  /* Kurven folder ud under ikonet i stedet for over hele bredden */
+  .kurv-panel {
+    position: absolute;
+    top: 100%;
+    left: auto;
+    right: 0;
+    width: 340px;
   }
 }
 
@@ -124,7 +512,39 @@ a {
    Desktop (min. 1024px)
    ========================================= */
 @media (min-width: 1024px) {
-  .grid {
+  /* Burger skjules, menuen vises som faneblade */
+  .burger {
+    display: none;
+  }
+
+  .hovedmenu {
+    display: block;
+  }
+
+  .hovedmenu ul {
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+
+  .hovedmenu a {
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+
+  .hovedmenu a:hover {
+    background: #333;
+  }
+
+  .hovedmenu a[aria-current='page'] {
+    background: var(--farve-baggrund);
+    color: var(--farve-tekst);
+  }
+
+  .kort-grid {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .serie-liste {
+    grid-template-columns: repeat(3, 1fr);
   }
 }

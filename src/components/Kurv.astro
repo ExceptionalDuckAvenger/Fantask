@@ -1,0 +1,64 @@
+---
+// Kurv-ikon med tæller. Klik folder kurven ud med varer, total og knap til kassen.
+// Indholdet bygges med JavaScript, fordi kurven ligger i browserens localStorage.
+---
+
+<div class="kurv">
+  <button class="kurv-knap" aria-expanded="false" aria-controls="kurv-panel" aria-label="Kurv">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M6 6h15l-1.5 9h-12z" /><path d="M6 6 5 3H2" /><circle cx="9" cy="20" r="1.5" /><circle cx="18" cy="20" r="1.5" />
+    </svg>
+    <span class="kurv-taeller">0</span>
+  </button>
+
+  <div id="kurv-panel" class="kurv-panel" hidden>
+    <h2>Kurv</h2>
+    <ul class="kurv-liste"></ul>
+    <p class="kurv-total"></p>
+    <a href="/kassen/" class="knap">Til kassen</a>
+  </div>
+</div>
+
+<script>
+  import { hentKurv, fjernFraKurv, antalIKurv, totalPris } from '../scripts/kurv.js';
+
+  const knap = document.querySelector('.kurv-knap');
+  const panel = document.querySelector('#kurv-panel');
+  const taeller = document.querySelector('.kurv-taeller');
+  const liste = document.querySelector('.kurv-liste');
+  const total = document.querySelector('.kurv-total');
+
+  function visKurv() {
+    const kurv = hentKurv();
+    taeller.textContent = antalIKurv();
+
+    if (kurv.length === 0) {
+      liste.innerHTML = '<li>Kurven er tom</li>';
+      total.textContent = '';
+      return;
+    }
+
+    liste.innerHTML = '';
+    for (const vare of kurv) {
+      const li = document.createElement('li');
+      li.className = 'kurv-vare';
+      li.innerHTML = `
+        <img src="${vare.billede}" alt="" width="40" height="60">
+        <span>${vare.antal} × ${vare.titel}</span>
+        <button class="fjern" aria-label="Fjern ${vare.titel}">✕</button>
+      `;
+      li.querySelector('.fjern').addEventListener('click', () => fjernFraKurv(vare.id));
+      liste.append(li);
+    }
+    total.textContent = `Total: ${totalPris().toLocaleString('da-DK')} kr.`;
+  }
+
+  knap.addEventListener('click', () => {
+    const erAaben = knap.getAttribute('aria-expanded') === 'true';
+    knap.setAttribute('aria-expanded', String(!erAaben));
+    panel.hidden = erAaben;
+  });
+
+  window.addEventListener('kurv-opdateret', visKurv);
+  visKurv();
+</script>

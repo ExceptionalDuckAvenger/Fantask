@@ -1,0 +1,43 @@
+---
+// Én udgiver: oversigt over udgiverens serier, sorteret alfabetisk.
+// getStaticPaths laver én side pr. udgiver, når sitet bygges, fx /arkiv/marvel/
+import Layout from '../../../layouts/Layout.astro';
+import Brodkrumme from '../../../components/Brodkrumme.astro';
+import { hentUdgivere, hentSerier } from '../../../lib/arkiv.js';
+
+export async function getStaticPaths() {
+  const udgivere = await hentUdgivere();
+  const serier = await hentSerier();
+
+  return udgivere.map((udgiver) => ({
+    params: { udgiver: udgiver.id },
+    props: {
+      udgiver,
+      serier: serier.filter((s) => s.publisher_id === udgiver.id),
+    },
+  }));
+}
+
+const { udgiver, serier } = Astro.props;
+---
+
+<Layout title={`${udgiver.name} – Arkivet | Fantask`}>
+  <Brodkrumme links={[{ tekst: 'Arkivet', href: '/arkiv/' }, { tekst: udgiver.name }]} />
+
+  <h1>{udgiver.name}</h1>
+  <p class="intro">{serier.length} serier · {udgiver.comic_count} blade</p>
+
+  <ul class="serie-liste">
+    {serier.map((serie) => (
+      <li>
+        <a href={`/arkiv/${udgiver.id}/${serie.id}/`}>
+          <span class="serie-navn">{serie.name}</span>
+          <span class="serie-info">
+            {serie.year_first === serie.year_last ? serie.year_first : `${serie.year_first}–${serie.year_last}`}
+            · {serie.comic_count} blade
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Layout>
