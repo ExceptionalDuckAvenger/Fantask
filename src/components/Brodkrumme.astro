@@ -1,0 +1,13 @@
+---
+// Viser hvor man er: Arkivet › Marvel › Spider-Man
+// Brug: <Brodkrumme links={[{ tekst: 'Arkivet', href: '/arkiv/' }, { tekst: 'Marvel' }]} />
+const { links } = Astro.props;
+---
+
+<nav class="brodkrumme" aria-label="Brødkrumme">
+  <ol>
+    {links.map((link) => (
+      <li>{link.href ? <a href={link.href}>{link.tekst}</a> : <span aria-current="page">{link.tekst}</span>}</li>
+    ))}
+  </ol>
+</nav>
