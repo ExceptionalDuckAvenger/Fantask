@@ -27,4 +27,3 @@ scripts/
 supabase/
 importdata.md
 scrape.py
-.env.example
