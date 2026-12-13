@@ -62,6 +62,16 @@ h1 {
   margin: var(--afstand) 0 0.25rem;
 }
 
+/* Skjuler tekst visuelt, men skærmlæsere læser den stadig (fx labels) */
+.skjult {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .intro {
   margin: 0 0 calc(var(--afstand) * 1.5);
   color: #555;
@@ -161,6 +171,42 @@ h1 {
   font-weight: 700;
 }
 
+/* ---------- Søgefelt i topbaren ---------- */
+/* Mobil: kun luppen. Klik folder feltet ud under topbaren. */
+.top-soeg {
+  display: flex;
+  align-items: center;
+}
+
+.top-soeg-felt {
+  display: none;
+  position: absolute;
+  left: var(--afstand);
+  right: var(--afstand);
+  top: 100%;
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-radius: var(--radius);
+  font: inherit;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.25);
+}
+
+.top-soeg.er-aaben .top-soeg-felt {
+  display: block;
+}
+
+.top-soeg-knap {
+  padding: 0.5rem;
+  background: none;
+  border: 0;
+  color: inherit;
+}
+
+.header-top {
+  position: relative; /* så det udfoldede søgefelt placeres under topbaren */
+}
+
 /* ---------- Kurv ---------- */
 .kurv {
   position: relative;
@@ -251,12 +297,37 @@ h1 {
 }
 
 .arkiv-teaser {
+  position: relative;
   display: block;
+  overflow: hidden;
   padding: calc(var(--afstand) * 1.5);
   border-radius: var(--radius);
   background: var(--farve-tekst);
   color: var(--farve-baggrund);
   text-decoration: none;
+}
+
+/* Collagen ligger bag teksten. 18x3 forsider har formatet 4:1.
+   Den fylder hele boksens højde og centreres. På mobil er boksen højere end 4:1,
+   så collagen bliver bredere end boksen, og man ser midten af tidslinjen. */
+.arkiv-teaser .collage {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 100%;
+  min-width: 100%;
+  aspect-ratio: 4 / 1;
+  transform: translateX(-50%);
+}
+
+/* Mørkt lag over collagen, så den hvide tekst kan læses */
+.arkiv-teaser .collage::after {
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0.45));
+}
+
+.arkiv-teaser-tekst {
+  position: relative; /* lægger teksten over collagen */
+  max-width: 32rem;
 }
 
 .arkiv-teaser h2 {
@@ -285,38 +356,129 @@ h1 {
   color: #777;
 }
 
-/* ---------- Arkiv: udgivere (grid af kort) ---------- */
+/* ---------- Arkiv: sektioner ---------- */
+.sektion {
+  margin-top: calc(var(--afstand) * 2);
+}
+
+.sektion h2 {
+  margin: 0 0 var(--afstand);
+  font-size: 1.4rem;
+}
+
+.se-alle {
+  display: inline-block;
+  margin-top: var(--afstand);
+  font-weight: 600;
+}
+
+/* ---------- Kort (udgiver, franchise, serie) ---------- */
 .kort-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr; /* mobil: ét kort i bredden */
   gap: var(--afstand);
 }
 
 .kort {
-  display: block;
+  position: relative;
   height: 100%;
-  padding: var(--afstand);
   border: 1px solid var(--farve-kant);
   border-radius: var(--radius);
-  text-decoration: none;
+  overflow: hidden;
 }
 
 .kort:hover {
   border-color: var(--farve-tekst);
 }
 
-.kort h2 {
+/* Linket i overskriften dækker hele kortet, så hele kortet kan klikkes */
+.kort-navn a {
+  text-decoration: none;
+}
+
+.kort-navn a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.kort-tekst {
+  padding: 0.75rem var(--afstand);
+}
+
+.kort-type {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--farve-accent);
+}
+
+.kort-navn {
   margin: 0 0 0.25rem;
   font-size: 1.1rem;
 }
 
-.kort p {
-  margin: 0;
+.kort-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
   font-size: 0.875rem;
+  color: #555;
 }
 
-.kort-aar {
-  color: #777;
+/* Det store kort øverst på en side: kun tekst, ingen ramme */
+.kort--stor {
+  margin-top: var(--afstand);
+  border: 0;
+}
+
+.kort--stor .kort-tekst {
+  padding: 0;
+}
+
+.kort--stor .kort-navn {
+  font-size: 1.75rem;
+}
+
+.kort--stor .kort-info {
+  font-size: 1rem;
+}
+
+/* ---------- Collage (samlet thumbnail) ---------- */
+/* Altid 2:1. Med 6x2 og 3x1 får hver forside præcis sit eget format (2:3). */
+.collage {
+  position: relative;
+  display: grid;
+  aspect-ratio: 2 / 1;
+  background: var(--farve-graa);
+}
+
+.collage--6x2 { grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(2, 1fr); }
+.collage--3x1 { grid-template-columns: repeat(3, 1fr); }
+.collage--2x1 { grid-template-columns: repeat(2, 1fr); }
+.collage--1x1 { grid-template-columns: 1fr; }
+.collage--18x3 { grid-template-columns: repeat(18, 1fr); grid-template-rows: repeat(3, 1fr); }
+
+.collage img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+
+/* Ét enkelt cover beskæres fra toppen, så titlen ses */
+.collage--1x1 img {
+  object-position: top;
+}
+
+/* Vignette: svag, sort indre skygge, der samler billederne */
+.collage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 2.5rem rgb(0 0 0 / 0.35);
+  pointer-events: none;
 }
 
 /* ---------- Arkiv: serier hos en udgiver ---------- */
@@ -347,17 +509,28 @@ h1 {
   font-size: 1.25rem;
 }
 
-/* Rækken kan scrolles sidelæns */
+/* Rækken kan scrolles sidelæns. Scrollbaren er skjult, pilene bruges i stedet. */
+.raekke {
+  --blad-bredde: 120px;
+  position: relative;
+}
+
 .blad-raekke {
   display: flex;
   gap: 0.75rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   padding-bottom: 0.75rem;
+  scrollbar-width: none; /* Firefox, Chrome, Edge */
+}
+
+.blad-raekke::-webkit-scrollbar {
+  display: none; /* Safari */
 }
 
 .blad-raekke li {
-  flex: 0 0 120px;
+  flex: 0 0 var(--blad-bredde);
+  min-width: 0; /* ellers kan en lang tekst gøre elementet (og billedet) bredere */
   scroll-snap-align: start;
 }
 
@@ -381,13 +554,48 @@ h1 {
   display: block;
   margin-top: 0.25rem;
   font-size: 0.875rem;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere; /* lange numre/titler går i flere linjer */
 }
 
 .blad:hover img {
   outline: 2px solid var(--farve-accent);
+}
+
+/* Runde pile, lodret midt på forsiderne. Skjult indtil der er noget at scrolle til. */
+.pil {
+  position: absolute;
+  top: calc(var(--blad-bredde) * 1.5 / 2); /* forsidens højde er 1,5 x bredden */
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--farve-tekst);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.3);
+  transform: translateY(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.pil--venstre {
+  left: 0.5rem;
+}
+
+.pil--hoejre {
+  right: 0.5rem;
+}
+
+.pil.er-synlig {
+  opacity: 1;
+  visibility: visible;
+}
+
+.pil:hover {
+  background: var(--farve-baggrund);
 }
 
 /* ---------- Modal ---------- */
@@ -451,6 +659,63 @@ h1 {
   padding-block: 0.15rem;
 }
 
+/* ---------- Søgesiden ---------- */
+.soeg-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: var(--afstand);
+}
+
+.soeg-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--farve-kant);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.soeg-status {
+  color: #555;
+}
+
+/* Blade i søgeresultatet: grid af forsider */
+.soeg-blade {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--afstand);
+}
+
+.soeg-blad {
+  display: block;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.soeg-blad img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  margin-bottom: 0.25rem;
+  border-radius: 4px;
+  background: var(--farve-graa);
+}
+
+.soeg-blad span {
+  display: block;
+}
+
+.soeg-pris {
+  font-weight: 700;
+}
+
+.sider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: calc(var(--afstand) * 1.5);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: calc(var(--afstand) * 3);
@@ -467,8 +732,9 @@ h1 {
   }
 
   .kort-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
+
 
   .serie-liste {
     display: grid;
@@ -476,8 +742,12 @@ h1 {
     column-gap: calc(var(--afstand) * 2);
   }
 
-  .blad-raekke li {
-    flex-basis: 150px;
+  .raekke {
+    --blad-bredde: 150px;
+  }
+
+  .soeg-blade {
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .dummy-grid {
@@ -512,6 +782,20 @@ h1 {
    Desktop (min. 1024px)
    ========================================= */
 @media (min-width: 1024px) {
+  /* Søgefeltet er altid synligt i topbaren */
+  .top-soeg-felt {
+    display: block;
+    position: static;
+    width: 16rem;
+    margin: 0;
+    padding: 0.4rem 0.75rem;
+    box-shadow: none;
+  }
+
+  .soeg-blade {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
   /* Burger skjules, menuen vises som faneblade */
   .burger {
     display: none;
@@ -541,7 +825,7 @@ h1 {
   }
 
   .kort-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .serie-liste {

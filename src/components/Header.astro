@@ -16,6 +16,9 @@ const menupunkter = [
 
 // Marker det aktive faneblad ud fra sidens URL
 const erIArkivet = Astro.url.pathname.startsWith('/arkiv');
+
+// Søgesiden har sit eget søgefelt, så her skjules det i topbaren
+const erPaaSoegesiden = Astro.url.pathname.startsWith('/soeg');
 ---
 
 <header class="site-header">
@@ -23,6 +26,17 @@ const erIArkivet = Astro.url.pathname.startsWith('/arkiv');
     <a href="/" class="logo">Fantask</a>
 
     <div class="header-handlinger">
+      {!erPaaSoegesiden && (
+        <form class="top-soeg" action="/soeg/" method="get" role="search">
+          <label for="top-soeg-felt" class="skjult">Søg i arkivet</label>
+          <input id="top-soeg-felt" class="top-soeg-felt" type="search" name="q" placeholder="Søg i arkivet" minlength="2" required />
+          <button class="top-soeg-knap" aria-label="Søg">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" />
+            </svg>
+          </button>
+        </form>
+      )}
       <Kurv />
       <button class="burger" aria-expanded="false" aria-controls="hovedmenu" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -44,6 +58,27 @@ const erIArkivet = Astro.url.pathname.startsWith('/arkiv');
 </header>
 
 <script>
+  // Søgning på mobil: første klik på luppen folder feltet ud, næste klik søger.
+  // På desktop er feltet altid synligt, og luppen søger med det samme.
+  const soeg = document.querySelector('.top-soeg');
+  if (soeg) {
+    const felt = soeg.querySelector('.top-soeg-felt');
+    const erDesktop = window.matchMedia('(min-width: 1024px)');
+
+    soeg.querySelector('.top-soeg-knap').addEventListener('click', (event) => {
+      if (!erDesktop.matches && !soeg.classList.contains('er-aaben')) {
+        event.preventDefault();
+        soeg.classList.add('er-aaben');
+        felt.focus();
+      }
+    });
+
+    // Luk feltet igen, hvis man klikker væk fra det uden at have skrevet noget
+    felt.addEventListener('blur', () => {
+      if (felt.value === '') soeg.classList.remove('er-aaben');
+    });
+  }
+
   // Burger-menu: åbn/luk menuen på mobil
   const burger = document.querySelector('.burger');
   const menu = document.querySelector('#hovedmenu');

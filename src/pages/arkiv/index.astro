@@ -1,29 +1,36 @@
 ---
-// Arkivets forside: oversigt over alle udgivere.
+// Arkivets forside: de 6 største figurer/hold/franchises og de 6 største udgivere.
 import Layout from '../../layouts/Layout.astro';
 import Brodkrumme from '../../components/Brodkrumme.astro';
-import { hentUdgivere } from '../../lib/arkiv.js';
+import Kort from '../../components/Kort.astro';
+import { hentArkiv, kortForFranchise, kortForUdgiver } from '../../lib/arkiv.js';
 
-const udgivere = (await hentUdgivere())
-  .filter((u) => u.series_count > 0)
-  .sort((a, b) => b.comic_count - a.comic_count); // de største udgivere først
+const arkiv = await hentArkiv();
+const flestBlade = (a, b) => b.comic_count - a.comic_count;
+
+const topFranchises = [...arkiv.franchises].sort(flestBlade).slice(0, 6);
+const topUdgivere = [...arkiv.udgivere].sort(flestBlade).slice(0, 6);
 ---
 
 <Layout title="Arkivet – amerikanske blade | Fantask">
   <Brodkrumme links={[{ tekst: 'Arkivet' }]} />
 
   <h1>Arkivet</h1>
-  <p class="intro">Udforsk Fantasks amerikanske blade. Vælg en udgiver for at se deres serier.</p>
+  <p class="intro">Udforsk Fantasks amerikanske blade – efter figur, hold, franchise eller udgiver.</p>
 
-  <ul class="kort-grid">
-    {udgivere.map((udgiver) => (
-      <li>
-        <a href={`/arkiv/${udgiver.id}/`} class="kort">
-          <h2>{udgiver.name}</h2>
-          <p>{udgiver.series_count} serier · {udgiver.comic_count} blade</p>
-          <p class="kort-aar">{udgiver.year_first}–{udgiver.year_last}</p>
-        </a>
-      </li>
-    ))}
-  </ul>
+  <section class="sektion">
+    <h2>Figurer, hold og franchises</h2>
+    <ul class="kort-grid">
+      {topFranchises.map((f) => <li><Kort {...kortForFranchise(f, arkiv)} /></li>)}
+    </ul>
+    <a href="/arkiv/franchises/" class="se-alle">Se alle figurer, hold og franchises ({arkiv.franchises.length})</a>
+  </section>
+
+  <section class="sektion">
+    <h2>Udgivere</h2>
+    <ul class="kort-grid">
+      {topUdgivere.map((u) => <li><Kort {...kortForUdgiver(u, arkiv)} /></li>)}
+    </ul>
+    <a href="/arkiv/udgivere/" class="se-alle">Se alle udgivere ({arkiv.udgivere.length})</a>
+  </section>
 </Layout>
