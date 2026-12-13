@@ -1,0 +1,44 @@
+---
+// Alle serier hos en udgiver, alfabetisk. Vist som en tekstliste, fordi store
+// udgivere har tusindvis af serier (Marvel: 2.578), og kort med billeder ville gøre siden tung.
+import Layout from '../../../layouts/Layout.astro';
+import Brodkrumme from '../../../components/Brodkrumme.astro';
+import { hentArkiv, aarSpaend } from '../../../lib/arkiv.js';
+
+export async function getStaticPaths() {
+  const arkiv = await hentArkiv();
+  return arkiv.udgivere.map((udgiver) => ({
+    params: { udgiver: udgiver.id },
+    props: { udgiver },
+  }));
+}
+
+const { udgiver } = Astro.props;
+const arkiv = await hentArkiv();
+const serier = arkiv.seriePrUdgiver.get(udgiver.id) ?? []; // allerede sorteret efter navn
+---
+
+<Layout title={`Alle serier hos ${udgiver.name} – Arkivet | Fantask`}>
+  <Brodkrumme
+    links={[
+      { tekst: 'Arkivet', href: '/arkiv/' },
+      { tekst: 'Udgivere', href: '/arkiv/udgivere/' },
+      { tekst: udgiver.name, href: `/arkiv/${udgiver.id}/` },
+      { tekst: 'Alle serier' },
+    ]}
+  />
+
+  <h1>Alle serier hos {udgiver.name}</h1>
+  <p class="intro">{serier.length} serier, alfabetisk.</p>
+
+  <ul class="serie-liste">
+    {serier.map((serie) => (
+      <li>
+        <a href={`/arkiv/${udgiver.id}/${serie.id}/`}>
+          <span class="serie-navn">{serie.name}</span>
+          <span class="serie-info">{aarSpaend(serie.year_first, serie.year_last)} · {serie.comic_count} blade</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Layout>

@@ -129,7 +129,7 @@ const { serieId } = Astro.props;
 
         const gruppe = document.createElement('div');
         gruppe.innerHTML = `
-          <h3>${typeNavne[franchise.type]}: ${franchise.name}</h3>
+          <h3>${typeNavne[franchise.type]}: <a href="/arkiv/franchises/${franchise.id}/">${franchise.name}</a></h3>
           <ul>
             ${serier.map((s) => `<li><a href="/arkiv/${s.publisher_id}/${s.id}/">${s.name}</a> (${s.year_first})</li>`).join('')}
           </ul>

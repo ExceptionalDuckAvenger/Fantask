@@ -285,38 +285,123 @@ h1 {
   color: #777;
 }
 
-/* ---------- Arkiv: udgivere (grid af kort) ---------- */
+/* ---------- Arkiv: sektioner ---------- */
+.sektion {
+  margin-top: calc(var(--afstand) * 2);
+}
+
+.sektion h2 {
+  margin: 0 0 var(--afstand);
+  font-size: 1.4rem;
+}
+
+.se-alle {
+  display: inline-block;
+  margin-top: var(--afstand);
+  font-weight: 600;
+}
+
+/* ---------- Kort (udgiver, franchise, serie) ---------- */
 .kort-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr; /* mobil: ét kort i bredden */
   gap: var(--afstand);
 }
 
 .kort {
-  display: block;
+  position: relative;
   height: 100%;
-  padding: var(--afstand);
   border: 1px solid var(--farve-kant);
   border-radius: var(--radius);
-  text-decoration: none;
+  overflow: hidden;
 }
 
 .kort:hover {
   border-color: var(--farve-tekst);
 }
 
-.kort h2 {
+/* Linket i overskriften dækker hele kortet, så hele kortet kan klikkes */
+.kort-navn a {
+  text-decoration: none;
+}
+
+.kort-navn a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.kort-tekst {
+  padding: 0.75rem var(--afstand);
+}
+
+.kort-type {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--farve-accent);
+}
+
+.kort-navn {
   margin: 0 0 0.25rem;
   font-size: 1.1rem;
 }
 
-.kort p {
-  margin: 0;
+.kort-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
   font-size: 0.875rem;
+  color: #555;
 }
 
-.kort-aar {
-  color: #777;
+/* Det store kort øverst på en side */
+.kort--stor {
+  margin-top: var(--afstand);
+}
+
+.kort--stor .kort-navn {
+  font-size: 1.75rem;
+}
+
+.kort--stor .kort-info {
+  font-size: 1rem;
+}
+
+/* ---------- Collage (samlet thumbnail) ---------- */
+/* Altid 2:1. Med 6x2 og 3x1 får hver forside præcis sit eget format (2:3). */
+.collage {
+  position: relative;
+  display: grid;
+  aspect-ratio: 2 / 1;
+  background: var(--farve-graa);
+}
+
+.collage--6x2 { grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(2, 1fr); }
+.collage--3x1 { grid-template-columns: repeat(3, 1fr); }
+.collage--2x1 { grid-template-columns: repeat(2, 1fr); }
+.collage--1x1 { grid-template-columns: 1fr; }
+
+.collage img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+
+/* Ét enkelt cover beskæres fra toppen, så titlen ses */
+.collage--1x1 img {
+  object-position: top;
+}
+
+/* Vignette: svag, sort indre skygge, der samler billederne */
+.collage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 2.5rem rgb(0 0 0 / 0.35);
+  pointer-events: none;
 }
 
 /* ---------- Arkiv: serier hos en udgiver ---------- */
@@ -467,7 +552,14 @@ h1 {
   }
 
   .kort-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Stort kort: collage til venstre, tekst til højre */
+  .kort--stor {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
   }
 
   .serie-liste {
@@ -541,7 +633,7 @@ h1 {
   }
 
   .kort-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .serie-liste {

@@ -4,31 +4,21 @@
 import Layout from '../../../layouts/Layout.astro';
 import Brodkrumme from '../../../components/Brodkrumme.astro';
 import BladModal from '../../../components/BladModal.astro';
-import { hentUdgivere, hentSerier, hentBlade, sammenlignNumre, formatPris } from '../../../lib/arkiv.js';
+import Kort from '../../../components/Kort.astro';
+import { hentArkiv, kortForSerie, sammenlignNumre, formatPris } from '../../../lib/arkiv.js';
 
 export async function getStaticPaths() {
-  const udgivere = await hentUdgivere();
-  const serier = await hentSerier();
-  const blade = await hentBlade();
-
-  // Saml bladene pr. serie én gang, så vi ikke skal søge i 34.000 blade for hver side
-  const bladePrSerie = {};
-  for (const blad of blade) {
-    bladePrSerie[blad.series_id] ??= [];
-    bladePrSerie[blad.series_id].push(blad);
-  }
-
-  return serier.map((serie) => ({
+  const arkiv = await hentArkiv();
+  return arkiv.serier.map((serie) => ({
     params: { udgiver: serie.publisher_id, serie: String(serie.id) },
-    props: {
-      serie,
-      udgiver: udgivere.find((u) => u.id === serie.publisher_id),
-      blade: bladePrSerie[serie.id] ?? [],
-    },
+    props: { serie },
   }));
 }
 
-const { serie, udgiver, blade } = Astro.props;
+const { serie } = Astro.props;
+const arkiv = await hentArkiv();
+const udgiver = arkiv.udgiverMap.get(serie.publisher_id);
+const blade = arkiv.bladePrSerie.get(serie.id) ?? [];
 
 // Del bladene op i år. Blade med "1995 eller tidligere" får deres egen række.
 const aargange = {};
@@ -40,20 +30,20 @@ for (const blad of blade) {
 
 const raekker = Object.entries(aargange)
   .sort(([a], [b]) => parseInt(a) - parseInt(b)) // ældste år først
-  .map(([aar, bladeIAaret]) => ({ aar, blade: bladeIAaret.sort(sammenlignNumre) }));
+  .map(([aar, bladeIAaret]) => ({ aar, blade: [...bladeIAaret].sort(sammenlignNumre) }));
 ---
 
 <Layout title={`${serie.name} – ${udgiver.name} | Fantask`}>
   <Brodkrumme
     links={[
       { tekst: 'Arkivet', href: '/arkiv/' },
+      { tekst: 'Udgivere', href: '/arkiv/udgivere/' },
       { tekst: udgiver.name, href: `/arkiv/${udgiver.id}/` },
       { tekst: serie.name },
     ]}
   />
 
-  <h1>{serie.name}</h1>
-  <p class="intro">{udgiver.name} · {blade.length} blade</p>
+  <Kort {...kortForSerie(serie, arkiv)} stor />
 
   {raekker.map((raekke) => (
     <section class="aargang">

@@ -1,43 +1,63 @@
 ---
-// Én udgiver: oversigt over udgiverens serier, sorteret alfabetisk.
-// getStaticPaths laver én side pr. udgiver, når sitet bygges, fx /arkiv/marvel/
+// Én udgiver: de 6 største figurer/hold/franchises og de 6 største serier hos udgiveren.
+// getStaticPaths laver én side pr. udgiver, fx /arkiv/marvel/
 import Layout from '../../../layouts/Layout.astro';
 import Brodkrumme from '../../../components/Brodkrumme.astro';
-import { hentUdgivere, hentSerier } from '../../../lib/arkiv.js';
+import Kort from '../../../components/Kort.astro';
+import { hentArkiv, kortForUdgiver, kortForFranchise, kortForSerie } from '../../../lib/arkiv.js';
 
 export async function getStaticPaths() {
-  const udgivere = await hentUdgivere();
-  const serier = await hentSerier();
-
-  return udgivere.map((udgiver) => ({
+  const arkiv = await hentArkiv();
+  return arkiv.udgivere.map((udgiver) => ({
     params: { udgiver: udgiver.id },
-    props: {
-      udgiver,
-      serier: serier.filter((s) => s.publisher_id === udgiver.id),
-    },
+    props: { udgiver },
   }));
 }
 
-const { udgiver, serier } = Astro.props;
+const { udgiver } = Astro.props;
+const arkiv = await hentArkiv();
+
+// Franchises med blade fra denne udgiver, flest blade hos udgiveren først
+const antalHosUdgiver = (f) => f.publishers?.[udgiver.id] ?? 0;
+const franchises = arkiv.franchises
+  .filter((f) => antalHosUdgiver(f) > 0)
+  .sort((a, b) => antalHosUdgiver(b) - antalHosUdgiver(a));
+
+const serier = [...(arkiv.seriePrUdgiver.get(udgiver.id) ?? [])].sort((a, b) => b.comic_count - a.comic_count);
 ---
 
 <Layout title={`${udgiver.name} – Arkivet | Fantask`}>
-  <Brodkrumme links={[{ tekst: 'Arkivet', href: '/arkiv/' }, { tekst: udgiver.name }]} />
+  <Brodkrumme
+    links={[
+      { tekst: 'Arkivet', href: '/arkiv/' },
+      { tekst: 'Udgivere', href: '/arkiv/udgivere/' },
+      { tekst: udgiver.name },
+    ]}
+  />
 
-  <h1>{udgiver.name}</h1>
-  <p class="intro">{serier.length} serier · {udgiver.comic_count} blade</p>
+  <Kort {...kortForUdgiver(udgiver, arkiv)} stor />
 
-  <ul class="serie-liste">
-    {serier.map((serie) => (
-      <li>
-        <a href={`/arkiv/${udgiver.id}/${serie.id}/`}>
-          <span class="serie-navn">{serie.name}</span>
-          <span class="serie-info">
-            {serie.year_first === serie.year_last ? serie.year_first : `${serie.year_first}–${serie.year_last}`}
-            · {serie.comic_count} blade
-          </span>
+  {franchises.length > 0 && (
+    <section class="sektion">
+      <h2>Figurer, hold og franchises</h2>
+      <ul class="kort-grid">
+        {franchises.slice(0, 6).map((f) => <li><Kort {...kortForFranchise(f, arkiv)} /></li>)}
+      </ul>
+      {franchises.length > 6 && (
+        <a href={`/arkiv/${udgiver.id}/franchises/`} class="se-alle">
+          Se alle figurer, hold og franchises hos {udgiver.name} ({franchises.length})
         </a>
-      </li>
-    ))}
-  </ul>
+      )}
+    </section>
+  )}
+
+  <section class="sektion">
+    <h2>Serier med flest blade</h2>
+    <ul class="kort-grid">
+      {serier.slice(0, 6).map((s) => <li><Kort {...kortForSerie(s, arkiv)} /></li>)}
+    </ul>
+    {serier.length > 6 && (
+      <a href={`/arkiv/${udgiver.id}/serier/`} class="se-alle">Se alle serier hos {udgiver.name} ({serier.length})</a>
+    )}
+  </section>
 </Layout>
