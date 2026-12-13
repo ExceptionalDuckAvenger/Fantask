@@ -251,12 +251,37 @@ h1 {
 }
 
 .arkiv-teaser {
+  position: relative;
   display: block;
+  overflow: hidden;
   padding: calc(var(--afstand) * 1.5);
   border-radius: var(--radius);
   background: var(--farve-tekst);
   color: var(--farve-baggrund);
   text-decoration: none;
+}
+
+/* Collagen ligger bag teksten. 18x3 forsider har formatet 4:1.
+   Den fylder hele boksens højde og centreres. På mobil er boksen højere end 4:1,
+   så collagen bliver bredere end boksen, og man ser midten af tidslinjen. */
+.arkiv-teaser .collage {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 100%;
+  min-width: 100%;
+  aspect-ratio: 4 / 1;
+  transform: translateX(-50%);
+}
+
+/* Mørkt lag over collagen, så den hvide tekst kan læses */
+.arkiv-teaser .collage::after {
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0.45));
+}
+
+.arkiv-teaser-tekst {
+  position: relative; /* lægger teksten over collagen */
+  max-width: 32rem;
 }
 
 .arkiv-teaser h2 {
@@ -387,6 +412,7 @@ h1 {
 .collage--3x1 { grid-template-columns: repeat(3, 1fr); }
 .collage--2x1 { grid-template-columns: repeat(2, 1fr); }
 .collage--1x1 { grid-template-columns: 1fr; }
+.collage--18x3 { grid-template-columns: repeat(18, 1fr); grid-template-rows: repeat(3, 1fr); }
 
 .collage img {
   width: 100%;

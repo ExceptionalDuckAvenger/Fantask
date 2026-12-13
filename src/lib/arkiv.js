@@ -81,11 +81,12 @@ const LAYOUTS = [
   { kolonner: 1, raekker: 1 },
 ];
 
-export function lavCollage(noegle, blade) {
+// layouts: de layouts der må bruges, største først. Forsiden bruger fx [{ kolonner: 18, raekker: 3 }].
+export function lavCollage(noegle, blade, layouts = LAYOUTS) {
   if (collager.has(noegle)) return collager.get(noegle);
 
   const medBillede = blade.filter((b) => b.image_status === 'ok' && b.cover_thumb_url);
-  const layout = LAYOUTS.find((l) => l.kolonner * l.raekker <= medBillede.length) ?? LAYOUTS[3];
+  const layout = layouts.find((l) => l.kolonner * l.raekker <= medBillede.length) ?? LAYOUTS.at(-1);
   const antal = layout.kolonner * layout.raekker;
 
   // Blandede bunker af blade, én pr. år
