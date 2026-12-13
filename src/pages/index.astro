@@ -5,6 +5,11 @@ import Layout from '../layouts/Layout.astro';
 import Collage from '../components/Collage.astro';
 import { hentArkiv, lavCollage } from '../lib/arkiv.js';
 
+import rocket from '../../assets/rocket.svg';
+import blob from '../../assets/blob.svg';
+import wizard from '../../assets/wizard.svg';
+import fanvan from '../../assets/fanvan.svg';
+
 const arkiv = await hentArkiv();
 const alleBlade = [...arkiv.bladePrSerie.values()].flat();
 const collage = lavCollage('hele-arkivet', alleBlade, [{ kolonner: 18, raekker: 3 }]);
@@ -27,8 +32,9 @@ const collage = lavCollage('hele-arkivet', alleBlade, [{ kolonner: 18, raekker: 
   </a>
 
   <section class="dummy-grid" aria-label="Pladsholdere">
-    <div class="dummy">Nyheder</div>
-    <div class="dummy">Tilbud</div>
-    <div class="dummy">Events</div>
+    <div class="dummy"><div class="dummy-label">Artikler</div><img src={rocket.src} alt="" width="50" height="36" /></div>
+    <div class="dummy"><div class="dummy-label">Favoritter</div><img src={blob.src} alt="" width="72" height="36" /></div>
+    <div class="dummy"><div class="dummy-label">Downloads</div><img src={wizard.src} alt="" width="72" height="36" /></div>
+    <div class="dummy"><div class="dummy-label">Kontakt</div><img src={fanvan.src} alt="" width="72" height="36" /></div>
   </section>
 </Layout>
