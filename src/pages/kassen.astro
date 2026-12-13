@@ -1,10 +1,14 @@
 ---
 // Dummy-side for kassen. Flowet fortsætter ikke herfra.
 import Layout from '../layouts/Layout.astro';
+import raket from '../../assets/rocket.svg';
 ---
 
 <Layout title="Kassen | Fantask">
-  <h1>Kassen</h1>
-  <p>Dette er en prototype. Betalingsflowet er ikke en del af projektet.</p>
-  <p><a href="/arkiv/">Tilbage til arkivet</a></p>
+  <section class="kassen">
+    <img src={raket.src} alt="" width="140" height="207" />
+    <h1>Kassen</h1>
+    <p>Dette er en prototype. Betalingsflowet er ikke en del af projektet.</p>
+    <a href="/arkiv/" class="knap knap--kassen">Tilbage til arkivet</a>
+  </section>
 </Layout>
