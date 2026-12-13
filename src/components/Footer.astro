@@ -22,8 +22,8 @@ const medier = [
         <address>
           <p>Sankt Peders Stræde 18</p>
           <p>1453 København K</p>
-          <p><a href="tel:+4533118538">33 11 85 38</a></p>
-          <p><a href="mailto:fantask@fantask.dk">fantask@fantask.dk</a></p>
+          <p>33 11 85 38</p>
+          <p>fantask@fantask.dk</p>
         </address>
       </section>
 
@@ -37,14 +37,14 @@ const medier = [
       <section>
         <h2>Mere om Fantask</h2>
         <ul>
-          {links.map((link) => <li><a href={link.href}>{link.tekst}</a></li>)}
+          {links.map((link) => <li>{link.tekst}</li>)}
         </ul>
       </section>
 
       <section>
         <h2>Følg os</h2>
         <ul>
-          {medier.map((medie) => <li><a href={medie.href}>{medie.tekst}</a></li>)}
+          {medier.map((medie) => <li>{medie.tekst}</li>)}
         </ul>
       </section>
     </div>
