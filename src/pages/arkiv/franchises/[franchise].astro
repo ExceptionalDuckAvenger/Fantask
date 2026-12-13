@@ -1,0 +1,39 @@
+---
+// Én figur, ét hold, én licens eller ét event: kort for hver serie.
+// getStaticPaths laver én side pr. franchise, fx /arkiv/franchises/spider-man/
+import Layout from '../../../layouts/Layout.astro';
+import Brodkrumme from '../../../components/Brodkrumme.astro';
+import Kort from '../../../components/Kort.astro';
+import { hentArkiv, kortForFranchise, kortForSerie } from '../../../lib/arkiv.js';
+
+export async function getStaticPaths() {
+  const arkiv = await hentArkiv();
+  return arkiv.franchises.map((franchise) => ({
+    params: { franchise: franchise.id },
+    props: { franchise },
+  }));
+}
+
+const { franchise } = Astro.props;
+const arkiv = await hentArkiv();
+const serier = [...(arkiv.seriePrFranchise.get(franchise.id) ?? [])].sort((a, b) => b.comic_count - a.comic_count);
+---
+
+<Layout title={`${franchise.name} – Arkivet | Fantask`}>
+  <Brodkrumme
+    links={[
+      { tekst: 'Arkivet', href: '/arkiv/' },
+      { tekst: 'Figurer, hold og franchises', href: '/arkiv/franchises/' },
+      { tekst: franchise.name },
+    ]}
+  />
+
+  <Kort {...kortForFranchise(franchise, arkiv)} stor />
+
+  <section class="sektion">
+    <h2>Serier</h2>
+    <ul class="kort-grid">
+      {serier.map((s) => <li><Kort {...kortForSerie(s, arkiv)} /></li>)}
+    </ul>
+  </section>
+</Layout>

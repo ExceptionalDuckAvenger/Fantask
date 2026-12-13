@@ -25,10 +25,26 @@ npm run dev            # starter udviklingsserver på http://localhost:4321
 | URL | Indhold |
 | --- | --- |
 | `/` | Forside (dummy) med link til arkivet |
-| `/arkiv/` | Oversigt over udgivere |
-| `/arkiv/marvel/` | Udgiverens serier |
-| `/arkiv/marvel/1265/` | Seriens blade, én række pr. år, sorteret efter nummer. Klik åbner en modal |
+| `/arkiv/` | De 6 største figurer/hold/franchises og de 6 største udgivere |
+| `/arkiv/franchises/` | Alle figurer, hold, licenser og events |
+| `/arkiv/franchises/spider-man/` | Én franchise: kort for hver serie |
+| `/arkiv/udgivere/` | Alle udgivere |
+| `/arkiv/marvel/` | Én udgiver: de 6 største franchises og serier |
+| `/arkiv/marvel/franchises/` | Alle franchises hos udgiveren |
+| `/arkiv/marvel/serier/` | Alle serier hos udgiveren (tekstliste) |
+| `/arkiv/marvel/1265/` | Én serie: én række pr. år, sorteret efter nummer. Klik åbner en modal |
 | `/kassen/` | Kasse (dummy) |
+
+## Kort og collager
+
+Udgivere, franchises og serier vises som kort (`src/components/Kort.astro`) med navn, antal blade, antal serier, årstalsspænd og udgivere. Øverst på deres egne sider vises det samme kort i stor udgave.
+
+Kortets billede er en collage (`src/components/Collage.astro`) af forsider fra det, kortet dækker:
+
+- Helst 6x2 forsider. Er der ikke nok, bruges 3x1, 2x1 eller 1 forside. Collagen har altid formatet 2:1.
+- Forsiderne fordeles ligeligt over årstalsrækken: den første er fra det første år, den sidste fra det sidste år. Ældste står øverst til venstre, nyeste nederst til højre.
+- Hvilket blad der vælges inden for et år, er tilfældigt og afgøres, når sitet bygges (`lavCollage()` i `src/lib/arkiv.js`).
+- En svag sort vignette (`box-shadow: inset`) samler billederne.
 
 ## Mappestruktur
 
@@ -36,9 +52,9 @@ npm run dev            # starter udviklingsserver på http://localhost:4321
 src/pages/                       sider (hver .astro-fil bliver til en URL)
 src/pages/arkiv/[udgiver]/       [udgiver] og [serie] er dynamiske: én side pr. udgiver/serie
 src/layouts/Layout.astro         fælles skabelon (<head>, header, footer)
-src/components/                  Header (menu), Kurv, BladModal, Brodkrumme, Footer
+src/components/                  Header (menu), Kurv, BladModal, Kort, Collage, Brodkrumme, Footer
 src/lib/supabase.js              hentData() og hentAlle() – fetch mod Supabases REST-API
-src/lib/arkiv.js                 henter udgivere, serier og blade + små hjælpefunktioner
+src/lib/arkiv.js                 henter alt arkivdata, laver collager og data til kort
 src/scripts/kurv.js              kurven (gemmes i localStorage)
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
 public/                          statiske filer (favicon, pladsholderbillede)
@@ -54,7 +70,7 @@ public/                          statiske filer (favicon, pladsholderbillede)
 
 Data hentes på to måder:
 
-1. **Når sitet bygges:** `getStaticPaths` henter alle udgivere, serier og blade og laver en statisk HTML-side pr. udgiver og serie (ca. 7.600 sider). Siderne loader derfor hurtigt og bruger næsten intet JavaScript.
+1. **Når sitet bygges:** `getStaticPaths` henter alle udgivere, serier og blade og laver en statisk HTML-side pr. udgiver og serie (ca. 8.300 sider). Siderne loader derfor hurtigt og bruger næsten intet JavaScript.
 2. **I browseren:** når man åbner et blad i modalen, hentes forfattere/tegnere og relaterede serier (samme figur, hold, licens eller event) direkte fra Supabase.
 
 Nye data i Supabase kommer først med på de statiske sider, når sitet bygges igen.

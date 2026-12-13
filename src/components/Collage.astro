@@ -1,0 +1,10 @@
+---
+// Samlet thumbnail af flere forsider, ældste øverst til venstre, nyeste nederst til højre.
+// Altid samme størrelse (2:1). Layoutet (6x2, 3x1, 2x1 eller 1) vælges i lavCollage() i arkiv.js.
+// En svag vignette (indre skygge) lægges ovenpå i CSS (.collage::after).
+const { collage } = Astro.props;
+---
+
+<div class={`collage collage--${collage.kolonner}x${collage.raekker}`} aria-hidden="true">
+  {collage.billeder.map((url) => <img src={url} alt="" loading="lazy" />)}
+</div>
