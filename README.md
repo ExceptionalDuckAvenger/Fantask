@@ -33,6 +33,7 @@ npm run dev            # starter udviklingsserver på http://localhost:4321
 | `/arkiv/marvel/franchises/` | Alle franchises hos udgiveren |
 | `/arkiv/marvel/serier/` | Alle serier hos udgiveren (tekstliste) |
 | `/arkiv/marvel/1265/` | Én serie: én række pr. år, sorteret efter nummer. Klik åbner en modal |
+| `/soeg/?q=batman` | Søgning: figurer/hold/franchises, serier og blade, 6 af hver. `&type=serier&side=2` viser kun én type, 24 pr. side |
 | `/kassen/` | Kasse (dummy) |
 
 ## Kort og collager
@@ -56,6 +57,7 @@ src/components/                  Header (menu), Kurv, BladModal, BladRaekke (scr
 src/lib/supabase.js              hentData() og hentAlle() – fetch mod Supabases REST-API
 src/lib/arkiv.js                 henter alt arkivdata, laver collager og data til kort
 src/scripts/kurv.js              kurven (gemmes i localStorage)
+src/scripts/soeg.js              søgningen (henter fra Supabase i browseren)
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
 public/                          statiske filer (favicon, pladsholderbillede)
 ```
@@ -72,6 +74,7 @@ Data hentes på to måder:
 
 1. **Når sitet bygges:** `getStaticPaths` henter alle udgivere, serier og blade og laver en statisk HTML-side pr. udgiver og serie (ca. 8.300 sider). Siderne loader derfor hurtigt og bruger næsten intet JavaScript.
 2. **I browseren:** når man åbner et blad i modalen, hentes forfattere/tegnere og relaterede serier (samme figur, hold, licens eller event) direkte fra Supabase.
+3. **Søgning:** søgesiden spørger Supabase direkte med `ilike` (indeholder teksten, uanset store/små bogstaver). Det samlede antal resultater kommer med headeren `Prefer: count=exact` og bruges til "Se alle" og sider. Søgningen gemmes i URL'en med `history.pushState`, så siden ikke genindlæses, men tilbage-knappen virker.
 
 Nye data i Supabase kommer først med på de statiske sider, når sitet bygges igen.
 

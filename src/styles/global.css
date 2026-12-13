@@ -62,6 +62,16 @@ h1 {
   margin: var(--afstand) 0 0.25rem;
 }
 
+/* Skjuler tekst visuelt, men skærmlæsere læser den stadig (fx labels) */
+.skjult {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .intro {
   margin: 0 0 calc(var(--afstand) * 1.5);
   color: #555;
@@ -159,6 +169,42 @@ h1 {
 .hovedmenu a[aria-current='page'] {
   color: var(--farve-accent);
   font-weight: 700;
+}
+
+/* ---------- Søgefelt i topbaren ---------- */
+/* Mobil: kun luppen. Klik folder feltet ud under topbaren. */
+.top-soeg {
+  display: flex;
+  align-items: center;
+}
+
+.top-soeg-felt {
+  display: none;
+  position: absolute;
+  left: var(--afstand);
+  right: var(--afstand);
+  top: 100%;
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-radius: var(--radius);
+  font: inherit;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.25);
+}
+
+.top-soeg.er-aaben .top-soeg-felt {
+  display: block;
+}
+
+.top-soeg-knap {
+  padding: 0.5rem;
+  background: none;
+  border: 0;
+  color: inherit;
+}
+
+.header-top {
+  position: relative; /* så det udfoldede søgefelt placeres under topbaren */
 }
 
 /* ---------- Kurv ---------- */
@@ -613,6 +659,63 @@ h1 {
   padding-block: 0.15rem;
 }
 
+/* ---------- Søgesiden ---------- */
+.soeg-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: var(--afstand);
+}
+
+.soeg-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--farve-kant);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.soeg-status {
+  color: #555;
+}
+
+/* Blade i søgeresultatet: grid af forsider */
+.soeg-blade {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--afstand);
+}
+
+.soeg-blad {
+  display: block;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.soeg-blad img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  margin-bottom: 0.25rem;
+  border-radius: 4px;
+  background: var(--farve-graa);
+}
+
+.soeg-blad span {
+  display: block;
+}
+
+.soeg-pris {
+  font-weight: 700;
+}
+
+.sider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: calc(var(--afstand) * 1.5);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: calc(var(--afstand) * 3);
@@ -641,6 +744,10 @@ h1 {
 
   .raekke {
     --blad-bredde: 150px;
+  }
+
+  .soeg-blade {
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .dummy-grid {
@@ -675,6 +782,20 @@ h1 {
    Desktop (min. 1024px)
    ========================================= */
 @media (min-width: 1024px) {
+  /* Søgefeltet er altid synligt i topbaren */
+  .top-soeg-felt {
+    display: block;
+    position: static;
+    width: 16rem;
+    margin: 0;
+    padding: 0.4rem 0.75rem;
+    box-shadow: none;
+  }
+
+  .soeg-blade {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
   /* Burger skjules, menuen vises som faneblade */
   .burger {
     display: none;
