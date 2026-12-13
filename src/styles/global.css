@@ -437,17 +437,27 @@ h1 {
   font-size: 1.25rem;
 }
 
-/* Rækken kan scrolles sidelæns */
+/* Rækken kan scrolles sidelæns. Scrollbaren er skjult, pilene bruges i stedet. */
+.raekke {
+  --blad-bredde: 120px;
+  position: relative;
+}
+
 .blad-raekke {
   display: flex;
   gap: 0.75rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   padding-bottom: 0.75rem;
+  scrollbar-width: none; /* Firefox, Chrome, Edge */
+}
+
+.blad-raekke::-webkit-scrollbar {
+  display: none; /* Safari */
 }
 
 .blad-raekke li {
-  flex: 0 0 120px;
+  flex: 0 0 var(--blad-bredde);
   min-width: 0; /* ellers kan en lang tekst gøre elementet (og billedet) bredere */
   scroll-snap-align: start;
 }
@@ -477,6 +487,43 @@ h1 {
 
 .blad:hover img {
   outline: 2px solid var(--farve-accent);
+}
+
+/* Runde pile, lodret midt på forsiderne. Skjult indtil der er noget at scrolle til. */
+.pil {
+  position: absolute;
+  top: calc(var(--blad-bredde) * 1.5 / 2); /* forsidens højde er 1,5 x bredden */
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--farve-tekst);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.3);
+  transform: translateY(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.pil--venstre {
+  left: 0.5rem;
+}
+
+.pil--hoejre {
+  right: 0.5rem;
+}
+
+.pil.er-synlig {
+  opacity: 1;
+  visibility: visible;
+}
+
+.pil:hover {
+  background: var(--farve-baggrund);
 }
 
 /* ---------- Modal ---------- */
@@ -566,8 +613,8 @@ h1 {
     column-gap: calc(var(--afstand) * 2);
   }
 
-  .blad-raekke li {
-    flex-basis: 150px;
+  .raekke {
+    --blad-bredde: 150px;
   }
 
   .dummy-grid {
