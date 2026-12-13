@@ -1,0 +1,22 @@
+---
+// Søgesiden. Resultaterne hentes dynamisk fra Supabase i browseren (se src/scripts/soeg.js).
+// URL'en styrer søgningen: /soeg/?q=batman, /soeg/?q=batman&type=serier&side=2
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Søg i arkivet | Fantask">
+  <h1>Søg i arkivet</h1>
+
+  <form class="soeg-form" role="search">
+    <label for="soeg-felt" class="skjult">Søg efter figurer, hold, serier og blade</label>
+    <input id="soeg-felt" type="search" name="q" placeholder="Søg efter figur, hold, serie eller blad" minlength="2" required />
+    <button class="knap">Søg</button>
+  </form>
+
+  <p class="soeg-status" aria-live="polite"></p>
+  <div class="soeg-resultater"></div>
+</Layout>
+
+<script>
+  import '../scripts/soeg.js';
+</script>
