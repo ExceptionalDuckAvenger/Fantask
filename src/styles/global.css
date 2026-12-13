@@ -356,9 +356,14 @@ h1 {
   color: #555;
 }
 
-/* Det store kort øverst på en side */
+/* Det store kort øverst på en side: kun tekst, ingen ramme */
 .kort--stor {
   margin-top: var(--afstand);
+  border: 0;
+}
+
+.kort--stor .kort-tekst {
+  padding: 0;
 }
 
 .kort--stor .kort-navn {
@@ -443,6 +448,7 @@ h1 {
 
 .blad-raekke li {
   flex: 0 0 120px;
+  min-width: 0; /* ellers kan en lang tekst gøre elementet (og billedet) bredere */
   scroll-snap-align: start;
 }
 
@@ -466,9 +472,7 @@ h1 {
   display: block;
   margin-top: 0.25rem;
   font-size: 0.875rem;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere; /* lange numre/titler går i flere linjer */
 }
 
 .blad:hover img {
@@ -555,12 +559,6 @@ h1 {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Stort kort: collage til venstre, tekst til højre */
-  .kort--stor {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    align-items: center;
-  }
 
   .serie-liste {
     display: grid;

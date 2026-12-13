@@ -1,7 +1,7 @@
 ---
 // Kort for en udgiver, franchise eller serie.
 // Brug: <Kort {...kortForSerie(serie, arkiv)} />
-// Med stor={true} bliver kortet sidens overskrift (h1) i stedet for et link.
+// Med stor={true} bliver kortet sidens overskrift (h1) uden link og uden collage.
 import Collage from './Collage.astro';
 
 const { navn, href, type, blade, serier, aar, udgivere, collage, stor = false } = Astro.props;
@@ -9,7 +9,7 @@ const Overskrift = stor ? 'h1' : 'h3';
 ---
 
 <article class={stor ? 'kort kort--stor' : 'kort'}>
-  <Collage collage={collage} />
+  {!stor && <Collage collage={collage} />}
 
   <div class="kort-tekst">
     {type && <p class="kort-type">{type}</p>}
