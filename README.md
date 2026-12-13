@@ -56,8 +56,13 @@ src/layouts/Layout.astro         fælles skabelon (<head>, header, footer)
 src/components/                  Header (menu), Kurv, BladModal, BladRaekke (scroll-pile), Kort, Collage, Brodkrumme, Footer
 src/lib/supabase.js              hentData() og hentAlle() – fetch mod Supabases REST-API
 src/lib/arkiv.js                 henter alt arkivdata, laver collager og data til kort
-src/scripts/kurv.js              kurven (gemmes i localStorage)
-src/scripts/soeg.js              søgningen (henter fra Supabase i browseren)
+src/scripts/                     al JavaScript, der kører i browseren:
+  header.js                      søgefeltet på mobil og burger-menuen
+  kurv.js                        kurven (gemmes i localStorage)
+  kurv-panel.js                  kurv-ikonet med tæller og udfoldeligt panel
+  blad-modal.js                  modalen på seriesiden
+  blad-raekke.js                 scroll-pilene på seriens rækker
+  soeg.js                        søgningen (henter fra Supabase i browseren)
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
 assets/                          SVG-grafik fra Fantask (logo, raket m.fl.), importeres i komponenterne
 public/                          statiske filer (favicon, pladsholderbillede)
