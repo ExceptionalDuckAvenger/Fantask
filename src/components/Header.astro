@@ -4,6 +4,7 @@
 // Kun "Arkivet" virker i denne prototype.
 import Kurv from './Kurv.astro';
 import logo from '../../assets/logo.svg';
+import fantask_name_logo from '../../assets/fantask_name_logo.svg';
 
 const menupunkter = [
   { tekst: 'Tegneserier', href: '#' },
@@ -26,7 +27,7 @@ const erPaaSoegesiden = Astro.url.pathname.startsWith('/soeg');
   <div class="container header-top">
     <a href="/" class="logo">
       <img src={logo.src} alt="" width="72" height="36" />
-      Fantask
+      <img src={fantask_name_logo.src} alt="Fantask" width="120" height="36" />
     </a>
 
     <div class="header-handlinger">
