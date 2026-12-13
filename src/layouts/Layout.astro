@@ -11,14 +11,17 @@ const { title = 'Fantask', description = 'Fantask – tegneserier i København' 
 <!doctype html>
 <html lang="da">
   <head>
-    
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <style>
-@import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
-</style>
+
+    <!-- Google Font: Lora. preconnect åbner forbindelsen til Googles servere tidligt,
+         så fonten kan hentes hurtigere. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&display=swap" rel="stylesheet" />
+
     <title>{title}</title>
   </head>
   <body>
