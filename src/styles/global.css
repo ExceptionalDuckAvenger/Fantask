@@ -9,7 +9,10 @@
 :root {
   --farve-tekst: #111;
   --farve-baggrund: #fff;
-  --farve-accent: #c8102e;
+  --farve-primaer: #011265; /* Fantask-blå: header, footer og overskrifter */
+  --farve-lys: #b6cdda; /* lys blå: fx "Læg i kurv" */
+  --farve-mellem: #0065ad; /* mellemblå: fx "Til kassen" */
+  --farve-accent: #ce2027; /* Fantask-rød */
   --farve-graa: #f2f2f2;
   --farve-kant: #ddd;
 
@@ -57,6 +60,12 @@ button {
   cursor: pointer;
 }
 
+h1,
+h2,
+h3 {
+  color: var(--farve-primaer);
+}
+
 h1 {
   font-size: 1.75rem;
   margin: var(--afstand) 0 0.25rem;
@@ -96,6 +105,15 @@ h1 {
   text-decoration: none;
 }
 
+.knap--lys {
+  background: var(--farve-lys);
+  color: var(--farve-primaer);
+}
+
+.knap--kassen {
+  background: var(--farve-mellem);
+}
+
 .knap:disabled {
   background: #999;
   cursor: not-allowed;
@@ -106,7 +124,7 @@ h1 {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--farve-tekst);
+  background: var(--farve-primaer);
   color: var(--farve-baggrund);
 }
 
@@ -118,9 +136,17 @@ h1 {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-weight: 700;
   font-size: 1.5rem;
   text-decoration: none;
+}
+
+.logo img {
+  width: 72px;
+  height: auto;
 }
 
 .header-handlinger {
@@ -148,7 +174,7 @@ h1 {
 /* Menu: skjult på mobil, indtil burgeren åbner den */
 .hovedmenu {
   display: none;
-  border-top: 1px solid #333;
+  border-top: 1px solid rgb(255 255 255 / 0.15);
 }
 
 .hovedmenu.er-aaben {
@@ -167,7 +193,7 @@ h1 {
 }
 
 .hovedmenu a[aria-current='page'] {
-  color: var(--farve-accent);
+  color: var(--farve-lys);
   font-weight: 700;
 }
 
@@ -302,9 +328,13 @@ h1 {
   overflow: hidden;
   padding: calc(var(--afstand) * 1.5);
   border-radius: var(--radius);
-  background: var(--farve-tekst);
+  background: var(--farve-primaer);
   color: var(--farve-baggrund);
   text-decoration: none;
+}
+
+.arkiv-teaser h2 {
+  color: var(--farve-baggrund);
 }
 
 /* Collagen ligger bag teksten. 18x3 forsider har formatet 4:1.
@@ -322,7 +352,7 @@ h1 {
 
 /* Mørkt lag over collagen, så den hvide tekst kan læses */
 .arkiv-teaser .collage::after {
-  background: linear-gradient(90deg, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0.45));
+  background: linear-gradient(90deg, rgb(1 18 101 / 0.9), rgb(1 18 101 / 0.45));
 }
 
 .arkiv-teaser-tekst {
@@ -388,7 +418,7 @@ h1 {
 }
 
 .kort:hover {
-  border-color: var(--farve-tekst);
+  border-color: var(--farve-primaer);
 }
 
 /* Linket i overskriften dækker hele kortet, så hele kortet kan klikkes */
@@ -573,7 +603,7 @@ h1 {
   border: 0;
   border-radius: 50%;
   background: rgb(255 255 255 / 0.9);
-  color: var(--farve-tekst);
+  color: var(--farve-primaer);
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.3);
   transform: translateY(-50%);
   opacity: 0;
@@ -719,8 +749,54 @@ h1 {
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: calc(var(--afstand) * 3);
-  padding-block: var(--afstand);
-  background: var(--farve-graa);
+  padding-block: calc(var(--afstand) * 2) var(--afstand);
+  background: var(--farve-primaer);
+  color: var(--farve-baggrund);
+  font-size: 0.9rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: calc(var(--afstand) * 1.5);
+}
+
+.site-footer h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--farve-lys);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer address {
+  font-style: normal;
+}
+
+.site-footer li {
+  padding-block: 0.15rem;
+}
+
+.footer-bund {
+  margin-top: calc(var(--afstand) * 2);
+  padding-top: var(--afstand);
+  border-top: 1px solid rgb(255 255 255 / 0.15);
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* ---------- Kassen ---------- */
+.kassen {
+  display: grid;
+  justify-items: center;
+  gap: var(--afstand);
+  padding-block: calc(var(--afstand) * 2);
+  text-align: center;
+}
+
+.kassen img {
+  width: 140px;
 }
 
 /* =========================================
@@ -748,6 +824,10 @@ h1 {
 
   .soeg-blade {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .dummy-grid {
@@ -796,6 +876,10 @@ h1 {
     grid-template-columns: repeat(6, 1fr);
   }
 
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
   /* Burger skjules, menuen vises som faneblade */
   .burger {
     display: none;
@@ -816,12 +900,12 @@ h1 {
   }
 
   .hovedmenu a:hover {
-    background: #333;
+    background: rgb(255 255 255 / 0.12);
   }
 
   .hovedmenu a[aria-current='page'] {
     background: var(--farve-baggrund);
-    color: var(--farve-tekst);
+    color: var(--farve-primaer);
   }
 
   .kort-grid {

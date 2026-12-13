@@ -1,9 +1,54 @@
 ---
-const aar = new Date().getFullYear();
+// Footer med Fantasks kontaktoplysninger, åbningstider og links (hentet fra fantask.dk).
+const links = [
+  { tekst: 'Find vej', href: 'https://goo.gl/maps/MjRniByFUfz' },
+  { tekst: 'Fantasks historie', href: 'https://www.fantask.dk/history.asp' },
+  { tekst: 'Cookies og persondata', href: 'https://www.fantask.dk/catalogs/Fantask-regler%20Persondatapolitik.pdf' },
+];
+
+const medier = [
+  { tekst: 'Facebook', href: 'https://facebook.com/pages/Fantask/124162511012421' },
+  { tekst: 'Instagram', href: 'https://www.instagram.com/fantask_shop/' },
+  { tekst: 'YouTube', href: 'https://www.youtube.com/channel/UCXR0foZecqZ6jVG-V5_DjBw' },
+  { tekst: 'X (Twitter)', href: 'https://x.com/fantasknyt' },
+];
 ---
 
 <footer class="site-footer">
   <div class="container">
-    <p>&copy; {aar} Fantask</p>
+    <div class="footer-grid">
+      <section>
+        <h2>Fantask A/S</h2>
+        <address>
+          <p>Sankt Peders Stræde 18</p>
+          <p>1453 København K</p>
+          <p>33 11 85 38</p>
+          <p>fantask@fantask.dk</p>
+        </address>
+      </section>
+
+      <section>
+        <h2>Åbningstider</h2>
+        <p>Mandag–torsdag 11–18</p>
+        <p>Fredag 11–18.30</p>
+        <p>Lørdag 11–15</p>
+      </section>
+
+      <section>
+        <h2>Mere om Fantask</h2>
+        <ul>
+          {links.map((link) => <li>{link.tekst}</li>)}
+        </ul>
+      </section>
+
+      <section>
+        <h2>Følg os</h2>
+        <ul>
+          {medier.map((medie) => <li>{medie.tekst}</li>)}
+        </ul>
+      </section>
+    </div>
+
+    <p class="footer-bund">Eksamensprojekt (2. semester) – ikke Fantasks officielle webshop.</p>
   </div>
 </footer>
