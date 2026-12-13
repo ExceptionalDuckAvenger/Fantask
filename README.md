@@ -59,6 +59,7 @@ src/lib/arkiv.js                 henter alt arkivdata, laver collager og data ti
 src/scripts/kurv.js              kurven (gemmes i localStorage)
 src/scripts/soeg.js              søgningen (henter fra Supabase i browseren)
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
+assets/                          SVG-grafik fra Fantask (logo, raket m.fl.), importeres i komponenterne
 public/                          statiske filer (favicon, pladsholderbillede)
 ```
 

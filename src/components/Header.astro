@@ -3,6 +3,7 @@
 // Mobil: menuen skjules bag en burger-knap. Desktop: menuen vises som faneblade.
 // Kun "Arkivet" virker i denne prototype.
 import Kurv from './Kurv.astro';
+import logo from '../../assets/logo.svg';
 
 const menupunkter = [
   { tekst: 'Tegneserier', href: '#' },
@@ -23,7 +24,10 @@ const erPaaSoegesiden = Astro.url.pathname.startsWith('/soeg');
 
 <header class="site-header">
   <div class="container header-top">
-    <a href="/" class="logo">Fantask</a>
+    <a href="/" class="logo">
+      <img src={logo.src} alt="" width="72" height="36" />
+      Fantask
+    </a>
 
     <div class="header-handlinger">
       {!erPaaSoegesiden && (
