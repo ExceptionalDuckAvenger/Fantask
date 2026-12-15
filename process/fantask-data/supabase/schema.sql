@@ -108,3 +108,12 @@ begin
     execute format('create policy "Offentlig læsning" on %I for select to anon, authenticated using (true)', t);
   end loop;
 end $$;
+
+-- ---------- Rettigheder til API-rollerne ----------
+-- Nye Supabase-projekter giver ikke API-rollerne adgang til nye tabeller automatisk.
+-- Sitet (anon/authenticated) må kun læse; importscriptet (service_role) må skrive.
+grant usage on schema public to anon, authenticated, service_role;
+grant select on publishers, series, creators, comics, comic_creators, franchises, franchise_series
+  to anon, authenticated;
+grant select, insert, update, delete on publishers, series, creators, comics, comic_creators, franchises, franchise_series
+  to service_role;
