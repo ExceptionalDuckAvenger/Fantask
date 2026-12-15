@@ -1,0 +1,900 @@
+{
+  "comics_total": 34505,
+  "comics_available": 34315,
+  "status_counts": {
+    "available": 34315,
+    "not_released": 47,
+    "not_stocked": 143
+  },
+  "year_min": 1985,
+  "year_max": 2026,
+  "comics_year_floor": 6940,
+  "comics_before_floor": 22,
+  "publishers": 250,
+  "parent_publishers": 234,
+  "series": 7411,
+  "series_name_variants": 200,
+  "creators": 398,
+  "artists": 337,
+  "writers": 82,
+  "comics_with_artist": 2644,
+  "comics_with_writer": 1305,
+  "comics_with_any_creator": 3035,
+  "image_status": {
+    "ok": 34363,
+    "placeholder": 80,
+    "missing": 62
+  },
+  "price": {
+    "min": 5.0,
+    "max": 225.0,
+    "mean": 37.48,
+    "median": 35.0,
+    "tiers": [
+      [
+        45.0,
+        10303
+      ],
+      [
+        35.0,
+        8875
+      ],
+      [
+        20.0,
+        6478
+      ],
+      [
+        30.0,
+        4255
+      ],
+      [
+        55.0,
+        2617
+      ],
+      [
+        40.0,
+        779
+      ],
+      [
+        70.0,
+        516
+      ],
+      [
+        90.0,
+        169
+      ],
+      [
+        80.0,
+        164
+      ],
+      [
+        110.0,
+        64
+      ],
+      [
+        100.0,
+        34
+      ],
+      [
+        50.0,
+        23
+      ]
+    ],
+    "top10": [
+      {
+        "id": 85360,
+        "title": "Men of Mystery Spotlligh Special: The Black Terror.",
+        "price_dkk": 225.0,
+        "year": 2008
+      },
+      {
+        "id": 93232,
+        "title": "Buck Rogers nr. 2: Blank Cover with Sketch.",
+        "price_dkk": 200.0,
+        "year": 2009
+      },
+      {
+        "id": 193643,
+        "title": "Superman - One-Shots: Superman Vs. The Amazing Spider-Man 50th Ann. Treasury Edition 2026 Facsimile Edition..",
+        "price_dkk": 200.0,
+        "year": 2026
+      },
+      {
+        "id": 193024,
+        "title": "Knights of the Dinner Table nr. 320.",
+        "price_dkk": 180.0,
+        "year": 2025
+      },
+      {
+        "id": 197410,
+        "title": "Conan, The Savage Sword of - Reforged (Magasinstørrelse) nr. 6.",
+        "price_dkk": 165.0,
+        "year": 2026
+      },
+      {
+        "id": 186507,
+        "title": "Faster Than Light One-Shot (Magasinstørrelse): Faster Than Light In Terrifying 3D - Treasury Edition (Magazine Size).",
+        "price_dkk": 165.0,
+        "year": 2024
+      },
+      {
+        "id": 197499,
+        "title": "Limited Collectors Edition nr. 25: Batman - 6 Spine-Tingling Stories.",
+        "price_dkk": 165.0,
+        "year": 2026
+      },
+      {
+        "id": 199183,
+        "title": "Limited Collectors Edition nr. 64: Wonder Woman: The Princess and the Power - 2026 Facsimile Edition Treasury Format.",
+        "price_dkk": 165.0,
+        "year": 2026
+      },
+      {
+        "id": 190562,
+        "title": "Superman - One-Shots: Superman Treasury 2025 - Hero for All (Koblish Wraparound Variant).",
+        "price_dkk": 165.0,
+        "year": 2025
+      },
+      {
+        "id": 191759,
+        "title": "Conan The Barbarian: Scourge of the Serpent nr. 1: Foil Variant Cover.",
+        "price_dkk": 155.0,
+        "year": 2025
+      }
+    ],
+    "bottom10": [
+      {
+        "id": 188113,
+        "title": "Avengers vs. X-Men: Program Guide.",
+        "price_dkk": 5.0,
+        "year": 2012
+      },
+      {
+        "id": 72029,
+        "title": "Battlestar Galactica, vol. 3 nr. 0.",
+        "price_dkk": 10.0,
+        "year": 2006
+      },
+      {
+        "id": 30,
+        "title": "2000 A.D. Presents: nr. 18.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 31,
+        "title": "2000 A.D. Presents: nr. 19.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 37,
+        "title": "2000 A.D. Presents: nr. 25.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 38,
+        "title": "2000 A.D. Presents: nr. 26.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 39,
+        "title": "2000 A.D. Presents: nr. 27,28.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 41,
+        "title": "2000 A.D. Presents: nr. 29,3.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 19,
+        "title": "2000 A.D. Presents: nr. 5.",
+        "price_dkk": 20.0,
+        "year": 1995
+      },
+      {
+        "id": 21,
+        "title": "2000 A.D. Presents: nr. 7.",
+        "price_dkk": 20.0,
+        "year": 1995
+      }
+    ]
+  },
+  "top_publishers": [
+    {
+      "name": "Marvel",
+      "comic_count": 12411,
+      "series_count": 2578,
+      "year_first": 1993,
+      "year_last": 2026
+    },
+    {
+      "name": "DC",
+      "comic_count": 9284,
+      "series_count": 1506,
+      "year_first": 1985,
+      "year_last": 2026
+    },
+    {
+      "name": "Image",
+      "comic_count": 3535,
+      "series_count": 810,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "Dark Horse",
+      "comic_count": 1740,
+      "series_count": 597,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "DC - Vertigo",
+      "comic_count": 1166,
+      "series_count": 179,
+      "year_first": 1992,
+      "year_last": 2026
+    },
+    {
+      "name": "DC - Wildstorm",
+      "comic_count": 524,
+      "series_count": 130,
+      "year_first": 1999,
+      "year_last": 2011
+    },
+    {
+      "name": "Valiant",
+      "comic_count": 469,
+      "series_count": 59,
+      "year_first": 1995,
+      "year_last": 2025
+    },
+    {
+      "name": "IDW Publishing",
+      "comic_count": 418,
+      "series_count": 150,
+      "year_first": 2003,
+      "year_last": 2026
+    },
+    {
+      "name": "Dynamite Entertainment",
+      "comic_count": 344,
+      "series_count": 128,
+      "year_first": 2005,
+      "year_last": 2026
+    },
+    {
+      "name": "Eclipse",
+      "comic_count": 311,
+      "series_count": 75,
+      "year_first": 1995,
+      "year_last": 1995
+    },
+    {
+      "name": "First",
+      "comic_count": 287,
+      "series_count": 35,
+      "year_first": 1995,
+      "year_last": 1999
+    },
+    {
+      "name": "Boom Studios",
+      "comic_count": 214,
+      "series_count": 62,
+      "year_first": 2007,
+      "year_last": 2026
+    },
+    {
+      "name": "Crossgen Comics",
+      "comic_count": 213,
+      "series_count": 30,
+      "year_first": 2000,
+      "year_last": 2004
+    },
+    {
+      "name": "Epic",
+      "comic_count": 212,
+      "series_count": 57,
+      "year_first": 1995,
+      "year_last": 1995
+    },
+    {
+      "name": "Fleetway/Quality",
+      "comic_count": 177,
+      "series_count": 27,
+      "year_first": 1995,
+      "year_last": 1999
+    }
+  ],
+  "top_series": [
+    {
+      "name": "Action Comics",
+      "comic_count": 167,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "Cerebus",
+      "comic_count": 110,
+      "year_first": 1995,
+      "year_last": 2000
+    },
+    {
+      "name": "Superman, The Adventures of",
+      "comic_count": 106,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "X-Men, The Uncanny",
+      "comic_count": 98,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "X-Men",
+      "comic_count": 92,
+      "year_first": 1995,
+      "year_last": 2007
+    },
+    {
+      "name": "Fantastic Four, vol. 3",
+      "comic_count": 88,
+      "year_first": 1997,
+      "year_last": 2012
+    },
+    {
+      "name": "Superman: Man of Steel",
+      "comic_count": 86,
+      "year_first": 1995,
+      "year_last": 2003
+    },
+    {
+      "name": "X-Force",
+      "comic_count": 82,
+      "year_first": 1995,
+      "year_last": 2002
+    },
+    {
+      "name": "Detective Comics",
+      "comic_count": 77,
+      "year_first": 1995,
+      "year_last": 2026
+    },
+    {
+      "name": "Cable",
+      "comic_count": 71,
+      "year_first": 1995,
+      "year_last": 2002
+    },
+    {
+      "name": "Batman (Rebirth)",
+      "comic_count": 67,
+      "year_first": 2016,
+      "year_last": 2025
+    },
+    {
+      "name": "Hulk, The Incredible, vol. 2",
+      "comic_count": 66,
+      "year_first": 1999,
+      "year_last": 2011
+    },
+    {
+      "name": "Witchblade",
+      "comic_count": 66,
+      "year_first": 2001,
+      "year_last": 2015
+    },
+    {
+      "name": "JLA",
+      "comic_count": 65,
+      "year_first": 1997,
+      "year_last": 2006
+    },
+    {
+      "name": "Robin",
+      "comic_count": 64,
+      "year_first": 1995,
+      "year_last": 2008
+    }
+  ],
+  "top_artists": [
+    {
+      "name": "Dave Sim",
+      "comic_count": 137
+    },
+    {
+      "name": "Mike Mignola",
+      "comic_count": 74
+    },
+    {
+      "name": "Mark Bagley",
+      "comic_count": 69
+    },
+    {
+      "name": "Stuart Immonen",
+      "comic_count": 65
+    },
+    {
+      "name": "J. Michael Straczynski",
+      "comic_count": 60
+    },
+    {
+      "name": "John Byrne",
+      "comic_count": 58
+    },
+    {
+      "name": "John Romita Jr.",
+      "comic_count": 52
+    },
+    {
+      "name": "Salvador Larroca",
+      "comic_count": 49
+    },
+    {
+      "name": "Kurt Busiek",
+      "comic_count": 43
+    },
+    {
+      "name": "Howard Chaykin",
+      "comic_count": 42
+    }
+  ],
+  "top_writers": [
+    {
+      "name": "Brian Michael Bendis",
+      "comic_count": 220
+    },
+    {
+      "name": "Mike Mignola",
+      "comic_count": 72
+    },
+    {
+      "name": "Ed Brubaker",
+      "comic_count": 72
+    },
+    {
+      "name": "Jonathan Hickman",
+      "comic_count": 61
+    },
+    {
+      "name": "J. Michael Straczynski",
+      "comic_count": 59
+    },
+    {
+      "name": "Scott Snyder",
+      "comic_count": 59
+    },
+    {
+      "name": "Mark Millar",
+      "comic_count": 57
+    },
+    {
+      "name": "Chris Claremont",
+      "comic_count": 48
+    },
+    {
+      "name": "Warren Ellis",
+      "comic_count": 45
+    },
+    {
+      "name": "Garth Ennis",
+      "comic_count": 44
+    }
+  ],
+  "per_year": [
+    {
+      "year": 1985,
+      "comics": 11,
+      "publishers": 1,
+      "parent_publishers": 1,
+      "series": 1,
+      "price_median": 20.0,
+      "price_mean": 20.0,
+      "price_p25": 20.0,
+      "price_p75": 20.0
+    },
+    {
+      "year": 1987,
+      "comics": 1,
+      "publishers": 1,
+      "parent_publishers": 1,
+      "series": 1,
+      "price_median": 20.0,
+      "price_mean": 20.0,
+      "price_p25": null,
+      "price_p75": null
+    },
+    {
+      "year": 1992,
+      "comics": 6,
+      "publishers": 2,
+      "parent_publishers": 1,
+      "series": 3,
+      "price_median": 20.0,
+      "price_mean": 20.0,
+      "price_p25": 20.0,
+      "price_p75": 20.0
+    },
+    {
+      "year": 1993,
+      "comics": 3,
+      "publishers": 1,
+      "parent_publishers": 1,
+      "series": 1,
+      "price_median": 20.0,
+      "price_mean": 20.0,
+      "price_p25": null,
+      "price_p75": null
+    },
+    {
+      "year": 1994,
+      "comics": 1,
+      "publishers": 1,
+      "parent_publishers": 1,
+      "series": 1,
+      "price_median": 30.0,
+      "price_mean": 30.0,
+      "price_p25": null,
+      "price_p75": null
+    },
+    {
+      "year": 1995,
+      "comics": 6940,
+      "publishers": 94,
+      "parent_publishers": 90,
+      "series": 1343,
+      "price_median": 20.0,
+      "price_mean": 23.99,
+      "price_p25": 20.0,
+      "price_p75": 30.0
+    },
+    {
+      "year": 1996,
+      "comics": 243,
+      "publishers": 15,
+      "parent_publishers": 13,
+      "series": 135,
+      "price_median": 30.0,
+      "price_mean": 27.82,
+      "price_p25": 20.0,
+      "price_p75": 30.0
+    },
+    {
+      "year": 1997,
+      "comics": 725,
+      "publishers": 32,
+      "parent_publishers": 30,
+      "series": 282,
+      "price_median": 30.0,
+      "price_mean": 28.57,
+      "price_p25": 20.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 1998,
+      "comics": 1624,
+      "publishers": 77,
+      "parent_publishers": 72,
+      "series": 584,
+      "price_median": 30.0,
+      "price_mean": 28.02,
+      "price_p25": 20.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 1999,
+      "comics": 813,
+      "publishers": 44,
+      "parent_publishers": 39,
+      "series": 340,
+      "price_median": 30.0,
+      "price_mean": 28.84,
+      "price_p25": 20.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2000,
+      "comics": 603,
+      "publishers": 28,
+      "parent_publishers": 25,
+      "series": 225,
+      "price_median": 30.0,
+      "price_mean": 31.34,
+      "price_p25": 30.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2001,
+      "comics": 683,
+      "publishers": 27,
+      "parent_publishers": 22,
+      "series": 228,
+      "price_median": 30.0,
+      "price_mean": 32.83,
+      "price_p25": 30.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2002,
+      "comics": 783,
+      "publishers": 28,
+      "parent_publishers": 23,
+      "series": 274,
+      "price_median": 35.0,
+      "price_mean": 34.01,
+      "price_p25": 30.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2003,
+      "comics": 842,
+      "publishers": 32,
+      "parent_publishers": 24,
+      "series": 279,
+      "price_median": 35.0,
+      "price_mean": 34.74,
+      "price_p25": 30.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2004,
+      "comics": 838,
+      "publishers": 31,
+      "parent_publishers": 24,
+      "series": 276,
+      "price_median": 35.0,
+      "price_mean": 35.26,
+      "price_p25": 30.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2005,
+      "comics": 1109,
+      "publishers": 30,
+      "parent_publishers": 24,
+      "series": 337,
+      "price_median": 35.0,
+      "price_mean": 35.3,
+      "price_p25": 35.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2006,
+      "comics": 854,
+      "publishers": 24,
+      "parent_publishers": 18,
+      "series": 312,
+      "price_median": 35.0,
+      "price_mean": 36.29,
+      "price_p25": 35.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2007,
+      "comics": 778,
+      "publishers": 23,
+      "parent_publishers": 17,
+      "series": 281,
+      "price_median": 35.0,
+      "price_mean": 36.66,
+      "price_p25": 35.0,
+      "price_p75": 35.0
+    },
+    {
+      "year": 2008,
+      "comics": 897,
+      "publishers": 28,
+      "parent_publishers": 22,
+      "series": 318,
+      "price_median": 35.0,
+      "price_mean": 37.79,
+      "price_p25": 35.0,
+      "price_p75": 40.0
+    },
+    {
+      "year": 2009,
+      "comics": 827,
+      "publishers": 24,
+      "parent_publishers": 18,
+      "series": 314,
+      "price_median": 35.0,
+      "price_mean": 39.82,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2010,
+      "comics": 710,
+      "publishers": 20,
+      "parent_publishers": 16,
+      "series": 267,
+      "price_median": 40.0,
+      "price_mean": 40.27,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2011,
+      "comics": 910,
+      "publishers": 18,
+      "parent_publishers": 14,
+      "series": 287,
+      "price_median": 35.0,
+      "price_mean": 39.52,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2012,
+      "comics": 728,
+      "publishers": 15,
+      "parent_publishers": 13,
+      "series": 214,
+      "price_median": 35.0,
+      "price_mean": 39.11,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2013,
+      "comics": 754,
+      "publishers": 13,
+      "parent_publishers": 11,
+      "series": 213,
+      "price_median": 40.0,
+      "price_mean": 40.29,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2014,
+      "comics": 810,
+      "publishers": 15,
+      "parent_publishers": 12,
+      "series": 235,
+      "price_median": 45.0,
+      "price_mean": 41.65,
+      "price_p25": 35.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2015,
+      "comics": 982,
+      "publishers": 13,
+      "parent_publishers": 11,
+      "series": 321,
+      "price_median": 45.0,
+      "price_mean": 43.72,
+      "price_p25": 40.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2016,
+      "comics": 1163,
+      "publishers": 16,
+      "parent_publishers": 14,
+      "series": 324,
+      "price_median": 45.0,
+      "price_mean": 44.22,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2017,
+      "comics": 1019,
+      "publishers": 17,
+      "parent_publishers": 15,
+      "series": 290,
+      "price_median": 45.0,
+      "price_mean": 44.07,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2018,
+      "comics": 924,
+      "publishers": 13,
+      "parent_publishers": 12,
+      "series": 299,
+      "price_median": 45.0,
+      "price_mean": 45.15,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2019,
+      "comics": 883,
+      "publishers": 16,
+      "parent_publishers": 15,
+      "series": 302,
+      "price_median": 45.0,
+      "price_mean": 48.23,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2020,
+      "comics": 618,
+      "publishers": 16,
+      "parent_publishers": 15,
+      "series": 235,
+      "price_median": 45.0,
+      "price_mean": 48.83,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2021,
+      "comics": 934,
+      "publishers": 16,
+      "parent_publishers": 16,
+      "series": 327,
+      "price_median": 45.0,
+      "price_mean": 49.73,
+      "price_p25": 45.0,
+      "price_p75": 55.0
+    },
+    {
+      "year": 2022,
+      "comics": 904,
+      "publishers": 13,
+      "parent_publishers": 12,
+      "series": 325,
+      "price_median": 45.0,
+      "price_mean": 49.29,
+      "price_p25": 45.0,
+      "price_p75": 45.0
+    },
+    {
+      "year": 2023,
+      "comics": 1043,
+      "publishers": 16,
+      "parent_publishers": 16,
+      "series": 377,
+      "price_median": 45.0,
+      "price_mean": 50.47,
+      "price_p25": 45.0,
+      "price_p75": 55.0
+    },
+    {
+      "year": 2024,
+      "comics": 1164,
+      "publishers": 22,
+      "parent_publishers": 22,
+      "series": 410,
+      "price_median": 45.0,
+      "price_mean": 51.65,
+      "price_p25": 45.0,
+      "price_p75": 55.0
+    },
+    {
+      "year": 2025,
+      "comics": 1143,
+      "publishers": 20,
+      "parent_publishers": 20,
+      "series": 389,
+      "price_median": 45.0,
+      "price_mean": 51.81,
+      "price_p25": 45.0,
+      "price_p75": 55.0
+    },
+    {
+      "year": 2026,
+      "comics": 1235,
+      "publishers": 24,
+      "parent_publishers": 23,
+      "series": 475,
+      "price_median": 55.0,
+      "price_mean": 53.87,
+      "price_p25": 45.0,
+      "price_p75": 55.0
+    }
+  ]
+}
