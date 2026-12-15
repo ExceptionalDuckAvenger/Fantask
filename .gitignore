@@ -25,6 +25,6 @@ scrape.log
 /data/
 /scripts/
 /supabase/
-importdata.md
-scrape.py
+/importdata.md
+/scrape.py
 

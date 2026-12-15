@@ -1,0 +1,729 @@
+{
+  "series_total": 7411,
+  "series_tagged": 2673,
+  "comics_total": 34505,
+  "comics_tagged": 16011,
+  "multi_tagged_series": 259,
+  "universes": [
+    {
+      "universe": "X-Men",
+      "series_count": 382,
+      "comic_count": 2490
+    },
+    {
+      "universe": "Avengers",
+      "series_count": 314,
+      "comic_count": 1822
+    },
+    {
+      "universe": "Batman",
+      "series_count": 288,
+      "comic_count": 1783
+    },
+    {
+      "universe": "DC, øvrige",
+      "series_count": 174,
+      "comic_count": 1426
+    },
+    {
+      "universe": "Spider-Man",
+      "series_count": 239,
+      "comic_count": 1309
+    },
+    {
+      "universe": "Marvel, øvrige",
+      "series_count": 258,
+      "comic_count": 1297
+    },
+    {
+      "universe": "Superman",
+      "series_count": 125,
+      "comic_count": 1116
+    },
+    {
+      "universe": "Justice League",
+      "series_count": 88,
+      "comic_count": 719
+    },
+    {
+      "universe": "Star Wars",
+      "series_count": 144,
+      "comic_count": 633
+    },
+    {
+      "universe": "Hulk",
+      "series_count": 63,
+      "comic_count": 393
+    },
+    {
+      "universe": "Fantastic Four",
+      "series_count": 65,
+      "comic_count": 386
+    },
+    {
+      "universe": "Valiant",
+      "series_count": 38,
+      "comic_count": 359
+    },
+    {
+      "universe": "Green Lantern",
+      "series_count": 47,
+      "comic_count": 306
+    },
+    {
+      "universe": "Spawn",
+      "series_count": 27,
+      "comic_count": 298
+    },
+    {
+      "universe": "Marvel-events",
+      "series_count": 92,
+      "comic_count": 294
+    },
+    {
+      "universe": "Buffy",
+      "series_count": 37,
+      "comic_count": 255
+    },
+    {
+      "universe": "Conan",
+      "series_count": 45,
+      "comic_count": 239
+    },
+    {
+      "universe": "Wonder Woman",
+      "series_count": 29,
+      "comic_count": 202
+    },
+    {
+      "universe": "Hellboy",
+      "series_count": 54,
+      "comic_count": 173
+    },
+    {
+      "universe": "Top Cow",
+      "series_count": 27,
+      "comic_count": 167
+    },
+    {
+      "universe": "DC-events",
+      "series_count": 66,
+      "comic_count": 160
+    },
+    {
+      "universe": "Disney",
+      "series_count": 15,
+      "comic_count": 145
+    },
+    {
+      "universe": "Flash",
+      "series_count": 20,
+      "comic_count": 125
+    },
+    {
+      "universe": "G.I. Joe",
+      "series_count": 27,
+      "comic_count": 120
+    },
+    {
+      "universe": "Aliens / Predator",
+      "series_count": 57,
+      "comic_count": 114
+    },
+    {
+      "universe": "Terminator / Robocop",
+      "series_count": 20,
+      "comic_count": 86
+    },
+    {
+      "universe": "The Walking Dead",
+      "series_count": 2,
+      "comic_count": 62
+    },
+    {
+      "universe": "Star Trek",
+      "series_count": 20,
+      "comic_count": 57
+    },
+    {
+      "universe": "Transformers",
+      "series_count": 27,
+      "comic_count": 56
+    },
+    {
+      "universe": "TMNT",
+      "series_count": 15,
+      "comic_count": 49
+    },
+    {
+      "universe": "The Simpsons",
+      "series_count": 5,
+      "comic_count": 46
+    },
+    {
+      "universe": "Army of Darkness",
+      "series_count": 10,
+      "comic_count": 44
+    },
+    {
+      "universe": "Planet of the Apes",
+      "series_count": 9,
+      "comic_count": 41
+    },
+    {
+      "universe": "Godzilla",
+      "series_count": 14,
+      "comic_count": 37
+    },
+    {
+      "universe": "Savage Dragon",
+      "series_count": 4,
+      "comic_count": 35
+    },
+    {
+      "universe": "Vampirella",
+      "series_count": 17,
+      "comic_count": 29
+    },
+    {
+      "universe": "2000 AD",
+      "series_count": 8,
+      "comic_count": 27
+    },
+    {
+      "universe": "Flash Gordon",
+      "series_count": 2,
+      "comic_count": 7
+    },
+    {
+      "universe": "Blade Runner",
+      "series_count": 5,
+      "comic_count": 5
+    }
+  ],
+  "untagged_biggest": [
+    {
+      "name": "Cerebus",
+      "comic_count": 110
+    },
+    {
+      "name": "L.E.G.I.O.N. '89 - '94",
+      "comic_count": 49
+    },
+    {
+      "name": "Grimjack",
+      "comic_count": 45
+    },
+    {
+      "name": "New 52 - Futures End, DCnU",
+      "comic_count": 44
+    },
+    {
+      "name": "Usagi Yojimbo (Dark Horse)",
+      "comic_count": 43
+    },
+    {
+      "name": "Marvel Comics Presents",
+      "comic_count": 40
+    },
+    {
+      "name": "Animal Man",
+      "comic_count": 39
+    },
+    {
+      "name": "Wetworks",
+      "comic_count": 38
+    },
+    {
+      "name": "52",
+      "comic_count": 36
+    },
+    {
+      "name": "Knights of the Dinner Table",
+      "comic_count": 36
+    },
+    {
+      "name": "Monstress",
+      "comic_count": 36
+    },
+    {
+      "name": "Strangers in Paradise , Vol.3",
+      "comic_count": 36
+    },
+    {
+      "name": "Arak, Son of Thunder",
+      "comic_count": 35
+    },
+    {
+      "name": "Exiles",
+      "comic_count": 33
+    },
+    {
+      "name": "Fables",
+      "comic_count": 33
+    },
+    {
+      "name": "Supreme",
+      "comic_count": 33
+    },
+    {
+      "name": "Area 88",
+      "comic_count": 32
+    },
+    {
+      "name": "Meridian",
+      "comic_count": 32
+    },
+    {
+      "name": "Marvel Age",
+      "comic_count": 31
+    },
+    {
+      "name": "Stormwatch",
+      "comic_count": 31
+    },
+    {
+      "name": "Airboy",
+      "comic_count": 30
+    },
+    {
+      "name": "Ms Tree",
+      "comic_count": 30
+    },
+    {
+      "name": "Checkmate",
+      "comic_count": 29
+    },
+    {
+      "name": "Countdown, vol. 2",
+      "comic_count": 29
+    },
+    {
+      "name": "Demon, The",
+      "comic_count": 29
+    },
+    {
+      "name": "Arion, Lord of Atlantis",
+      "comic_count": 28
+    },
+    {
+      "name": "Dark Horse Presents",
+      "comic_count": 28
+    },
+    {
+      "name": "Psi Force (maxi-serie på 32 numre)",
+      "comic_count": 28
+    },
+    {
+      "name": "H.A.R.D. Corps",
+      "comic_count": 27
+    },
+    {
+      "name": "Micronauts, The",
+      "comic_count": 27
+    },
+    {
+      "name": "Squirrel Girl, The Unbeatable (All-New, All-Different)",
+      "comic_count": 27
+    },
+    {
+      "name": "Void Rivals",
+      "comic_count": 27
+    },
+    {
+      "name": "Runaways, vol. 4 (2017)",
+      "comic_count": 26
+    },
+    {
+      "name": "Sam Slade, Robohunter",
+      "comic_count": 26
+    },
+    {
+      "name": "Y - The Last Man",
+      "comic_count": 26
+    },
+    {
+      "name": "Deathstroke (Rebirth)",
+      "comic_count": 25
+    },
+    {
+      "name": "Blue Beetle, vol. 2",
+      "comic_count": 24
+    },
+    {
+      "name": "Darkstars",
+      "comic_count": 24
+    },
+    {
+      "name": "Dreaming",
+      "comic_count": 24
+    },
+    {
+      "name": "Hawk & Dove, gl. serie",
+      "comic_count": 24
+    }
+  ],
+  "crossovers": [
+    {
+      "name": "Superman/Batman",
+      "tags": [
+        "Batman",
+        "Superman"
+      ],
+      "comic_count": 56
+    },
+    {
+      "name": "Marvel Tales, vol. 2 (2019)",
+      "tags": [
+        "Spider-Man",
+        "Venom",
+        "Wolverine",
+        "Hulk",
+        "Captain America",
+        "Iron Man",
+        "Thor",
+        "Captain Marvel / Ms. Marvel",
+        "Ghost Rider",
+        "Black Panther",
+        "Doctor Strange",
+        "X-Men",
+        "Avengers",
+        "Thunderbolts",
+        "Fantastic Four"
+      ],
+      "comic_count": 30
+    },
+    {
+      "name": "Batman/Superman: World's Finest (2022)",
+      "tags": [
+        "Batman",
+        "Superman"
+      ],
+      "comic_count": 25
+    },
+    {
+      "name": "Batman/Superman, DCnU",
+      "tags": [
+        "Batman",
+        "Superman"
+      ],
+      "comic_count": 22
+    },
+    {
+      "name": "Future State: Gotham",
+      "tags": [
+        "Gotham (byen)",
+        "Future State"
+      ],
+      "comic_count": 17
+    },
+    {
+      "name": "Marvel Spotlight, vol. 2",
+      "tags": [
+        "Spider-Man",
+        "Wolverine",
+        "Hulk",
+        "Thor",
+        "Punisher",
+        "Ghost Rider",
+        "Silver Surfer"
+      ],
+      "comic_count": 17
+    },
+    {
+      "name": "Marvel's Voices",
+      "tags": [
+        "Ghost Rider",
+        "Avengers"
+      ],
+      "comic_count": 15
+    },
+    {
+      "name": "Guidebook to the Marvel Cinematic Universe",
+      "tags": [
+        "Hulk",
+        "Captain America",
+        "Iron Man",
+        "Thor",
+        "Nick Fury / S.H.I.E.L.D.",
+        "Avengers",
+        "Guardians of the Galaxy",
+        "Civil War"
+      ],
+      "comic_count": 13
+    },
+    {
+      "name": "Official Handbook of the Marvel Universe",
+      "tags": [
+        "Spider-Man",
+        "Wolverine",
+        "X-Men",
+        "Avengers",
+        "Fantastic Four"
+      ],
+      "comic_count": 13
+    },
+    {
+      "name": "Batman/Superman Vol. 2 (2019)",
+      "tags": [
+        "Batman",
+        "Superman"
+      ],
+      "comic_count": 9
+    },
+    {
+      "name": "Tales From the Dark Multiverse (One-Shots) (2019)",
+      "tags": [
+        "Batman",
+        "Superman",
+        "Wonder Woman",
+        "Crisis (Infinite/Final/...)"
+      ],
+      "comic_count": 9
+    },
+    {
+      "name": "Spider-Man/Deadpool (All-New, All-Different)",
+      "tags": [
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "comic_count": 8
+    },
+    {
+      "name": "Superman - One-Shots",
+      "tags": [
+        "Spider-Man",
+        "Superman"
+      ],
+      "comic_count": 8
+    },
+    {
+      "name": "Titans: Beast World - One-Shots",
+      "tags": [
+        "Gotham (byen)",
+        "Teen Titans / Titans"
+      ],
+      "comic_count": 7
+    },
+    {
+      "name": "Justice League vs. Godzilla vs. Kong 2",
+      "tags": [
+        "Justice League",
+        "Godzilla"
+      ],
+      "comic_count": 6
+    },
+    {
+      "name": "Justice League vs. The Legion of Super-Heroes",
+      "tags": [
+        "Justice League",
+        "Legion of Super-Heroes"
+      ],
+      "comic_count": 6
+    },
+    {
+      "name": "Avengers vs. X-Men",
+      "tags": [
+        "X-Men",
+        "Avengers"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Batman 66 meets Wonder Woman 77",
+      "tags": [
+        "Batman",
+        "Wonder Woman"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Batman/Teenage Mutant Ninja Turtles III (2019)",
+      "tags": [
+        "Batman",
+        "Teenage Mutant Ninja Turtles"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "DC Giant",
+      "tags": [
+        "Batman",
+        "Aquaman"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Justice League vs. Godzilla vs. Kong",
+      "tags": [
+        "Justice League",
+        "Godzilla"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Monsters Unleashed (2016) - One-Shots",
+      "tags": [
+        "Hulk",
+        "X-Men",
+        "Avengers",
+        "Inhumans"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Straczynski Marvel Team-Ups",
+      "tags": [
+        "Spider-Man",
+        "Hulk",
+        "Captain America",
+        "Ghost Rider",
+        "Doctor Strange",
+        "Nick Fury / S.H.I.E.L.D."
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "What If...? Galactus Transformed",
+      "tags": [
+        "Spider-Woman / Spider-Girl / Spider-Gwen",
+        "Hulk",
+        "Moon Knight"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "What If?, vol 3",
+      "tags": [
+        "Wolverine",
+        "Captain America",
+        "Daredevil",
+        "Elektra"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "Wolverine: Infinity Watch (2019)",
+      "tags": [
+        "Wolverine",
+        "Infinity (Gauntlet/War/...)"
+      ],
+      "comic_count": 5
+    },
+    {
+      "name": "2099 - One-Shots (2019)",
+      "tags": [
+        "Punisher",
+        "Ghost Rider",
+        "Fantastic Four",
+        "Conan"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Batman/Teenage Mutant Ninja Turtles II (2017)",
+      "tags": [
+        "Batman",
+        "Teenage Mutant Ninja Turtles"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "DC/Hanna Barbera Crossovers (2018A)",
+      "tags": [
+        "Flash",
+        "Aquaman"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "DC/Hanna Barbera Crossovers vol. 2 (2018B)",
+      "tags": [
+        "Nightwing",
+        "Superman",
+        "Green Lantern"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "From the DC Vault",
+      "tags": [
+        "Robin",
+        "Sandman"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "G.I.Joe vs. Transformers, vol. 2",
+      "tags": [
+        "Transformers",
+        "G.I. Joe"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Hulk/Wolverine: 6 Hours",
+      "tags": [
+        "Wolverine",
+        "Hulk"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Predator vs. The Planet of the Apes",
+      "tags": [
+        "Aliens / Predator",
+        "Planet of the Apes"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Secret Wars III - Captain Marvel and the Carol Corps",
+      "tags": [
+        "Captain Marvel / Ms. Marvel",
+        "Secret Wars"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Secret Wars III - Mrs. Deadpool and the Howling Commandos",
+      "tags": [
+        "Deadpool",
+        "Secret Wars"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Secret Wars III - Spider-Verse",
+      "tags": [
+        "Spider-Woman / Spider-Girl / Spider-Gwen",
+        "Secret Wars"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Spider-Man/Wolverine, Astonishing",
+      "tags": [
+        "Spider-Man",
+        "Wolverine"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Supergirl and the Legion of Superheroes",
+      "tags": [
+        "Supergirl / Superboy",
+        "Legion of Super-Heroes"
+      ],
+      "comic_count": 4
+    },
+    {
+      "name": "Superman & Batman: Generations III - An Imaginary Tale",
+      "tags": [
+        "Batman",
+        "Superman"
+      ],
+      "comic_count": 4
+    }
+  ]
+}
