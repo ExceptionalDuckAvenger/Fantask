@@ -1,0 +1,2279 @@
+[
+  {
+    "id": "marvel",
+    "name": "Marvel",
+    "parent_id": null,
+    "comic_count": 12411,
+    "series_count": 2578,
+    "year_first": 1993,
+    "year_last": 2026
+  },
+  {
+    "id": "dc",
+    "name": "DC",
+    "parent_id": null,
+    "comic_count": 9284,
+    "series_count": 1506,
+    "year_first": 1985,
+    "year_last": 2026
+  },
+  {
+    "id": "image",
+    "name": "Image",
+    "parent_id": null,
+    "comic_count": 3535,
+    "series_count": 810,
+    "year_first": 1995,
+    "year_last": 2026
+  },
+  {
+    "id": "dark-horse",
+    "name": "Dark Horse",
+    "parent_id": null,
+    "comic_count": 1740,
+    "series_count": 597,
+    "year_first": 1995,
+    "year_last": 2026
+  },
+  {
+    "id": "dc-vertigo",
+    "name": "DC - Vertigo",
+    "parent_id": "dc",
+    "comic_count": 1166,
+    "series_count": 179,
+    "year_first": 1992,
+    "year_last": 2026
+  },
+  {
+    "id": "dc-wildstorm",
+    "name": "DC - Wildstorm",
+    "parent_id": "dc",
+    "comic_count": 524,
+    "series_count": 130,
+    "year_first": 1999,
+    "year_last": 2011
+  },
+  {
+    "id": "valiant",
+    "name": "Valiant",
+    "parent_id": null,
+    "comic_count": 469,
+    "series_count": 59,
+    "year_first": 1995,
+    "year_last": 2025
+  },
+  {
+    "id": "idw-publishing",
+    "name": "IDW Publishing",
+    "parent_id": null,
+    "comic_count": 418,
+    "series_count": 150,
+    "year_first": 2003,
+    "year_last": 2026
+  },
+  {
+    "id": "dynamite-entertainment",
+    "name": "Dynamite Entertainment",
+    "parent_id": null,
+    "comic_count": 344,
+    "series_count": 128,
+    "year_first": 2005,
+    "year_last": 2026
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "parent_id": null,
+    "comic_count": 311,
+    "series_count": 75,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "first",
+    "name": "First",
+    "parent_id": null,
+    "comic_count": 287,
+    "series_count": 35,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "boom-studios",
+    "name": "Boom Studios",
+    "parent_id": null,
+    "comic_count": 214,
+    "series_count": 62,
+    "year_first": 2007,
+    "year_last": 2026
+  },
+  {
+    "id": "crossgen-comics",
+    "name": "Crossgen Comics",
+    "parent_id": null,
+    "comic_count": 213,
+    "series_count": 30,
+    "year_first": 2000,
+    "year_last": 2004
+  },
+  {
+    "id": "epic",
+    "name": "Epic",
+    "parent_id": null,
+    "comic_count": 212,
+    "series_count": 57,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "fleetway-quality",
+    "name": "Fleetway/Quality",
+    "parent_id": null,
+    "comic_count": 177,
+    "series_count": 27,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "malibu",
+    "name": "Malibu",
+    "parent_id": null,
+    "comic_count": 177,
+    "series_count": 40,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "aardvark",
+    "name": "Aardvark",
+    "parent_id": null,
+    "comic_count": 164,
+    "series_count": 9,
+    "year_first": 1995,
+    "year_last": 2025
+  },
+  {
+    "id": "marvel-max-comics",
+    "name": "Marvel - Max Comics",
+    "parent_id": "marvel",
+    "comic_count": 95,
+    "series_count": 20,
+    "year_first": 2001,
+    "year_last": 2014
+  },
+  {
+    "id": "dc-impact-comics",
+    "name": "DC - Impact Comics",
+    "parent_id": "dc",
+    "comic_count": 90,
+    "series_count": 15,
+    "year_first": 1998,
+    "year_last": 2003
+  },
+  {
+    "id": "devil-s-due-publishing",
+    "name": "Devil's Due Publishing",
+    "parent_id": null,
+    "comic_count": 89,
+    "series_count": 27,
+    "year_first": 2004,
+    "year_last": 2010
+  },
+  {
+    "id": "abstract-studios",
+    "name": "Abstract Studios",
+    "parent_id": null,
+    "comic_count": 85,
+    "series_count": 9,
+    "year_first": 1997,
+    "year_last": 2023
+  },
+  {
+    "id": "gladstone",
+    "name": "Gladstone",
+    "parent_id": null,
+    "comic_count": 83,
+    "series_count": 8,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "aspen-comics",
+    "name": "Aspen Comics",
+    "parent_id": null,
+    "comic_count": 78,
+    "series_count": 32,
+    "year_first": 2004,
+    "year_last": 2018
+  },
+  {
+    "id": "marvel-new-universe",
+    "name": "Marvel - New Universe",
+    "parent_id": "marvel",
+    "comic_count": 73,
+    "series_count": 7,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "viz-comics",
+    "name": "Viz Comics",
+    "parent_id": null,
+    "comic_count": 71,
+    "series_count": 20,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "continuity-comics",
+    "name": "Continuity Comics",
+    "parent_id": null,
+    "comic_count": 69,
+    "series_count": 27,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "titan",
+    "name": "Titan",
+    "parent_id": null,
+    "comic_count": 68,
+    "series_count": 22,
+    "year_first": 2017,
+    "year_last": 2026
+  },
+  {
+    "id": "kitchen-sink",
+    "name": "Kitchen Sink",
+    "parent_id": null,
+    "comic_count": 66,
+    "series_count": 24,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "dc-milestone",
+    "name": "DC - Milestone",
+    "parent_id": "dc",
+    "comic_count": 62,
+    "series_count": 7,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "topps",
+    "name": "Topps",
+    "parent_id": null,
+    "comic_count": 60,
+    "series_count": 20,
+    "year_first": 1995,
+    "year_last": 2003
+  },
+  {
+    "id": "adventure-comics",
+    "name": "Adventure Comics",
+    "parent_id": null,
+    "comic_count": 57,
+    "series_count": 15,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "oni-press",
+    "name": "Oni Press",
+    "parent_id": null,
+    "comic_count": 55,
+    "series_count": 25,
+    "year_first": 1999,
+    "year_last": 2026
+  },
+  {
+    "id": "bongo-comics",
+    "name": "Bongo Comics",
+    "parent_id": null,
+    "comic_count": 55,
+    "series_count": 9,
+    "year_first": 1995,
+    "year_last": 2017
+  },
+  {
+    "id": "avatar-press",
+    "name": "Avatar Press",
+    "parent_id": null,
+    "comic_count": 53,
+    "series_count": 23,
+    "year_first": 2000,
+    "year_last": 2021
+  },
+  {
+    "id": "renegade-press",
+    "name": "Renegade Press",
+    "parent_id": null,
+    "comic_count": 53,
+    "series_count": 9,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "dc-abc",
+    "name": "DC - ABC",
+    "parent_id": "dc",
+    "comic_count": 51,
+    "series_count": 11,
+    "year_first": 1999,
+    "year_last": 2009
+  },
+  {
+    "id": "comico",
+    "name": "Comico",
+    "parent_id": null,
+    "comic_count": 50,
+    "series_count": 16,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "apple-comics",
+    "name": "Apple Comics",
+    "parent_id": null,
+    "comic_count": 48,
+    "series_count": 8,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "aircel",
+    "name": "Aircel",
+    "parent_id": null,
+    "comic_count": 48,
+    "series_count": 14,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "innovation",
+    "name": "Innovation",
+    "parent_id": null,
+    "comic_count": 48,
+    "series_count": 16,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "antarctic-press",
+    "name": "Antarctic Press",
+    "parent_id": null,
+    "comic_count": 45,
+    "series_count": 21,
+    "year_first": 1995,
+    "year_last": 2024
+  },
+  {
+    "id": "eternity",
+    "name": "Eternity",
+    "parent_id": null,
+    "comic_count": 45,
+    "series_count": 12,
+    "year_first": 1995,
+    "year_last": 2002
+  },
+  {
+    "id": "marvel-icon",
+    "name": "Marvel - Icon",
+    "parent_id": "marvel",
+    "comic_count": 45,
+    "series_count": 15,
+    "year_first": 2004,
+    "year_last": 2017
+  },
+  {
+    "id": "gemstone-disney",
+    "name": "Gemstone - Disney",
+    "parent_id": "gemstone",
+    "comic_count": 45,
+    "series_count": 4,
+    "year_first": 2003,
+    "year_last": 2008
+  },
+  {
+    "id": "dreamwave",
+    "name": "Dreamwave",
+    "parent_id": null,
+    "comic_count": 42,
+    "series_count": 16,
+    "year_first": 2002,
+    "year_last": 2004
+  },
+  {
+    "id": "fantagraphics-books",
+    "name": "Fantagraphics Books",
+    "parent_id": null,
+    "comic_count": 40,
+    "series_count": 17,
+    "year_first": 1995,
+    "year_last": 2026
+  },
+  {
+    "id": "dc-helix",
+    "name": "DC - Helix",
+    "parent_id": "dc",
+    "comic_count": 39,
+    "series_count": 7,
+    "year_first": 1996,
+    "year_last": 1999
+  },
+  {
+    "id": "underground",
+    "name": "Underground",
+    "parent_id": null,
+    "comic_count": 38,
+    "series_count": 22,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "kenzer-company",
+    "name": "Kenzer & Company",
+    "parent_id": null,
+    "comic_count": 36,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2025
+  },
+  {
+    "id": "dstlry",
+    "name": "Dstlry",
+    "parent_id": null,
+    "comic_count": 34,
+    "series_count": 20,
+    "year_first": 2024,
+    "year_last": 2026
+  },
+  {
+    "id": "defiant",
+    "name": "Defiant",
+    "parent_id": null,
+    "comic_count": 33,
+    "series_count": 9,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "marvel-dabel-brothers",
+    "name": "Marvel - Dabel Brothers",
+    "parent_id": "marvel",
+    "comic_count": 28,
+    "series_count": 6,
+    "year_first": 2006,
+    "year_last": 2008
+  },
+  {
+    "id": "millenium",
+    "name": "Millenium",
+    "parent_id": null,
+    "comic_count": 27,
+    "series_count": 8,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "sirius-comics",
+    "name": "Sirius Comics",
+    "parent_id": null,
+    "comic_count": 23,
+    "series_count": 12,
+    "year_first": 1995,
+    "year_last": 2007
+  },
+  {
+    "id": "dc-piranha-press",
+    "name": "DC - Piranha Press",
+    "parent_id": "dc",
+    "comic_count": 22,
+    "series_count": 8,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "el-capitan-books",
+    "name": "El Capitan Books",
+    "parent_id": null,
+    "comic_count": 22,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 2005
+  },
+  {
+    "id": "maximum-press",
+    "name": "Maximum Press",
+    "parent_id": null,
+    "comic_count": 20,
+    "series_count": 11,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "ahoy-comics",
+    "name": "Ahoy Comics",
+    "parent_id": null,
+    "comic_count": 19,
+    "series_count": 9,
+    "year_first": 2019,
+    "year_last": 2026
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "parent_id": null,
+    "comic_count": 19,
+    "series_count": 7,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "eddie-campbell-comics",
+    "name": "Eddie Campbell Comics",
+    "parent_id": null,
+    "comic_count": 18,
+    "series_count": 1,
+    "year_first": 1997,
+    "year_last": 1999
+  },
+  {
+    "id": "dc-homage",
+    "name": "DC - Homage",
+    "parent_id": "dc",
+    "comic_count": 17,
+    "series_count": 7,
+    "year_first": 2001,
+    "year_last": 2007
+  },
+  {
+    "id": "caliber-comics",
+    "name": "Caliber Comics",
+    "parent_id": null,
+    "comic_count": 16,
+    "series_count": 11,
+    "year_first": 1997,
+    "year_last": 1999
+  },
+  {
+    "id": "harris",
+    "name": "Harris",
+    "parent_id": null,
+    "comic_count": 16,
+    "series_count": 5,
+    "year_first": 1995,
+    "year_last": 2003
+  },
+  {
+    "id": "mad-cave",
+    "name": "Mad Cave",
+    "parent_id": null,
+    "comic_count": 16,
+    "series_count": 10,
+    "year_first": 2024,
+    "year_last": 2026
+  },
+  {
+    "id": "cartoon-books",
+    "name": "Cartoon Books",
+    "parent_id": null,
+    "comic_count": 15,
+    "series_count": 4,
+    "year_first": 1995,
+    "year_last": 2011
+  },
+  {
+    "id": "blackthorne",
+    "name": "Blackthorne",
+    "parent_id": null,
+    "comic_count": 15,
+    "series_count": 5,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "now",
+    "name": "Now",
+    "parent_id": null,
+    "comic_count": 15,
+    "series_count": 5,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "tekno-comix",
+    "name": "Tekno Comix",
+    "parent_id": null,
+    "comic_count": 15,
+    "series_count": 4,
+    "year_first": 1995,
+    "year_last": 2003
+  },
+  {
+    "id": "black-bull-comics",
+    "name": "Black Bull Comics",
+    "parent_id": null,
+    "comic_count": 13,
+    "series_count": 6,
+    "year_first": 2000,
+    "year_last": 2002
+  },
+  {
+    "id": "nicotat-comics",
+    "name": "Nicotat Comics",
+    "parent_id": null,
+    "comic_count": 12,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "king-hell-press",
+    "name": "King Hell Press",
+    "parent_id": null,
+    "comic_count": 12,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "beckett",
+    "name": "Beckett",
+    "parent_id": null,
+    "comic_count": 11,
+    "series_count": 5,
+    "year_first": 2003,
+    "year_last": 2005
+  },
+  {
+    "id": "crusade",
+    "name": "Crusade",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 6,
+    "year_first": 1996,
+    "year_last": 2002
+  },
+  {
+    "id": "marvel-dc-amalgam",
+    "name": "Marvel & DC Amalgam",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 9,
+    "year_first": 1997,
+    "year_last": 2026
+  },
+  {
+    "id": "speakeasy-comics",
+    "name": "Speakeasy Comics",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 4,
+    "year_first": 2005,
+    "year_last": 2006
+  },
+  {
+    "id": "walt-disney-publications",
+    "name": "Walt Disney Publications",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 9,
+    "year_first": 1998,
+    "year_last": 1999
+  },
+  {
+    "id": "albatross-exploding-funny-book",
+    "name": "Albatross Exploding Funny Book",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 2,
+    "year_first": 2016,
+    "year_last": 2018
+  },
+  {
+    "id": "vortex-comics",
+    "name": "Vortex Comics",
+    "parent_id": null,
+    "comic_count": 10,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "red-5-comics",
+    "name": "Red 5 Comics",
+    "parent_id": null,
+    "comic_count": 9,
+    "series_count": 3,
+    "year_first": 2008,
+    "year_last": 2010
+  },
+  {
+    "id": "bad-idea",
+    "name": "Bad Idea",
+    "parent_id": null,
+    "comic_count": 9,
+    "series_count": 5,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "pioneer",
+    "name": "Pioneer",
+    "parent_id": null,
+    "comic_count": 9,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "dabel-brothers-production",
+    "name": "Dabel Brothers Production",
+    "parent_id": null,
+    "comic_count": 9,
+    "series_count": 5,
+    "year_first": 2008,
+    "year_last": 2010
+  },
+  {
+    "id": "event-comics",
+    "name": "Event Comics",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 8,
+    "year_first": 1997,
+    "year_last": 1999
+  },
+  {
+    "id": "aaa-pop-comics",
+    "name": "AAA Pop Comics",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 2,
+    "year_first": 2000,
+    "year_last": 2002
+  },
+  {
+    "id": "moonstone",
+    "name": "Moonstone",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 5,
+    "year_first": 2005,
+    "year_last": 2009
+  },
+  {
+    "id": "caliber-press",
+    "name": "Caliber Press",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 4,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "upshot-graphics",
+    "name": "Upshot Graphics",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "planet-lucy-press",
+    "name": "Planet Lucy Press",
+    "parent_id": null,
+    "comic_count": 8,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "chaos-comics",
+    "name": "Chaos! Comics",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 5,
+    "year_first": 1995,
+    "year_last": 2001
+  },
+  {
+    "id": "monster-comics",
+    "name": "Monster Comics",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "fantaco-enterprises",
+    "name": "Fantaco Enterprises",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 4,
+    "year_first": 1995,
+    "year_last": 1999
+  },
+  {
+    "id": "fmp",
+    "name": "FMP",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 2,
+    "year_first": 2023,
+    "year_last": 2024
+  },
+  {
+    "id": "arcane-comics",
+    "name": "Arcane Comics",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 2,
+    "year_first": 1999,
+    "year_last": 2001
+  },
+  {
+    "id": "lion-forge",
+    "name": "Lion Forge",
+    "parent_id": null,
+    "comic_count": 7,
+    "series_count": 1,
+    "year_first": 2018,
+    "year_last": 2019
+  },
+  {
+    "id": "drawn-quarterly",
+    "name": "Drawn & Quarterly",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 2,
+    "year_first": 1998,
+    "year_last": 2002
+  },
+  {
+    "id": "idw-dark",
+    "name": "IDW Dark",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 6,
+    "year_first": 2025,
+    "year_last": 2026
+  },
+  {
+    "id": "pacific-comics",
+    "name": "Pacific Comics",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "full-bleed-comics",
+    "name": "Full Bleed Comics",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 2,
+    "year_first": 1998,
+    "year_last": 1999
+  },
+  {
+    "id": "mad-dog-graphics",
+    "name": "Mad Dog Graphics",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "tru-studios",
+    "name": "Tru Studios",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "anarchy-studios",
+    "name": "Anarchy Studios",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 4,
+    "year_first": 2002,
+    "year_last": 2005
+  },
+  {
+    "id": "meet-danny-queen",
+    "name": "Meet Danny Queen",
+    "parent_id": null,
+    "comic_count": 6,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "archie",
+    "name": "Archie",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 2020
+  },
+  {
+    "id": "acclaim",
+    "name": "Acclaim",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 2,
+    "year_first": 1998,
+    "year_last": 1999
+  },
+  {
+    "id": "mirage",
+    "name": "Mirage",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "marvel-epic",
+    "name": "Marvel - Epic",
+    "parent_id": "marvel",
+    "comic_count": 5,
+    "series_count": 2,
+    "year_first": 2003,
+    "year_last": 2004
+  },
+  {
+    "id": "overcast-comics",
+    "name": "Overcast Comics",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 1,
+    "year_first": 2004,
+    "year_last": 2004
+  },
+  {
+    "id": "dark-horse-rocket-comics",
+    "name": "Dark Horse - Rocket Comics",
+    "parent_id": "dark-horse",
+    "comic_count": 5,
+    "series_count": 1,
+    "year_first": 2003,
+    "year_last": 2004
+  },
+  {
+    "id": "big-entertainment",
+    "name": "Big Entertainment",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 2,
+    "year_first": 1997,
+    "year_last": 1998
+  },
+  {
+    "id": "harvey-classics",
+    "name": "Harvey Classics",
+    "parent_id": null,
+    "comic_count": 5,
+    "series_count": 3,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "marvel-dynamite-entertainment",
+    "name": "Marvel - Dynamite Entertainment",
+    "parent_id": "marvel",
+    "comic_count": 5,
+    "series_count": 1,
+    "year_first": 2009,
+    "year_last": 2010
+  },
+  {
+    "id": "360ep-inc",
+    "name": "360ep Inc.",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 2005,
+    "year_last": 2006
+  },
+  {
+    "id": "dc-marvel",
+    "name": "DC & Marvel",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "archangel-studios",
+    "name": "Archangel Studios",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 3,
+    "year_first": 2003,
+    "year_last": 2007
+  },
+  {
+    "id": "angel-gate",
+    "name": "Angel Gate",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 2003,
+    "year_last": 2004
+  },
+  {
+    "id": "nbm",
+    "name": "NBM",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 2,
+    "year_first": 2002,
+    "year_last": 2003
+  },
+  {
+    "id": "nemesis-comics",
+    "name": "Nemesis Comics",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "slave-labour-graphics",
+    "name": "Slave Labour Graphics",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 4,
+    "year_first": 1999,
+    "year_last": 2003
+  },
+  {
+    "id": "liar-comics",
+    "name": "Liar Comics",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 3,
+    "year_first": 1997,
+    "year_last": 1999
+  },
+  {
+    "id": "penthouse",
+    "name": "Penthouse",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 2,
+    "year_first": 2024,
+    "year_last": 2026
+  },
+  {
+    "id": "genesis-west",
+    "name": "Genesis West",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "drive-comics",
+    "name": "Drive Comics",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 2004,
+    "year_last": 2005
+  },
+  {
+    "id": "aberration-press",
+    "name": "Aberration Press",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "zen-comics",
+    "name": "Zen Comics",
+    "parent_id": null,
+    "comic_count": 4,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "tsr",
+    "name": "TSR",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "mercury-comics",
+    "name": "Mercury Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 2005,
+    "year_last": 2006
+  },
+  {
+    "id": "axis-comics",
+    "name": "Axis Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "fathom-press",
+    "name": "Fathom Press",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "digital-webbing",
+    "name": "Digital Webbing",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 2,
+    "year_first": 2004,
+    "year_last": 2006
+  },
+  {
+    "id": "awesome",
+    "name": "Awesome",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1997,
+    "year_last": 2000
+  },
+  {
+    "id": "lightning-comics",
+    "name": "Lightning Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1997,
+    "year_last": 1998
+  },
+  {
+    "id": "lodestone-publ",
+    "name": "Lodestone Publ.",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 2000
+  },
+  {
+    "id": "big-dog-ink",
+    "name": "Big Dog Ink",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 2013,
+    "year_last": 2013
+  },
+  {
+    "id": "virgin-comics",
+    "name": "Virgin Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 2007,
+    "year_last": 2008
+  },
+  {
+    "id": "verotik",
+    "name": "Verotik",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1997,
+    "year_last": 1998
+  },
+  {
+    "id": "silver-sprocket",
+    "name": "Silver Sprocket",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 2024,
+    "year_last": 2024
+  },
+  {
+    "id": "tundra",
+    "name": "Tundra",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 3,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "fishwrap",
+    "name": "Fishwrap",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "narwain-publishing",
+    "name": "Narwain Publishing",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 2006,
+    "year_last": 2006
+  },
+  {
+    "id": "anti-ballistic-pixelations",
+    "name": "Anti-Ballistic Pixelations",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "astro-comics",
+    "name": "Astro Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1997,
+    "year_last": 1998
+  },
+  {
+    "id": "broadway-comics",
+    "name": "Broadway Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 2,
+    "year_first": 1998,
+    "year_last": 1999
+  },
+  {
+    "id": "accent",
+    "name": "Accent",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 2,
+    "year_first": 2017,
+    "year_last": 2019
+  },
+  {
+    "id": "eagle-comics",
+    "name": "Eagle Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "comic-zone",
+    "name": "Comic Zone",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "udon-entertainment",
+    "name": "Udon Entertainment",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 2,
+    "year_first": 2009,
+    "year_last": 2009
+  },
+  {
+    "id": "q-comics",
+    "name": "Q Comics",
+    "parent_id": null,
+    "comic_count": 3,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "ace-comics",
+    "name": "Ace Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1998
+  },
+  {
+    "id": "amp-comics",
+    "name": "AMP Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "acclaim-armada",
+    "name": "Acclaim/Armada",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "kandora-publishing",
+    "name": "Kandora Publishing",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2005,
+    "year_last": 2005
+  },
+  {
+    "id": "amazing-comics",
+    "name": "Amazing Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "berserker",
+    "name": "Berserker",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2009,
+    "year_last": 2009
+  },
+  {
+    "id": "ablaze",
+    "name": "Ablaze",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2024,
+    "year_last": 2026
+  },
+  {
+    "id": "darkchylde-entertainment",
+    "name": "Darkchylde Entertainment",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2001,
+    "year_last": 2001
+  },
+  {
+    "id": "claypool-comics",
+    "name": "Claypool Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2007,
+    "year_last": 2007
+  },
+  {
+    "id": "northstar",
+    "name": "Northstar",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "full-circle-publications",
+    "name": "Full Circle Publications",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2005,
+    "year_last": 2009
+  },
+  {
+    "id": "radio-comix",
+    "name": "Radio Comix",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 2009
+  },
+  {
+    "id": "ironcat",
+    "name": "Ironcat",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2001,
+    "year_last": 2001
+  },
+  {
+    "id": "new-comics-group",
+    "name": "New Comics Group",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "dark-horse-dc",
+    "name": "Dark Horse & DC",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2001,
+    "year_last": 2002
+  },
+  {
+    "id": "aftershock",
+    "name": "Aftershock",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2020,
+    "year_last": 2024
+  },
+  {
+    "id": "j-c-comics",
+    "name": "J.C. Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "revolutionary-comics",
+    "name": "Revolutionary Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "active-images-comicraft",
+    "name": "Active Images/Comicraft",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2002,
+    "year_last": 2003
+  },
+  {
+    "id": "archaia-press",
+    "name": "Archaia Press",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2009,
+    "year_last": 2025
+  },
+  {
+    "id": "coffin-comics",
+    "name": "Coffin Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2024,
+    "year_last": 2024
+  },
+  {
+    "id": "majestic-entertainment",
+    "name": "Majestic Entertainment",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "faultline-press",
+    "name": "Faultline Press",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "creative-frontiers",
+    "name": "Creative Frontiers",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "rip-off-press",
+    "name": "Rip Off Press",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "scout-comics",
+    "name": "Scout Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2022,
+    "year_last": 2022
+  },
+  {
+    "id": "zenescope-entertainment-inc",
+    "name": "Zenescope Entertainment Inc.",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2007,
+    "year_last": 2023
+  },
+  {
+    "id": "red-eagle-publishing",
+    "name": "Red Eagle Publishing",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2005,
+    "year_last": 2006
+  },
+  {
+    "id": "abacus",
+    "name": "Abacus",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "comics-conspiracy",
+    "name": "Comics Conspiracy",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "acid-colors",
+    "name": "Acid Colors",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2002,
+    "year_last": 2002
+  },
+  {
+    "id": "acclaim-windjammer",
+    "name": "Acclaim/Windjammer",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "fairsquare-comics",
+    "name": "FairSquare Comics",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2023,
+    "year_last": 2023
+  },
+  {
+    "id": "alien-books",
+    "name": "Alien Books",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 2,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "magasiner-filmblade",
+    "name": "Magasiner - Filmblade",
+    "parent_id": "magasiner",
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "kim-rehr-productions",
+    "name": "Kim-Rehr Productions",
+    "parent_id": null,
+    "comic_count": 2,
+    "series_count": 1,
+    "year_first": 2002,
+    "year_last": 2003
+  },
+  {
+    "id": "creative-software-systems",
+    "name": "Creative Software Systems",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "aja-blu-comics",
+    "name": "Aja Blu Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "starhead-comix",
+    "name": "Starhead Comix",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "olyoptics",
+    "name": "Olyoptics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1997,
+    "year_last": 1997
+  },
+  {
+    "id": "entity-comics",
+    "name": "Entity Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "a-m-works",
+    "name": "A.M.Works",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "vault-comics",
+    "name": "Vault Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2025,
+    "year_last": 2025
+  },
+  {
+    "id": "realm-press",
+    "name": "Realm Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2000,
+    "year_last": 2000
+  },
+  {
+    "id": "black-eye-productions",
+    "name": "Black Eye Productions",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "hit-comics",
+    "name": "Hit Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "bullet-comics",
+    "name": "Bullet Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "galaxy-comics",
+    "name": "Galaxy Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "green-man-press",
+    "name": "Green Man Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "sabercat-comics",
+    "name": "Sabercat Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "ominous-press",
+    "name": "Ominous Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1994,
+    "year_last": 1994
+  },
+  {
+    "id": "palliard-press",
+    "name": "Palliard Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "pencil-neck-studios",
+    "name": "Pencil Neck Studios",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2008
+  },
+  {
+    "id": "ursus-studios",
+    "name": "Ursus Studios",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "what-comics",
+    "name": "What? Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "darkline-comics",
+    "name": "Darkline Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "massive",
+    "name": "Massive",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "infinity-comics",
+    "name": "Infinity Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2000,
+    "year_last": 2000
+  },
+  {
+    "id": "hyperwerks",
+    "name": "Hyperwerks",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "dmf-comics",
+    "name": "DMF Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "i-c-g-eclipse",
+    "name": "I.C.G. - (Eclipse)",
+    "parent_id": "i-c-g",
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "aria",
+    "name": "Aria",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "crowquill-comics",
+    "name": "Crowquill Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "dimension-graphics",
+    "name": "Dimension Graphics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "heroic-publishing",
+    "name": "Heroic Publishing",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2008
+  },
+  {
+    "id": "flying-colors",
+    "name": "Flying Colors",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "sleepy-house-comix",
+    "name": "Sleepy House Comix",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "source-point-press",
+    "name": "Source Point Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2021,
+    "year_last": 2021
+  },
+  {
+    "id": "atlas-comics",
+    "name": "Atlas Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2011,
+    "year_last": 2011
+  },
+  {
+    "id": "fulp-fiction-inc",
+    "name": "Fulp Fiction, Inc.",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2004,
+    "year_last": 2004
+  },
+  {
+    "id": "high-impact-studios",
+    "name": "High Impact Studios",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "jetpack-press",
+    "name": "Jetpack Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2005,
+    "year_last": 2005
+  },
+  {
+    "id": "sandberg-publishing",
+    "name": "Sandberg Publishing",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "keyhole",
+    "name": "Keyhole",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "platinum",
+    "name": "Platinum",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2008
+  },
+  {
+    "id": "awa",
+    "name": "AWA",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2021,
+    "year_last": 2021
+  },
+  {
+    "id": "diverse",
+    "name": "Diverse",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2019,
+    "year_last": 2019
+  },
+  {
+    "id": "atomeka-press",
+    "name": "Atomeka Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2002,
+    "year_last": 2002
+  },
+  {
+    "id": "ac-comics",
+    "name": "AC comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2008
+  },
+  {
+    "id": "acg",
+    "name": "ACG",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1999,
+    "year_last": 1999
+  },
+  {
+    "id": "studio-407",
+    "name": "Studio 407",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2010,
+    "year_last": 2010
+  },
+  {
+    "id": "sumerian",
+    "name": "Sumerian",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "dark-angel-productions",
+    "name": "Dark Angel Productions",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "rebel-studios",
+    "name": "Rebel Studios",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "paradox-press",
+    "name": "Paradox Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2000,
+    "year_last": 2000
+  },
+  {
+    "id": "buffalo-nickel",
+    "name": "Buffalo Nickel",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2000,
+    "year_last": 2000
+  },
+  {
+    "id": "outside-comics",
+    "name": "Outside Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "burlyman-entertainment",
+    "name": "Burlyman Entertainment",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2006,
+    "year_last": 2006
+  },
+  {
+    "id": "dc-red-circle",
+    "name": "DC - Red Circle",
+    "parent_id": "dc",
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2009,
+    "year_last": 2009
+  },
+  {
+    "id": "platform-west",
+    "name": "Platform West",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2017,
+    "year_last": 2017
+  },
+  {
+    "id": "true-fiction-publ",
+    "name": "True Fiction Publ.",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1995,
+    "year_last": 1995
+  },
+  {
+    "id": "avalon-studios",
+    "name": "Avalon Studios",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "homage",
+    "name": "Homage",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1997,
+    "year_last": 1997
+  },
+  {
+    "id": "davdaz-arts",
+    "name": "Davdaz Arts",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "invader-comics",
+    "name": "Invader Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2026,
+    "year_last": 2026
+  },
+  {
+    "id": "art-soul-comics",
+    "name": "Art & Soul Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "behemoth",
+    "name": "Behemoth",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2021,
+    "year_last": 2021
+  },
+  {
+    "id": "mad-american-productions",
+    "name": "Mad American Productions",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2000,
+    "year_last": 2000
+  },
+  {
+    "id": "ultimate-creations",
+    "name": "Ultimate Creations",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2003,
+    "year_last": 2003
+  },
+  {
+    "id": "bench-press",
+    "name": "Bench Press",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 1998,
+    "year_last": 1998
+  },
+  {
+    "id": "ape-entertainment",
+    "name": "Ape Entertainment",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2008,
+    "year_last": 2008
+  },
+  {
+    "id": "graphic-india",
+    "name": "Graphic India",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2016,
+    "year_last": 2016
+  },
+  {
+    "id": "astonish-comics",
+    "name": "Astonish Comics",
+    "parent_id": null,
+    "comic_count": 1,
+    "series_count": 1,
+    "year_first": 2001,
+    "year_last": 2001
+  },
+  {
+    "id": "i-c-g",
+    "name": "I.C.G.",
+    "parent_id": null,
+    "comic_count": 0,
+    "series_count": 0,
+    "year_first": null,
+    "year_last": null
+  },
+  {
+    "id": "gemstone",
+    "name": "Gemstone",
+    "parent_id": null,
+    "comic_count": 0,
+    "series_count": 0,
+    "year_first": null,
+    "year_last": null
+  },
+  {
+    "id": "magasiner",
+    "name": "Magasiner",
+    "parent_id": null,
+    "comic_count": 0,
+    "series_count": 0,
+    "year_first": null,
+    "year_last": null
+  }
+]

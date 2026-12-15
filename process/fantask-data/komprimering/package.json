@@ -1,0 +1,9 @@
+{
+  "name": "fantask-komprimering",
+  "private": true,
+  "type": "module",
+  "description": "Komprimerer thumbnails fra JPG til WebP",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

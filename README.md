@@ -66,6 +66,7 @@ src/scripts/                     al JavaScript, der kører i browseren:
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
 assets/                          SVG-grafik fra Fantask (logo, raket m.fl.), importeres i komponenterne
 public/                          statiske filer (favicon, pladsholderbillede)
+process/fantask-data/            de indledende øvelser: scraping, analyse, datagrundlag og import til Supabase
 ```
 
 ## Principper
@@ -73,6 +74,7 @@ public/                          statiske filer (favicon, pladsholderbillede)
 - **Mobile first:** CSS skrives til mobil først. `@media (min-width: ...)` tilføjer layout til tablet (768px) og desktop (1024px).
 - **Layout:** flexbox til header/navigation, grid til lister af kort.
 - **Lav page weight:** Astro bygger ren HTML. Supabase hentes med `fetch` i stedet for et ekstra bibliotek, og billeder loades med `loading="lazy"`.
+- **Billeder:** De små forsider ligger som WebP i Supabase Storage (bucket `thumbs`, `<id>.webp`) og fylder ca. 9,5 KB i snit mod ca. 20 KB for Fantasks JPG'er. De sendes med cache i et år. Kun det store billede i modalen hentes fra fantask.dk. Se `process/fantask-data/komprimering/` og `process/fantask-data/upload/`.
 
 ## Supabase
 
@@ -84,7 +86,7 @@ Data hentes på to måder:
 
 Nye data i Supabase kommer først med på de statiske sider, når sitet bygges igen.
 
-Opsætning af databasen er beskrevet i `importdata.md`.
+Opsætning af databasen er beskrevet i `process/fantask-data/importdata.md`.
 
 ## Menu og kurv
 

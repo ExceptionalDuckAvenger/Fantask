@@ -1,0 +1,4041 @@
+[
+  {
+    "id": "brian-michael-bendis",
+    "name": "Brian Michael Bendis",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 220,
+    "aliases": [
+      "Brian Micael Bendis",
+      "Brian Micahel Bendis",
+      "Brian Michaell Bendis",
+      "Nrian Michael Bendis"
+    ]
+  },
+  {
+    "id": "dave-sim",
+    "name": "Dave Sim",
+    "fantask_author_id": 118,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 137,
+    "aliases": []
+  },
+  {
+    "id": "mike-mignola",
+    "name": "Mike Mignola",
+    "fantask_author_id": 43,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 74,
+    "aliases": []
+  },
+  {
+    "id": "ed-brubaker",
+    "name": "Ed Brubaker",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 72,
+    "aliases": []
+  },
+  {
+    "id": "mark-bagley",
+    "name": "Mark Bagley",
+    "fantask_author_id": 262,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 69,
+    "aliases": []
+  },
+  {
+    "id": "stuart-immonen",
+    "name": "Stuart Immonen",
+    "fantask_author_id": 417,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 65,
+    "aliases": []
+  },
+  {
+    "id": "jonathan-hickman",
+    "name": "Jonathan Hickman",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 61,
+    "aliases": [
+      "Johathan Hickman"
+    ]
+  },
+  {
+    "id": "j-michael-straczynski",
+    "name": "J. Michael Straczynski",
+    "fantask_author_id": 383,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 60,
+    "aliases": [
+      "J. Michael Staczynski",
+      "J.Michael Straczynski"
+    ]
+  },
+  {
+    "id": "scott-snyder",
+    "name": "Scott Snyder",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 59,
+    "aliases": []
+  },
+  {
+    "id": "john-byrne",
+    "name": "John Byrne",
+    "fantask_author_id": 32,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 58,
+    "aliases": []
+  },
+  {
+    "id": "mark-millar",
+    "name": "Mark Millar",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 57,
+    "aliases": [
+      "Mark Millarg"
+    ]
+  },
+  {
+    "id": "john-romita-jr",
+    "name": "John Romita Jr.",
+    "fantask_author_id": 626,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 52,
+    "aliases": []
+  },
+  {
+    "id": "salvador-larroca",
+    "name": "Salvador Larroca",
+    "fantask_author_id": 669,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 49,
+    "aliases": []
+  },
+  {
+    "id": "chris-claremont",
+    "name": "Chris Claremont",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 48,
+    "aliases": []
+  },
+  {
+    "id": "warren-ellis",
+    "name": "Warren Ellis",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 45,
+    "aliases": []
+  },
+  {
+    "id": "garth-ennis",
+    "name": "Garth Ennis",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 44,
+    "aliases": []
+  },
+  {
+    "id": "john-arcudi",
+    "name": "John Arcudi",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 43,
+    "aliases": [
+      "JohnArcudi"
+    ]
+  },
+  {
+    "id": "kurt-busiek",
+    "name": "Kurt Busiek",
+    "fantask_author_id": 355,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 43,
+    "aliases": []
+  },
+  {
+    "id": "howard-chaykin",
+    "name": "Howard Chaykin",
+    "fantask_author_id": 399,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 42,
+    "aliases": []
+  },
+  {
+    "id": "david-lapham",
+    "name": "David Lapham",
+    "fantask_author_id": 144,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 41,
+    "aliases": []
+  },
+  {
+    "id": "peter-david",
+    "name": "Peter David",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 40,
+    "aliases": [
+      "Peter Dsvid"
+    ]
+  },
+  {
+    "id": "mike-carey",
+    "name": "Mike Carey",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 40,
+    "aliases": [
+      "Mike Carrey"
+    ]
+  },
+  {
+    "id": "mike-deodato",
+    "name": "Mike Deodato",
+    "fantask_author_id": 1063,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 39,
+    "aliases": []
+  },
+  {
+    "id": "mike-alred",
+    "name": "Mike Alred",
+    "fantask_author_id": 44,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 38,
+    "aliases": []
+  },
+  {
+    "id": "steve-dillon",
+    "name": "Steve Dillon",
+    "fantask_author_id": 22,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 38,
+    "aliases": []
+  },
+  {
+    "id": "jeph-loeb",
+    "name": "Jeph Loeb",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 35,
+    "aliases": []
+  },
+  {
+    "id": "brian-azzarello",
+    "name": "Brian Azzarello",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 34,
+    "aliases": [
+      "Brian Azarello"
+    ]
+  },
+  {
+    "id": "grant-morrison",
+    "name": "Grant Morrison",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 34,
+    "aliases": [
+      "Grant Morrioson"
+    ]
+  },
+  {
+    "id": "jim-starlin",
+    "name": "Jim Starlin",
+    "fantask_author_id": 289,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 34,
+    "aliases": []
+  },
+  {
+    "id": "humberto-ramos",
+    "name": "Humberto Ramos",
+    "fantask_author_id": 517,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 34,
+    "aliases": []
+  },
+  {
+    "id": "terry-moore",
+    "name": "Terry Moore",
+    "fantask_author_id": 186,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 33,
+    "aliases": []
+  },
+  {
+    "id": "kaoru-shintani",
+    "name": "Kaoru Shintani",
+    "fantask_author_id": 508,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 32,
+    "aliases": []
+  },
+  {
+    "id": "jae-lee",
+    "name": "Jae Lee",
+    "fantask_author_id": 459,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 31,
+    "aliases": []
+  },
+  {
+    "id": "neil-gaiman",
+    "name": "Neil Gaiman",
+    "fantask_author_id": 7,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 31,
+    "aliases": [
+      "Gaiman"
+    ]
+  },
+  {
+    "id": "andy-kubert",
+    "name": "Andy Kubert",
+    "fantask_author_id": 152,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 26,
+    "aliases": []
+  },
+  {
+    "id": "steve-niles",
+    "name": "Steve Niles",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 25,
+    "aliases": []
+  },
+  {
+    "id": "kyle-baker",
+    "name": "Kyle Baker",
+    "fantask_author_id": 151,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 25,
+    "aliases": []
+  },
+  {
+    "id": "alex-maleev",
+    "name": "Alex Maleev",
+    "fantask_author_id": 736,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 24,
+    "aliases": []
+  },
+  {
+    "id": "leinil-yu",
+    "name": "Leinil Yu",
+    "fantask_author_id": 1772,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 24,
+    "aliases": []
+  },
+  {
+    "id": "sean-phillips",
+    "name": "Sean Phillips",
+    "fantask_author_id": 928,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 24,
+    "aliases": []
+  },
+  {
+    "id": "mike-mckone",
+    "name": "Mike McKone",
+    "fantask_author_id": 797,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 23,
+    "aliases": []
+  },
+  {
+    "id": "daniel-acuna",
+    "name": "Daniel Acuña",
+    "fantask_author_id": 1755,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 22,
+    "aliases": []
+  },
+  {
+    "id": "chris-bachalo",
+    "name": "Chris Bachalo",
+    "fantask_author_id": 346,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 22,
+    "aliases": []
+  },
+  {
+    "id": "guy-davis",
+    "name": "Guy Davis",
+    "fantask_author_id": 388,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 22,
+    "aliases": []
+  },
+  {
+    "id": "cary-nord",
+    "name": "Cary Nord",
+    "fantask_author_id": 356,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 22,
+    "aliases": []
+  },
+  {
+    "id": "alan-davis",
+    "name": "Alan Davis",
+    "fantask_author_id": 164,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 20,
+    "aliases": []
+  },
+  {
+    "id": "terry-dodson",
+    "name": "Terry Dodson",
+    "fantask_author_id": 1024,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 20,
+    "aliases": []
+  },
+  {
+    "id": "masaomi-kanzaki",
+    "name": "Masaomi Kanzaki",
+    "fantask_author_id": 175,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 20,
+    "aliases": []
+  },
+  {
+    "id": "greg-land",
+    "name": "Greg Land",
+    "fantask_author_id": 1476,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 19,
+    "aliases": []
+  },
+  {
+    "id": "butch-guice",
+    "name": "Butch Guice",
+    "fantask_author_id": 1999,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 19,
+    "aliases": []
+  },
+  {
+    "id": "igor-kordey",
+    "name": "Igor Kordey",
+    "fantask_author_id": 247,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 19,
+    "aliases": []
+  },
+  {
+    "id": "kyle-hotz",
+    "name": "Kyle Hotz",
+    "fantask_author_id": 305,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 18,
+    "aliases": []
+  },
+  {
+    "id": "robert-kirkman",
+    "name": "Robert Kirkman",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 18,
+    "aliases": []
+  },
+  {
+    "id": "simone-bianchi",
+    "name": "Simone Bianchi",
+    "fantask_author_id": 1594,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 18,
+    "aliases": []
+  },
+  {
+    "id": "giuseppe-camuncoli",
+    "name": "Giuseppe Camuncoli",
+    "fantask_author_id": 1327,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 18,
+    "aliases": []
+  },
+  {
+    "id": "adam-kubert",
+    "name": "Adam Kubert",
+    "fantask_author_id": 590,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "scott-mcdaniel",
+    "name": "Scott McDaniel",
+    "fantask_author_id": 349,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "paul-jenkins",
+    "name": "Paul Jenkins",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "david-finch",
+    "name": "David Finch",
+    "fantask_author_id": 1095,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "matt-wagner",
+    "name": "Matt Wagner",
+    "fantask_author_id": 172,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "david-lloyd",
+    "name": "David Lloyd",
+    "fantask_author_id": 120,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "carmine-di-giandomenico",
+    "name": "Carmine Di Giandomenico",
+    "fantask_author_id": 1888,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 17,
+    "aliases": []
+  },
+  {
+    "id": "tony-daniel",
+    "name": "Tony Daniel",
+    "fantask_author_id": 310,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 16,
+    "aliases": []
+  },
+  {
+    "id": "timothy-truman",
+    "name": "Timothy Truman",
+    "fantask_author_id": 523,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 16,
+    "aliases": []
+  },
+  {
+    "id": "paul-levitz",
+    "name": "Paul Levitz",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 16,
+    "aliases": []
+  },
+  {
+    "id": "michael-avon-oeming",
+    "name": "Michael Avon Oeming",
+    "fantask_author_id": 624,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 16,
+    "aliases": []
+  },
+  {
+    "id": "frank-cho",
+    "name": "Frank Cho",
+    "fantask_author_id": 211,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 15,
+    "aliases": []
+  },
+  {
+    "id": "ariel-olivetti",
+    "name": "Ariel Olivetti",
+    "fantask_author_id": 1612,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 15,
+    "aliases": []
+  },
+  {
+    "id": "scott-eaton",
+    "name": "Scott Eaton",
+    "fantask_author_id": 2285,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 15,
+    "aliases": []
+  },
+  {
+    "id": "gary-frank",
+    "name": "Gary Frank",
+    "fantask_author_id": 427,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 15,
+    "aliases": []
+  },
+  {
+    "id": "mirka-andolfo",
+    "name": "Mirka Andolfo",
+    "fantask_author_id": 4155,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 15,
+    "aliases": []
+  },
+  {
+    "id": "rags-morales",
+    "name": "Rags Morales",
+    "fantask_author_id": 1257,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "bryan-hitch",
+    "name": "Bryan Hitch",
+    "fantask_author_id": 741,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "matt-fraction",
+    "name": "Matt Fraction",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "steve-epting",
+    "name": "Steve Epting",
+    "fantask_author_id": 1306,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "j-g-jones",
+    "name": "J. G. Jones",
+    "fantask_author_id": 424,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "joss-whedon",
+    "name": "Joss Whedon",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 14,
+    "aliases": [
+      "Joiss Whedon"
+    ]
+  },
+  {
+    "id": "john-cassaday",
+    "name": "John Cassaday",
+    "fantask_author_id": 222,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "rob-liefeld",
+    "name": "Rob Liefeld",
+    "fantask_author_id": 105,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "kaare-andrews",
+    "name": "Kaare Andrews",
+    "fantask_author_id": 642,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "rumiko-takahashi",
+    "name": "Rumiko Takahashi",
+    "fantask_author_id": 20,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 14,
+    "aliases": []
+  },
+  {
+    "id": "walt-simonson",
+    "name": "Walt Simonson",
+    "fantask_author_id": 59,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 13,
+    "aliases": [
+      "Walter Simonson"
+    ]
+  },
+  {
+    "id": "tyler-crook",
+    "name": "Tyler Crook",
+    "fantask_author_id": 2567,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 13,
+    "aliases": []
+  },
+  {
+    "id": "kevin-smith",
+    "name": "Kevin Smith",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 13,
+    "aliases": []
+  },
+  {
+    "id": "michael-lark",
+    "name": "Michael Lark",
+    "fantask_author_id": 889,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 13,
+    "aliases": []
+  },
+  {
+    "id": "ron-garney",
+    "name": "Ron Garney",
+    "fantask_author_id": 1520,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 13,
+    "aliases": []
+  },
+  {
+    "id": "bart-sears",
+    "name": "Bart Sears",
+    "fantask_author_id": 1105,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 13,
+    "aliases": []
+  },
+  {
+    "id": "michael-gaydos",
+    "name": "Michael Gaydos",
+    "fantask_author_id": 713,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "jim-lee",
+    "name": "Jim Lee",
+    "fantask_author_id": 60,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "phil-jimenez",
+    "name": "Phil Jimenez",
+    "fantask_author_id": 554,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "neal-adams",
+    "name": "Neal Adams",
+    "fantask_author_id": 443,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "joe-madureira",
+    "name": "Joe Madureira",
+    "fantask_author_id": 426,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "peter-gross",
+    "name": "Peter Gross",
+    "fantask_author_id": 401,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "luna-brothers",
+    "name": "Luna Brothers",
+    "fantask_author_id": 1283,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "leonardo-manco",
+    "name": "Leonardo Manco",
+    "fantask_author_id": 659,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 12,
+    "aliases": []
+  },
+  {
+    "id": "phil-hester",
+    "name": "Phil Hester",
+    "fantask_author_id": 734,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "whilce-portacio",
+    "name": "Whilce Portacio",
+    "fantask_author_id": 347,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "glenn-fabry",
+    "name": "Glenn Fabry",
+    "fantask_author_id": 473,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "ed-mcguinness",
+    "name": "Ed McGuinness",
+    "fantask_author_id": 1896,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "sam-kieth",
+    "name": "Sam Kieth",
+    "fantask_author_id": 187,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "greg-capullo",
+    "name": "Greg Capullo",
+    "fantask_author_id": 234,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "colleen-doran",
+    "name": "Colleen Doran",
+    "fantask_author_id": 13,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "john-mccrea",
+    "name": "John McCrea",
+    "fantask_author_id": 549,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "chris-sprouse",
+    "name": "Chris Sprouse",
+    "fantask_author_id": 915,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "jack-katz",
+    "name": "Jack Katz",
+    "fantask_author_id": 1215,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "clayton-crain",
+    "name": "Clayton Crain",
+    "fantask_author_id": 380,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "peter-milligan",
+    "name": "Peter Milligan",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "paco-medina",
+    "name": "Paco Medina",
+    "fantask_author_id": 2152,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 11,
+    "aliases": []
+  },
+  {
+    "id": "simon-bisley",
+    "name": "Simon Bisley",
+    "fantask_author_id": 48,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "dustin-nguyen",
+    "name": "Dustin Nguyen",
+    "fantask_author_id": 999,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "olivier-coipel",
+    "name": "Olivier Coipel",
+    "fantask_author_id": 1742,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "steve-mcniven",
+    "name": "Steve McNiven",
+    "fantask_author_id": 1496,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "darwyn-cooke",
+    "name": "Darwyn Cooke",
+    "fantask_author_id": 447,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "jerry-ordway",
+    "name": "Jerry Ordway",
+    "fantask_author_id": 438,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "ben-templesmith",
+    "name": "Ben Templesmith",
+    "fantask_author_id": 805,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "carlos-pacheco",
+    "name": "Carlos Pacheco",
+    "fantask_author_id": 593,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "dean-motter",
+    "name": "Dean Motter",
+    "fantask_author_id": 558,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "mike-grell",
+    "name": "Mike Grell",
+    "fantask_author_id": 743,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "stan-sakai",
+    "name": "Stan Sakai",
+    "fantask_author_id": 52,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 10,
+    "aliases": []
+  },
+  {
+    "id": "max-fiumara",
+    "name": "Max Fiumara",
+    "fantask_author_id": 2854,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "geoff-johns",
+    "name": "Geoff Johns",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 9,
+    "aliases": [
+      "Geoff Jones"
+    ]
+  },
+  {
+    "id": "brent-anderson",
+    "name": "Brent Anderson",
+    "fantask_author_id": 1145,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "darick-robertson",
+    "name": "Darick Robertson",
+    "fantask_author_id": 402,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "tim-sale",
+    "name": "Tim Sale",
+    "fantask_author_id": 261,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "stjepan-sejic",
+    "name": "Stjepan Sejic",
+    "fantask_author_id": 1950,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "jim-shooter",
+    "name": "Jim Shooter",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "scott-kurtz",
+    "name": "Scott Kurtz",
+    "fantask_author_id": 1004,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 9,
+    "aliases": []
+  },
+  {
+    "id": "kelley-jones",
+    "name": "Kelley Jones",
+    "fantask_author_id": 154,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "frank-miller",
+    "name": "Frank Miller",
+    "fantask_author_id": 9,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "billy-tan",
+    "name": "Billy Tan",
+    "fantask_author_id": 359,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "george-perez",
+    "name": "George Pérez",
+    "fantask_author_id": 209,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "dale-keown",
+    "name": "Dale Keown",
+    "fantask_author_id": 141,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "lan-medina",
+    "name": "Lan Medina",
+    "fantask_author_id": 787,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "barry-kitson",
+    "name": "Barry Kitson",
+    "fantask_author_id": 1188,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "teddy-kristiansen",
+    "name": "Teddy Kristiansen",
+    "fantask_author_id": 173,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "will-eisner",
+    "name": "Will Eisner",
+    "fantask_author_id": 75,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "fransisco-ruiz-velasco",
+    "name": "Fransisco Ruiz Velasco",
+    "fantask_author_id": 407,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "farel-dalrymple",
+    "name": "Farel Dalrymple",
+    "fantask_author_id": 877,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "jonathan-lethem",
+    "name": "Jonathan Lethem",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "esad-ribic",
+    "name": "Esad Ribic",
+    "fantask_author_id": 1388,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 8,
+    "aliases": []
+  },
+  {
+    "id": "scott-allie",
+    "name": "Scott Allie",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "ron-lim",
+    "name": "Ron Lim",
+    "fantask_author_id": 1111,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "klaus-janson",
+    "name": "Klaus Janson",
+    "fantask_author_id": 109,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "jeff-smith",
+    "name": "Jeff Smith",
+    "fantask_author_id": 47,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "paul-gulacy",
+    "name": "Paul Gulacy",
+    "fantask_author_id": 14,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "patrick-zircher",
+    "name": "Patrick Zircher",
+    "fantask_author_id": 2023,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "brandon-peterson",
+    "name": "Brandon Peterson",
+    "fantask_author_id": 733,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "tom-grummett",
+    "name": "Tom Grummett",
+    "fantask_author_id": 1266,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "pascual-ferry",
+    "name": "Pascual Ferry",
+    "fantask_author_id": 351,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "tyler-kirkham",
+    "name": "Tyler Kirkham",
+    "fantask_author_id": 1166,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "duncan-fegredo",
+    "name": "Duncan Fegredo",
+    "fantask_author_id": 907,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "orson-scott-card",
+    "name": "Orson Scott Card",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "sean-murphy",
+    "name": "Sean Murphy",
+    "fantask_author_id": 2318,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "paul-azaceta",
+    "name": "Paul Azaceta",
+    "fantask_author_id": 2926,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "erik-larsen",
+    "name": "Erik Larsen",
+    "fantask_author_id": 80,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "enrique-breccia",
+    "name": "Enrique Breccia",
+    "fantask_author_id": 1008,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 7,
+    "aliases": []
+  },
+  {
+    "id": "jeff-lemire",
+    "name": "Jeff Lemire",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "ben-stenbeck",
+    "name": "Ben Stenbeck",
+    "fantask_author_id": 2541,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "pablo-raimondi",
+    "name": "Pablo Raimondi",
+    "fantask_author_id": 1241,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "amanda-conner",
+    "name": "Amanda Conner",
+    "fantask_author_id": 368,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "bill-sienkiewicz",
+    "name": "Bill Sienkiewicz",
+    "fantask_author_id": 91,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "phil-noto",
+    "name": "Phil Noto",
+    "fantask_author_id": 875,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "joseph-michael-linsner",
+    "name": "Joseph Michael Linsner",
+    "fantask_author_id": 693,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "paul-chadwick",
+    "name": "Paul Chadwick",
+    "fantask_author_id": 458,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "chester-gould",
+    "name": "Chester Gould",
+    "fantask_author_id": 101,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "jill-thompson",
+    "name": "Jill Thompson",
+    "fantask_author_id": 353,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "alex-ross",
+    "name": "Alex Ross",
+    "fantask_author_id": 143,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "kieron-dwyer",
+    "name": "Kieron Dwyer",
+    "fantask_author_id": 876,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "dan-jurgens",
+    "name": "Dan Jurgens",
+    "fantask_author_id": 398,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "ron-frenz",
+    "name": "Ron Frenz",
+    "fantask_author_id": 1420,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "trevor-hairsine",
+    "name": "Trevor Hairsine",
+    "fantask_author_id": 1540,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 6,
+    "aliases": []
+  },
+  {
+    "id": "eduardo-risso",
+    "name": "Eduardo Risso",
+    "fantask_author_id": 292,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "sebastian-fiumara",
+    "name": "Sebastian Fiumara",
+    "fantask_author_id": 2523,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "tad-williams",
+    "name": "Tad Williams",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "carlos-ezquerra",
+    "name": "Carlos Ezquerra",
+    "fantask_author_id": 619,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "jim-cheung",
+    "name": "Jim Cheung",
+    "fantask_author_id": 1242,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "peter-snejbjerg",
+    "name": "Peter Snejbjerg",
+    "fantask_author_id": 50,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "christopher-golden",
+    "name": "Christopher Golden",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "rick-remender",
+    "name": "Rick Remender",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "ryoichi-ikegami",
+    "name": "Ryoichi Ikegami",
+    "fantask_author_id": 69,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "joe-quesada",
+    "name": "Joe Quesada",
+    "fantask_author_id": 170,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "berni-wrightson",
+    "name": "Berni Wrightson",
+    "fantask_author_id": 521,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "j-h-williams-iii",
+    "name": "J.H. Williams III",
+    "fantask_author_id": 1217,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "brian-wood",
+    "name": "Brian Wood",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "tony-harris",
+    "name": "Tony Harris",
+    "fantask_author_id": 1651,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "sara-pichelli",
+    "name": "Sara Pichelli",
+    "fantask_author_id": 2572,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "pascal-alixe",
+    "name": "Pascal Alixe",
+    "fantask_author_id": 1917,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "matt-howarth",
+    "name": "Matt Howarth",
+    "fantask_author_id": 280,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "kenji-okamura",
+    "name": "Kenji Okamura",
+    "fantask_author_id": 493,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "michael-kaluta",
+    "name": "Michael Kaluta",
+    "fantask_author_id": 2233,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "dave-gibbons",
+    "name": "Dave Gibbons",
+    "fantask_author_id": 126,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "liam-sharp",
+    "name": "Liam Sharp",
+    "fantask_author_id": 1080,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "bruce-jones",
+    "name": "Bruce Jones",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 5,
+    "aliases": []
+  },
+  {
+    "id": "bill-jemas",
+    "name": "Bill Jemas",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "frank-quitely",
+    "name": "Frank Quitely",
+    "fantask_author_id": 672,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "luke-ross",
+    "name": "Luke Ross",
+    "fantask_author_id": 1570,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "peter-bergting",
+    "name": "Peter Bergting",
+    "fantask_author_id": 1434,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "sergio-aragones",
+    "name": "Sergio Aragonès",
+    "fantask_author_id": 54,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "eric-powell",
+    "name": "Eric Powell",
+    "fantask_author_id": 871,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "richard-k-morgan",
+    "name": "Richard K. Morgan",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "michael-ryan",
+    "name": "Michael Ryan",
+    "fantask_author_id": 339,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "larry-gonick",
+    "name": "Larry Gonick",
+    "fantask_author_id": 791,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "gabriel-ba",
+    "name": "Gabriel Bá",
+    "fantask_author_id": 1763,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "p-craig-russell",
+    "name": "P. Craig Russell",
+    "fantask_author_id": 177,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "mark-waid",
+    "name": "Mark Waid",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "jock",
+    "name": "Jock",
+    "fantask_author_id": 1270,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "leonard-kirk",
+    "name": "Leonard Kirk",
+    "fantask_author_id": 361,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "fred-hembeck",
+    "name": "Fred Hembeck",
+    "fantask_author_id": 1997,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "kevin-lau",
+    "name": "Kevin Lau",
+    "fantask_author_id": 769,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "dale-eaglesham",
+    "name": "Dale Eaglesham",
+    "fantask_author_id": 410,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "christopher-moeller",
+    "name": "Christopher Moeller",
+    "fantask_author_id": 763,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "tonci-zonjic",
+    "name": "Tonci Zonjic",
+    "fantask_author_id": 2600,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "tom-mandrake",
+    "name": "Tom Mandrake",
+    "fantask_author_id": 379,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "tommy-lee-edwards",
+    "name": "Tommy Lee Edwards",
+    "fantask_author_id": 1993,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "goran-parlov",
+    "name": "Goran Parlov",
+    "fantask_author_id": 1442,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "hitoshi-okuda",
+    "name": "Hitoshi Okuda",
+    "fantask_author_id": 165,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "leandro-fernandez",
+    "name": "Leandro Fernandez",
+    "fantask_author_id": 800,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "scott-hampton",
+    "name": "Scott Hampton",
+    "fantask_author_id": 468,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "john-higgins",
+    "name": "John Higgins",
+    "fantask_author_id": 793,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "chris-weston",
+    "name": "Chris Weston",
+    "fantask_author_id": 385,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "go-nagai",
+    "name": "Go Nagai",
+    "fantask_author_id": 504,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "sean-chen",
+    "name": "Sean Chen",
+    "fantask_author_id": 1097,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 4,
+    "aliases": []
+  },
+  {
+    "id": "jacen-burrows",
+    "name": "Jacen Burrows",
+    "fantask_author_id": 997,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "pat-olliffe",
+    "name": "Pat Olliffe",
+    "fantask_author_id": 413,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "peter-bagge",
+    "name": "Peter Bagge",
+    "fantask_author_id": 237,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "gary-erskine",
+    "name": "Gary Erskine",
+    "fantask_author_id": 414,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "jay-anacleto",
+    "name": "Jay Anacleto",
+    "fantask_author_id": 643,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "mike-allred",
+    "name": "Mike Allred",
+    "fantask_author_id": 406,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "marc-silvestri",
+    "name": "Marc Silvestri",
+    "fantask_author_id": 153,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "cameron-stewart",
+    "name": "Cameron Stewart",
+    "fantask_author_id": 2162,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "john-severin",
+    "name": "John Severin",
+    "fantask_author_id": 775,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "len-wein",
+    "name": "Len Wein",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "jason-lutes",
+    "name": "Jason Lutes",
+    "fantask_author_id": 166,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "yoshiki-takaya",
+    "name": "Yoshiki Takaya",
+    "fantask_author_id": 195,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "mitch-breitweiser",
+    "name": "Mitch Breitweiser",
+    "fantask_author_id": 1788,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "david-morrell",
+    "name": "David Morrell",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "c-scott-morse",
+    "name": "C. Scott Morse",
+    "fantask_author_id": 728,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": [
+      "Scott Morse"
+    ]
+  },
+  {
+    "id": "arthur-suydam",
+    "name": "Arthur Suydam",
+    "fantask_author_id": 1162,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "alan-moore",
+    "name": "Alan Moore",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "china-mieville",
+    "name": "China Miéville",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "riccardo-burchielli",
+    "name": "Riccardo Burchielli",
+    "fantask_author_id": 1384,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "lewis-trondheim",
+    "name": "Lewis Trondheim",
+    "fantask_author_id": 795,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "ted-mckeever",
+    "name": "Ted McKeever",
+    "fantask_author_id": 199,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "scott-kolins",
+    "name": "Scott Kolins",
+    "fantask_author_id": 835,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "paul-pelletier",
+    "name": "Paul Pelletier",
+    "fantask_author_id": 344,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "skottie-young",
+    "name": "Skottie Young",
+    "fantask_author_id": 853,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "paul-dini",
+    "name": "Paul Dini",
+    "fantask_author_id": 1167,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "russ-heath",
+    "name": "Russ Heath",
+    "fantask_author_id": 545,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "lee-bermejo",
+    "name": "Lee Bermejo",
+    "fantask_author_id": 830,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "ashley-wood",
+    "name": "Ashley Wood",
+    "fantask_author_id": 639,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "hector-casanova",
+    "name": "Hector Casanova",
+    "fantask_author_id": 1141,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "greg-smallwood",
+    "name": "Greg Smallwood",
+    "fantask_author_id": 2944,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "declan-shalvey",
+    "name": "Declan Shalvey",
+    "fantask_author_id": 2850,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "bryan-talbot",
+    "name": "Bryan Talbot",
+    "fantask_author_id": 201,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "takao-saito",
+    "name": "Takao Saito",
+    "fantask_author_id": 506,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "gabriele-dell-otto",
+    "name": "Gabriele dell'Otto",
+    "fantask_author_id": 1051,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "phil-winslade",
+    "name": "Phil Winslade",
+    "fantask_author_id": 599,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "pat-lee",
+    "name": "Pat Lee",
+    "fantask_author_id": 333,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "angel-medina",
+    "name": "Angel Medina",
+    "fantask_author_id": 79,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "ty-templeton",
+    "name": "Ty Templeton",
+    "fantask_author_id": 735,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "brendan-mccarthy",
+    "name": "Brendan McCarthy",
+    "fantask_author_id": 2423,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "juan-jose-ryp",
+    "name": "Juan José Ryp",
+    "fantask_author_id": 1641,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "kieron-gillen",
+    "name": "Kieron Gillen",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 3,
+    "aliases": []
+  },
+  {
+    "id": "paul-pope",
+    "name": "Paul Pope",
+    "fantask_author_id": 520,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "mike-ploog",
+    "name": "Mike Ploog",
+    "fantask_author_id": 998,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "richard-donner",
+    "name": "Richard Donner",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "gene-ha",
+    "name": "Gene Ha",
+    "fantask_author_id": 1319,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "adam-pollina",
+    "name": "Adam Pollina",
+    "fantask_author_id": 1992,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "hirohiko-araki",
+    "name": "Hirohiko Araki",
+    "fantask_author_id": 509,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "chris-burnham",
+    "name": "Chris Burnham",
+    "fantask_author_id": 2649,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "reginald-hudlin",
+    "name": "Reginald Hudlin",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "hiroaki-samura",
+    "name": "Hiroaki Samura",
+    "fantask_author_id": 178,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "richard-corben",
+    "name": "Richard Corben",
+    "fantask_author_id": 132,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "chuck-austen",
+    "name": "Chuck Austen",
+    "fantask_author_id": 655,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "rick-geary",
+    "name": "Rick Geary",
+    "fantask_author_id": 3695,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "joe-r-lansdale",
+    "name": "Joe R. Lansdale",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": [
+      "Joe E. Lansdale"
+    ]
+  },
+  {
+    "id": "david-mack",
+    "name": "David Mack",
+    "fantask_author_id": 457,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "chris-samnee",
+    "name": "Chris Samnee",
+    "fantask_author_id": 2358,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "javier-rodriguez",
+    "name": "Javier Rodriguez",
+    "fantask_author_id": 2875,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "yoshitaka-amano",
+    "name": "Yoshitaka Amano",
+    "fantask_author_id": 271,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "wendy-pini",
+    "name": "Wendy Pini",
+    "fantask_author_id": 27,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "michael-turner",
+    "name": "Michael Turner",
+    "fantask_author_id": 286,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "gilbert-hernandez",
+    "name": "Gilbert Hernandez",
+    "fantask_author_id": 325,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "yanick-paquette",
+    "name": "Yanick Paquette",
+    "fantask_author_id": 345,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "mark-texeira",
+    "name": "Mark Texeira",
+    "fantask_author_id": 1129,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "clayton-henry",
+    "name": "Clayton Henry",
+    "fantask_author_id": 1213,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "dan-brereton",
+    "name": "Dan Brereton",
+    "fantask_author_id": 119,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "philip-tan",
+    "name": "Philip Tan",
+    "fantask_author_id": 1611,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "billy-tucci",
+    "name": "Billy Tucci",
+    "fantask_author_id": 478,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "al-rio",
+    "name": "Al Rio",
+    "fantask_author_id": 397,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "jerome-opena",
+    "name": "Jerome Opeña",
+    "fantask_author_id": 930,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "adi-granov",
+    "name": "Adi Granov",
+    "fantask_author_id": 1177,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "jason-armstrong",
+    "name": "Jason Armstrong",
+    "fantask_author_id": 1789,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "brian-k-vaughan",
+    "name": "Brian K. Vaughan",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "hernandez-brothers",
+    "name": "Hernandez Brothers",
+    "fantask_author_id": 67,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "marcelo-frusin",
+    "name": "Marcelo Frusin",
+    "fantask_author_id": 762,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "steve-rude",
+    "name": "Steve Rude",
+    "fantask_author_id": 754,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "gene-colan",
+    "name": "Gene Colan",
+    "fantask_author_id": 602,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "keith-giffen",
+    "name": "Keith Giffen",
+    "fantask_author_id": 810,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "ovi-nedelcu",
+    "name": "Ovi Nedelcu",
+    "fantask_author_id": 1190,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "matthias-schultheiss",
+    "name": "Matthias Schultheiss",
+    "fantask_author_id": 307,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "charles-vess",
+    "name": "Charles Vess",
+    "fantask_author_id": 124,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "todd-mcfarlane",
+    "name": "Todd McFarlane",
+    "fantask_author_id": 53,
+    "roles": [
+      "artist",
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "d-israeli",
+    "name": "D'Israeli",
+    "fantask_author_id": 909,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "mike-wieringo",
+    "name": "Mike Wieringo",
+    "fantask_author_id": 518,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "henrik-rehr",
+    "name": "Henrik Rehr",
+    "fantask_author_id": 82,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "ben-oliver",
+    "name": "Ben Oliver",
+    "fantask_author_id": 1595,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "tamora-pierce",
+    "name": "Tamora Pierce",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "neil-googe",
+    "name": "Neil Googe",
+    "fantask_author_id": 1874,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "george-pratt",
+    "name": "George Pratt",
+    "fantask_author_id": 161,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "mark-schultz",
+    "name": "Mark Schultz",
+    "fantask_author_id": 167,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "michael-choi",
+    "name": "Michael Choi",
+    "fantask_author_id": 1781,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 2,
+    "aliases": []
+  },
+  {
+    "id": "steven-t-seagle",
+    "name": "Steven T. Seagle",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "rick-veitch",
+    "name": "Rick Veitch",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "charlie-adlard",
+    "name": "Charlie Adlard",
+    "fantask_author_id": 1271,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "nick-spencer",
+    "name": "Nick Spencer",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "christos-gage",
+    "name": "Christos Gage",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "karl-moline",
+    "name": "Karl Moline",
+    "fantask_author_id": 1336,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "michael-golden",
+    "name": "Michael Golden",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "sergio-cariello",
+    "name": "Sergio Cariello",
+    "fantask_author_id": 382,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "doug-moench",
+    "name": "Doug Moench",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "colin-wilson",
+    "name": "Colin Wilson",
+    "fantask_author_id": 948,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "adam-hughes",
+    "name": "Adam Hughes",
+    "fantask_author_id": 1112,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kenichi-sonoda",
+    "name": "Kenichi Sonoda",
+    "fantask_author_id": 182,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "john-ney-rieber",
+    "name": "John Ney Rieber",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "ricardo-villagran",
+    "name": "Ricardo Villagran",
+    "fantask_author_id": 3697,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "jeffrey-busch",
+    "name": "Jeffrey Busch",
+    "fantask_author_id": 3698,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "eric-vincent",
+    "name": "Eric Vincent",
+    "fantask_author_id": 3699,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "gary-gianni",
+    "name": "Gary Gianni",
+    "fantask_author_id": 2336,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "joe-staton",
+    "name": "Joe Staton",
+    "fantask_author_id": 1628,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "ted-naifeh",
+    "name": "Ted Naifeh",
+    "fantask_author_id": 583,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "esteban-maroto",
+    "name": "Esteban Maroto",
+    "fantask_author_id": 645,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kia-asamiya",
+    "name": "Kia Asamiya",
+    "fantask_author_id": 46,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "bill-willingham",
+    "name": "Bill Willingham",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": [
+      "Bob Willingham"
+    ]
+  },
+  {
+    "id": "charlie-huston",
+    "name": "Charlie Huston",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "mel-rubi",
+    "name": "Mel Rubi",
+    "fantask_author_id": 342,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "bernie-e-mireault",
+    "name": "Bernie E. Mireault",
+    "fantask_author_id": 335,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "christian-gossett",
+    "name": "Christian Gossett",
+    "fantask_author_id": 796,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "michael-moorcock",
+    "name": "Michael Moorcock",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "stan-lee",
+    "name": "Stan Lee",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "jack-kirby",
+    "name": "Jack Kirby",
+    "fantask_author_id": 37,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "talent-caldwell",
+    "name": "Talent Caldwell",
+    "fantask_author_id": 1107,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "gabriel-hernandez-walta",
+    "name": "Gabriel Hernandez Walta",
+    "fantask_author_id": 2665,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "mark-wheatley",
+    "name": "Mark Wheatley",
+    "fantask_author_id": 938,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "adam-warren",
+    "name": "Adam Warren",
+    "fantask_author_id": 138,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "lordess-foudre",
+    "name": "Lordess Foudre",
+    "fantask_author_id": 7341,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "douglas-niles",
+    "name": "Douglas Niles",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "john-bolton",
+    "name": "John Bolton",
+    "fantask_author_id": 136,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "dave-aja",
+    "name": "Dave Aja",
+    "fantask_author_id": 1996,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kevin-nowlan",
+    "name": "Kevin Nowlan",
+    "fantask_author_id": 1171,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "ryan-stegman",
+    "name": "Ryan Stegman",
+    "fantask_author_id": 2842,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "dave-ross",
+    "name": "Dave Ross",
+    "fantask_author_id": 2742,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "paul-grist",
+    "name": "Paul Grist",
+    "fantask_author_id": 393,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "wilfredo-torres",
+    "name": "Wilfredo Torres",
+    "fantask_author_id": 3030,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "john-buscema",
+    "name": "John Buscema",
+    "fantask_author_id": 111,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "john-stinsman",
+    "name": "John Stinsman",
+    "fantask_author_id": 352,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "takumi-nagayasu",
+    "name": "Takumi Nagayasu",
+    "fantask_author_id": 503,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "matt-groening",
+    "name": "Matt Groening",
+    "fantask_author_id": 10,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "michael-zulli",
+    "name": "Michael Zulli",
+    "fantask_author_id": 494,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "marco-rudy",
+    "name": "Marco Rudy",
+    "fantask_author_id": 2787,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "matt-kindt",
+    "name": "Matt Kindt",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "ben-dunn",
+    "name": "Ben Dunn",
+    "fantask_author_id": 674,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "steve-rogers",
+    "name": "Steve Rogers",
+    "fantask_author_id": 391,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "paul-smith",
+    "name": "Paul Smith",
+    "fantask_author_id": 392,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "derec-aucoin",
+    "name": "Derec Aucoin",
+    "fantask_author_id": 384,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "tetsuro-ueyama",
+    "name": "Tetsuro Ueyama",
+    "fantask_author_id": 505,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "mark-buckingham",
+    "name": "Mark Buckingham",
+    "fantask_author_id": 654,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "colin-mathieson",
+    "name": "Colin Mathieson",
+    "fantask_author_id": 4475,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "michael-t-gilbert",
+    "name": "Michael T. Gilbert",
+    "fantask_author_id": 466,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "paolo-rivera",
+    "name": "Paolo Rivera",
+    "fantask_author_id": 1409,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kevin-o-neill",
+    "name": "Kevin O'Neill",
+    "fantask_author_id": 683,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kalman-andrasofszky",
+    "name": "Kalman Andrasofszky",
+    "fantask_author_id": 2057,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "drew-hayes",
+    "name": "Drew Hayes",
+    "fantask_author_id": 129,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "kevin-eastman",
+    "name": "Kevin Eastman",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "cam-kennedy",
+    "name": "Cam Kennedy",
+    "fantask_author_id": 925,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "dave-cockrum",
+    "name": "Dave Cockrum",
+    "fantask_author_id": 701,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "yves-guichet",
+    "name": "Yves Guichet",
+    "fantask_author_id": 405,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "steve-leialoha",
+    "name": "Steve Leialoha",
+    "fantask_author_id": 348,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "masakazu-katsura",
+    "name": "Masakazu Katsura",
+    "fantask_author_id": 265,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "geof-darrow",
+    "name": "Geof Darrow",
+    "fantask_author_id": 250,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "javier-pulido",
+    "name": "Javier Pulido",
+    "fantask_author_id": 1023,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "chad-cavanaugh",
+    "name": "Chad Cavanaugh",
+    "fantask_author_id": 3744,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "damion-scott",
+    "name": "Damion Scott",
+    "fantask_author_id": 513,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "milton-caniff",
+    "name": "Milton Caniff",
+    "fantask_author_id": 972,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "douglas-rushkoff",
+    "name": "Douglas Rushkoff",
+    "fantask_author_id": null,
+    "roles": [
+      "writer"
+    ],
+    "comic_count": 1,
+    "aliases": [
+      "Douglas Rushkofff"
+    ]
+  },
+  {
+    "id": "palle-schmidt",
+    "name": "Palle Schmidt",
+    "fantask_author_id": 192,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "ismael-ferrer",
+    "name": "Ismael Ferrer",
+    "fantask_author_id": 992,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "russell-dauterman",
+    "name": "Russell Dauterman",
+    "fantask_author_id": 3000,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "dietrich-smith",
+    "name": "Dietrich Smith",
+    "fantask_author_id": 376,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "joe-kubert",
+    "name": "Joe Kubert",
+    "fantask_author_id": 600,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "art-adams",
+    "name": "Art Adams",
+    "fantask_author_id": 2083,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "steve-kurth",
+    "name": "Steve Kurth",
+    "fantask_author_id": 2343,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "roy-allan-martinez",
+    "name": "Roy Allan Martinez",
+    "fantask_author_id": 377,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "j-scott-campbell",
+    "name": "J. Scott Campbell",
+    "fantask_author_id": 496,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "steve-skroce",
+    "name": "Steve Skroce",
+    "fantask_author_id": 365,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "philippe-bouchet",
+    "name": "Philippe Bouchet",
+    "fantask_author_id": 2070,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "shin-nagasawa",
+    "name": "Shin Nagasawa",
+    "fantask_author_id": 1237,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  },
+  {
+    "id": "pia-guerra",
+    "name": "Pia Guerra",
+    "fantask_author_id": 789,
+    "roles": [
+      "artist"
+    ],
+    "comic_count": 1,
+    "aliases": []
+  }
+]
