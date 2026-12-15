@@ -66,6 +66,7 @@ src/scripts/                     al JavaScript, der kører i browseren:
 src/styles/global.css            al CSS, mobile first, delt op i sektioner
 assets/                          SVG-grafik fra Fantask (logo, raket m.fl.), importeres i komponenterne
 public/                          statiske filer (favicon, pladsholderbillede)
+process/fantask-data/            de indledende øvelser: scraping, analyse, datagrundlag og import til Supabase
 ```
 
 ## Principper
@@ -84,7 +85,7 @@ Data hentes på to måder:
 
 Nye data i Supabase kommer først med på de statiske sider, når sitet bygges igen.
 
-Opsætning af databasen er beskrevet i `importdata.md`.
+Opsætning af databasen er beskrevet i `process/fantask-data/importdata.md`.
 
 ## Menu og kurv
 
