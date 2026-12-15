@@ -74,6 +74,7 @@ process/fantask-data/            de indledende øvelser: scraping, analyse, data
 - **Mobile first:** CSS skrives til mobil først. `@media (min-width: ...)` tilføjer layout til tablet (768px) og desktop (1024px).
 - **Layout:** flexbox til header/navigation, grid til lister af kort.
 - **Lav page weight:** Astro bygger ren HTML. Supabase hentes med `fetch` i stedet for et ekstra bibliotek, og billeder loades med `loading="lazy"`.
+- **Billeder:** De små forsider ligger som WebP i Supabase Storage (bucket `thumbs`, `<id>.webp`) og fylder ca. 9,5 KB i snit mod ca. 20 KB for Fantasks JPG'er. De sendes med cache i et år. Kun det store billede i modalen hentes fra fantask.dk. Se `process/fantask-data/komprimering/` og `process/fantask-data/upload/`.
 
 ## Supabase
 
