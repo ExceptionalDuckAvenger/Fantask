@@ -678,7 +678,7 @@ h1 {
 
 .modal-billede {
   width: 60%;
-  margin: 0 auto;
+  margin: 0; /* venstrestillet, ligesom teksten */
 }
 
 .modal-titel {
@@ -861,7 +861,6 @@ h1 {
 
   .modal-billede {
     width: 40%;
-    margin: 0;
   }
 
   .modal-tekst {
